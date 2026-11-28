@@ -36,5 +36,5 @@ export interface ReleaseInfo {
   downloadCount: number;
 }
 
-export type Platform = "windows" | "macos" | "linux" | "unknown";
+export type Platform = "windows" | "macos" | "linux" | "mobile" | "unknown";
 export type Architecture = "x64" | "arm64" | "unknown";

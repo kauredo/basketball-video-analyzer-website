@@ -1,29 +1,32 @@
 import type { Platform, Architecture, PlatformAsset } from "@/types/github";
 
-export function detectPlatform(): Platform {
-  if (typeof window === "undefined") {
-    return "unknown"; // Server-side rendering
-  }
+export interface NavigatorLike {
+  userAgent: string;
+  platform?: string;
+  maxTouchPoints?: number;
+}
 
-  const userAgent = window.navigator.userAgent.toLowerCase();
-  const platform = window.navigator.platform.toLowerCase();
+export function platformFromNavigator(nav: NavigatorLike): Platform {
+  const userAgent = nav.userAgent.toLowerCase();
+  const platform = (nav.platform ?? "").toLowerCase();
 
-  // macOS detection
-  if (platform.includes("mac") || userAgent.includes("mac os")) {
-    return "macos";
-  }
+  // Phones and tablets first: iOS user agents say "like Mac OS X" and Android
+  // ones say "Linux", so the desktop checks below would offer them a DMG or a
+  // .deb they cannot run.
+  if (/iphone|ipad|ipod|android/.test(userAgent)) return "mobile";
+  // iPadOS 13+ Safari asks for the desktop site and reports a Mac. Macs have
+  // no touch screen, so touch points give the iPad away.
+  if (platform === "macintel" && (nav.maxTouchPoints ?? 0) > 1) return "mobile";
 
-  // Windows detection
-  if (platform.includes("win") || userAgent.includes("windows")) {
-    return "windows";
-  }
-
-  // Linux detection
-  if (platform.includes("linux") || userAgent.includes("linux")) {
-    return "linux";
-  }
-
+  if (platform.includes("mac") || userAgent.includes("mac os")) return "macos";
+  if (platform.includes("win") || userAgent.includes("windows")) return "windows";
+  if (platform.includes("linux") || userAgent.includes("linux")) return "linux";
   return "unknown";
+}
+
+export function detectPlatform(): Platform {
+  if (typeof window === "undefined") return "unknown"; // Server-side rendering
+  return platformFromNavigator(window.navigator);
 }
 
 export function getArchitecture(): Architecture {
