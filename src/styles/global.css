@@ -1,16 +1,16 @@
 @import "@fontsource-variable/space-grotesk";
 @import "@fontsource-variable/dm-sans";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  /* The accent's rgb triple, for the one place a shadow needs it.
-     The accent is a literal in four places across the two repos: here, the
-     Tailwind primary scale, public/site.webmanifest, and the app's
-     --color-primary. Nothing checks that they agree. */
-  --accent-rgb: 11, 121, 114;
+  /* The accent's rgb triple (rust). Also a literal in the Tailwind scale and
+     the app's --color-primary. Nothing reads it today. */
+  --accent-rgb: 173, 67, 13;
 }
 
 @layer base {
@@ -22,14 +22,17 @@
     @apply text-warm-900 bg-warm-50;
   }
 
-  /* Every interactive element, not just the two button classes below. Before
-     this, a keyboard user tabbing the site got Chrome's default rgb(0, 95, 204)
-     on links, which is the one colour that belongs to nothing here.
-     outline rather than box-shadow, because forced-colors mode drops shadows.
-     :focus-visible rather than :focus, so a mouse click draws nothing. */
+  /* Every interactive element. The ring is the text colour (System board),
+     ink on paper. outline rather than box-shadow, because forced-colors mode
+     drops shadows. :focus-visible so a mouse click draws nothing. */
   :focus-visible {
-    outline: 2px solid theme("colors.primary.500");
+    outline: 2px solid theme("colors.warm.900");
     outline-offset: 2px;
+  }
+
+  /* On an ink band the text is paper, so the ring is paper. */
+  .ground-ink :focus-visible {
+    outline-color: theme("colors.warm.50");
   }
 
   h1,
@@ -46,39 +49,28 @@
 @layer components {
   /* Download button: used by DownloadButton.tsx via className */
   .download-btn {
-    @apply inline-flex items-center justify-center gap-3 px-8 py-4 text-lg font-semibold
-      bg-primary-500 text-white rounded-lg
-      transition-all duration-200
-      hover:bg-primary-600 hover:-translate-y-0.5;
-  }
-
-  .download-btn:hover {
+    @apply inline-flex items-center justify-center gap-3 px-[1.125rem] py-[0.875rem] font-semibold
+      bg-warm-900 text-warm-50 transition-colors duration-[120ms] hover:bg-warm-800;
   }
 
   /* Button base classes referenced by DownloadButton.tsx */
   .btn {
     @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-medium
-      transition-all duration-200 rounded-lg
+      transition-colors duration-[120ms]
       disabled:opacity-50 disabled:cursor-not-allowed;
   }
 
   .btn-primary {
-    @apply btn bg-primary-500 text-white hover:bg-primary-600;
+    @apply btn bg-warm-900 text-warm-50 hover:bg-warm-800;
   }
 
   .btn-secondary {
-    @apply btn bg-white text-warm-800 border border-warm-300
-      hover:border-warm-400 hover:bg-warm-100;
+    @apply btn bg-warm-50 text-warm-900 border border-warm-400
+      hover:border-warm-900 hover:bg-warm-100;
   }
 
   .btn-lg {
-    @apply px-8 py-4 text-lg;
-  }
-}
-
-@media (max-width: 640px) {
-  .btn-lg {
-    @apply px-6 py-3 text-base;
+    @apply text-[1.0625rem];
   }
 }
 
@@ -86,10 +78,5 @@
   .download-btn,
   .btn {
     transition: none;
-  }
-
-  .download-btn:hover,
-  .btn:hover {
-    transform: none;
   }
 }

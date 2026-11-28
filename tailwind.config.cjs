@@ -4,21 +4,12 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // The one accent, and it has one job: the action being taken right
-        // now. 500 and 600 are the same hexes the desktop app uses for its
-        // action colour, so a coach clicking Download and then opening the
-        // program sees one colour do one thing.
+        // The one accent, for pause and playback only. Rust on paper, orange
+        // on ink, never swapped. Buttons are ink, not accent.
         primary: {
-          50: "#F0F9F9",
-          100: "#DDF3F2",
-          200: "#BAE8E5",
-          300: "#8BDAD5",
-          400: "#2FC6BC",
-          500: "#0B7972",
-          600: "#075450",
-          700: "#064742",
-          800: "#043935",
-          900: "#032B28",
+          400: "#FF964F", // orange, on ink. Ink text on it, never white.
+          500: "#AD430D", // rust, on paper. White on it 5.86:1.
+          600: "#8E360A", // rust pressed and hover, as in the app's light theme.
         },
         court: {
           wood: "#D4A574",
@@ -55,7 +46,7 @@ module.exports = {
           "sans-serif",
         ],
         body: ["DM Sans Variable", "DM Sans", "SF Pro Text", "system-ui", "sans-serif"],
-        mono: ["JetBrains Mono", "SF Mono", "Consolas", "monospace"],
+        mono: ["IBM Plex Mono", "ui-monospace", "SF Mono", "Consolas", "monospace"],
       },
       spacing: {
         18: "4.5rem",

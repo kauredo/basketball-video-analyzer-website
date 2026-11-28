@@ -61,9 +61,10 @@ copying, republishing or reuse needs written permission.
 3. Third-party material
 
   - Fonts. The site uses DM Sans and Space Grotesk through the
-    @fontsource-variable npm packages. Both fonts are licensed under the SIL
-    Open Font License 1.1, which stays with them. Their licence texts ship in
-    those packages.
+    @fontsource-variable npm packages, and IBM Plex Mono through the
+    @fontsource npm package. All three are licensed under the SIL Open Font
+    License 1.1, which stays with them. Their licence texts ship in those
+    packages.
   - npm packages. Every dependency in package.json keeps its own licence.
   - Game footage. The screenshots show the app playing film of real games.
     That footage belongs to whoever recorded it and is not licensed by this
