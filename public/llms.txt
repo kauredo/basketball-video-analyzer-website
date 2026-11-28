@@ -2,7 +2,7 @@
 
 > Free, open-source basketball video analysis tool built by a coach, for coaches.
 
-Basketball Video Analyzer is a desktop application for cutting, tagging, organizing, and exporting basketball game footage. It runs on Windows, macOS on Apple Silicon (there is no Intel Mac build), and Linux, works offline (YouTube import and update checks need a connection), and costs nothing.
+Basketball Video Analyzer is a desktop application for cutting, tagging, organizing, and exporting basketball game footage. It runs on Windows, macOS on Apple Silicon (there is no Intel Mac build), and Linux, works offline (YouTube or Vimeo import, update checks and sending feedback need a connection), and costs nothing.
 
 ## Key Features
 
@@ -16,7 +16,7 @@ Basketball Video Analyzer is a desktop application for cutting, tagging, organiz
 - **Layout Presets**: Switch the workspace from the header between Tag (cutting clips), Study (reviewing clips) and Scout (watching an opponent)
 - **Present Mode**: Play a filtered set of clips back to back for a team film session
 - **Telestration**: Draw over paused video (arrows, circles, freehand) and replay the annotations
-- **YouTube Import**: Pull game footage in from a YouTube URL
+- **YouTube and Vimeo Import**: Pull game footage in from a YouTube or Vimeo link
 - **Video formats**: MP4, MOV, MKV, WebM and M4V open as they are. Camera files (.mts, .m2ts), AVI, WMV, FLV, MPEG and ProRes get an MP4 copy first, after the app asks. The original file is never changed.
 - **Export**: Cut clips out as MP4 organized into category folders, or export the clip list as CSV, JSON, or Sportscode-compatible timeline XML
 - **Project Organization**: Keep footage separated by game, opponent, or practice session

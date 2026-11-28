@@ -2,8 +2,8 @@
 // The sitemap's lastmod, the article meta tags and the Article JSON-LD all read
 // this, so bump `modified` when a page's content changes.
 export const pageDates: Record<string, { published: string; modified: string }> = {
-  '/': { published: '2025-09-20', modified: '2026-11-26' },
-  '/film-breakdown/': { published: '2026-06-01', modified: '2026-11-16' },
+  '/': { published: '2025-09-20', modified: '2026-11-28' },
+  '/film-breakdown/': { published: '2026-06-01', modified: '2026-11-28' },
   '/for-coaches/': { published: '2026-06-01', modified: '2026-11-14' },
   '/scouting/': { published: '2026-06-01', modified: '2026-11-16' },
   '/free-alternative/': { published: '2026-06-01', modified: '2026-11-16' },
@@ -13,5 +13,5 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   '/vs-hoopsalytics/': { published: '2026-11-16', modified: '2026-11-26' },
   '/vs-once/': { published: '2026-11-16', modified: '2026-11-26' },
   '/shot-chart/': { published: '2026-11-16', modified: '2026-11-26' },
-  '/privacy/': { published: '2026-11-16', modified: '2026-11-16' },
+  '/privacy/': { published: '2026-11-16', modified: '2026-11-28' },
 };
