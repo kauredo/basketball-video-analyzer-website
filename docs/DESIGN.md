@@ -136,7 +136,7 @@ The site's drawings already use it.
 | Defense › Man-to-Man | `#3593C9` |
 | Defense › Zone Defense | `#656392` |
 | Defense › Press | `#0B7E8C` |
-| Transition | `#06954C` |
+| Transition | `#1E5CF5` |
 | Rebounding | `#73972B` |
 | Rebounding › Offensive Rebound | `#489A7B` |
 | Rebounding › Defensive Rebound | `#5C6F35` |
@@ -314,7 +314,7 @@ The pairs that matter, measured with the WCAG formula:
 | `warm-600` on paper | 3.40:1, fails AA as text |
 | `warm-400` on ink | 8.55:1 |
 | `warm-500` on ink | 6.20:1 |
-| Ink on the Transition chip `#06954C` | 4.56:1 |
+| Paper on the Transition chip `#1E5CF5` | 4.82:1 |
 
 Because `warm-600` fails as text, the rebuilt homepage uses none of it, the
 track listing's header included. No file in `src/` uses it today.
@@ -358,7 +358,8 @@ the app repo's `docs/rebrand-2026-11/`), so nobody needs to try them again:
   filling the empty video well. The hanging net scored 8.
 - Paper round the video in the light theme. It lost to the ink well.
 - The Present category as a small colour block with paper text. It lost to the
-  filled chip with ink text, which a coach can read from 5 metres.
+  filled chip, which a coach can read from 5 metres. The app picks ink or paper
+  text on the chip, whichever has more contrast; on Transition that is paper.
 - A quarter row in the mark band. It read as a filter; quarter lives in Create
   Clip.
 - `×` and squares as Status glyphs. They looked like category swatches. Status
