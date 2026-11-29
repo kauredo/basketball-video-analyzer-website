@@ -16,13 +16,7 @@ module.exports = {
           line: "#FFFFFF",
           net: "#E8E8E8",
         },
-        // Scorebook paper. The names are the old scale's so the ~230 class
-        // usages did not have to move; the values are the direction's, and the
-        // job each one does is named here because a number does not say it.
-        //
-        // The scale was near-white before: warm-50 was #FDFBF7, which is 99%
-        // white, and the two band grounds differed by 1.05:1. That is what
-        // "so much white" was. Paper is a colour, not the absence of one.
+        // Scorebook paper and ink under the old scale's names; each stop's job is beside it.
         warm: {
           50: "#F6F2EA", // paper. The page ground.
           100: "#EDE7DB", // paper-2. The alternate band. 1.10:1 against paper.

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Renders scripts/og-image.html at 1200x630 in Chrome and writes the social
-// preview. Uses the playwright devDependency; falls back to its own Chromium.
+// Renders scripts/og-image.html at 1200x630 to public/images/og-image.jpg.
+// Uses Chrome through playwright, else its own Chromium. Run: npm run build:og
 import { chromium } from "playwright";
 import sharp from "sharp";
 import { resolve } from "node:path";

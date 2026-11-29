@@ -1,10 +1,6 @@
 #!/usr/bin/env node
-// Regenerates the site's icons from the brand package copies in
-// src/assets/brand/. Where the package ships a hand-made PNG at the exact size
-// (16, 32, 48, 512) it is copied as is. 180 and 192 have no export, so sharp
-// renders them from app-icon.svg. The 16 px PNG is the small-size cut and is
-// used at 16 px only. favicon.svg gets the full mark, because a browser draws
-// an SVG favicon at any size, bookmark tiles included.
+// Regenerates public/ icons from src/assets/brand/: hand-made PNGs are copied,
+// sharp renders the 180 and 192 sizes from app-icon.svg. Run: npm run build:icons
 import sharp from "sharp";
 import { execFileSync } from "node:child_process";
 import { copyFileSync, readFileSync } from "node:fs";

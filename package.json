@@ -7,6 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "build:icons": "node scripts/build-icons.mjs",
+    "build:og": "node scripts/build-og-image.mjs",
     "astro": "astro",
     "check:contrast": "astro build && (astro preview --port 4321 & sleep 5) && node scripts/check-contrast.mjs; kill %1 2>/dev/null"
   },
