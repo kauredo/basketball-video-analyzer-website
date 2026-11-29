@@ -28,7 +28,7 @@ const clips: DemoClip[] = [
   { title: 'Horns into early drag', category: ['Offense', 'Pick & Roll'], color: '#DF5D9F', q: 'Q1', in: '03:12', len: '0:24' },
   { title: 'Weak-side cut off the stagger', category: ['Offense', 'Isolation'], color: '#B477AC', q: 'Q1', in: '07:48', len: '0:19' },
   { title: '2-3 zone, short corner leak', category: ['Defense', 'Zone Defense'], color: '#656392', q: 'Q2', in: '18:05', len: '0:31' },
-  { title: 'Transition, early rim run', category: ['Transition'], color: '#06954C', q: 'Q2', in: '24:40', len: '0:22', onScreen: true },
+  { title: 'Transition, early rim run', category: ['Transition'], color: '#1E5CF5', q: 'Q2', in: '24:40', len: '0:22', onScreen: true },
   { title: 'Box-out miss, #21 crashes', category: ['Rebounding', 'Offensive Rebound'], color: '#489A7B', q: 'Q2', in: '29:57', len: '0:14' },
   { title: 'Full-court press break', category: ['Defense', 'Press'], color: '#0B7E8C', q: 'Q3', in: '34:10', len: '0:28' },
   { title: 'Post seal, left block', category: ['Offense', 'Post Up'], color: '#945665', q: 'Q3', in: '41:15', len: '0:26' },
