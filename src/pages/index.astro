@@ -103,9 +103,11 @@ const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }>
 >
 
   <section class="max-w-[76rem] mx-auto px-4 sm:px-10 pt-4 sm:pt-5">
+    <!-- The text comes first in the source, so crawlers and screen readers
+         meet the H1 before the drawing's labels; order-last keeps the drawing
+         first on screen at every width. -->
     <div class="flex flex-col xl:flex-row xl:items-start xl:gap-8">
-      <HeroWorkspace />
-      <div class="flex-1 min-w-0 max-w-[40rem] pt-7 xl:pt-6">
+      <div class="order-last flex-1 min-w-0 max-w-[40rem] pt-7 xl:pt-6">
         <h1 class="font-display font-bold text-[2rem] md:text-[2.25rem] leading-[1.08] tracking-[-0.02em] text-warm-900">
           Break down basketball game film on your own laptop.
         </h1>
@@ -114,6 +116,7 @@ const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }>
         </p>
         <DownloadButton release={release} client:idle variant="hero" className="mt-6" />
       </div>
+      <HeroWorkspace />
     </div>
   </section>
 
