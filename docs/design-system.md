@@ -7,8 +7,8 @@ question an interview would ask.
 
 `DESIGN.md` is the other half of this pair. This file says who the product is
 for and what it should feel like; that one records the tokens a direction
-settled on. At the time of writing `DESIGN.md` is stale and describes a palette
-neither surface uses.
+settled on. `DESIGN.md` holds the tokens as of the 2026-11-28 rebrand: rust on
+paper, orange on ink, and the backboard-and-playhead mark.
 
 ## What the product is
 
@@ -22,7 +22,7 @@ Two surfaces:
   a scrub bar, a transport row, a hint line, a mark row, a timeline with
   per-category swimlanes, and two collapsible panels. This is the harder
   surface and the one that decides whether a direction works.
-- **`website/`**, an Astro marketing site. One landing page and six guide and
+- **`website/`**, an Astro marketing site. One landing page and ten guide and
   comparison pages that carry the search traffic.
 
 ## Audience
@@ -54,18 +54,30 @@ competitor could have, and a redesign that drops them is a regression:
 - **Z and M as a two-key vocabulary**, printed into the controls themselves:
   `Mark In (Z)`, `Mark Out (M)`, and the hint "Press Z to mark the start of a
   clip, M to mark the end."
-- **The `└` branch glyph in category chips.** Nested tags render as
-  `└ Pick & Roll`, `└ Zone Defense`, each outlined in its parent's colour.
+- **The `└` branch glyph in tree views** (timeline lanes, the category
+  manager). On a single line (cards, tables, the site) a path reads
+  `Offense › Pick & Roll`.
 - **Per-category timeline swimlanes**, one lane per category, coloured markers.
-- **The quarter row in Create Clip**: Q1 Q2 Q3 Q4 OT, with "Shot location
+- **The quarter row in Create Clip**: Q1 Q2 Q3 Q4 OT, with "Court location
   (optional)" beneath it.
 - **The first-person voice**, above.
-- **"This relies on YouTube's service and may not always work."** The best
+- **"This relies on YouTube and Vimeo and may not always work."** The best
   string in the app: it names the dependency and admits the failure mode.
 - **Space Grotesk on warm paper.** The site's type pairing is a real choice and
   the highest-scoring thing in the audit alongside the copy.
-- **The Select Project screen**: dashed green create affordance, solid card for
-  import, muted card for YouTube.
+- **The Select Project screen**: a two-pane launcher with last night's game
+  first.
+
+## Brand devices do a job
+
+The mark and the playhead track go where something is empty, loading or
+closing: an empty state, a progress bar, the end of the page. The net only
+hangs from the mark's hoop. None of them sits behind working UI.
+
+## Pattern rule
+
+The net appears in two places and one shape only, set out in section 6 of
+`DESIGN.md` ("Pattern and device").
 
 ## Aesthetic direction
 
@@ -96,19 +108,22 @@ Two properties the direction has to have:
   `#ff9800` / `#2196f3` has not chosen anything.
 - **Analytics-dashboard chrome.** Hero metric rows, KPI tiles, sparkline
   furniture. This is a cutting tool, not a stats product.
+- **Court line-work decoration on the site.** Arcs and keys drawn behind the
+  copy were tried and removed; at a contrast faint enough to sit behind text
+  they read as a rendering fault.
 
 ## Hard constraints
 
-- **The category palette owns the orange band.** The Basketball preset seeds
-  Offense `#FF5722`, Pick & Roll `#FF7043`, Isolation `#FF8A65`, Fast Break
-  `#FFAB91`, Post Up `#FFCCBC`. Whatever colour means "act here" cannot sit in
-  that band unless the presets are re-hued first.
+- **Rust and orange belong to the brand.** No category colour may sit near
+  them: the default palette keeps every colour at least ΔE 35 from rust and 28
+  from orange, so a category can never read as the accent.
 - **Category colour is identity, not decoration.** Ten default categories have
   to stay separable at chip size and in greyscale, because timeline markers
   currently carry colour as their only signal.
-- **The app ships to Windows, macOS and Linux.** It currently declares no
-  typeface and inherits the platform's. Roughly half the downloads are Windows,
-  so a direction tested only on a Mac is untested.
+- **The app ships to Windows, macOS and Linux.** It carries its own type,
+  IBM Plex Sans for the interface and IBM Plex Mono for numbers, so it looks
+  the same on all three. Roughly half the downloads are Windows, so a direction
+  tested only on a Mac is untested.
 - **Offline.** No webfont CDN at runtime; faces are self-hosted.
 - **11 locale files.** Any string-length assumption has to survive German and
   Greek.
