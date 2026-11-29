@@ -51,6 +51,9 @@ import Mark from '@/components/ui/Mark.astro';
        and GitHub live here. Same source as the footer, so the list cannot drift. -->
   <div id="nav-menu" hidden class="sm:hidden border-t border-warm-300 bg-warm-50">
     <nav aria-label="Guides" class="max-w-6xl mx-auto px-4 py-2 flex flex-col">
+      <!-- The app does not run on a phone, but a coach browsing on one still
+           needs a way to the download list to send to their laptop. -->
+      <a href="/#download" class="py-3 font-display font-medium text-warm-900 underline underline-offset-[3px]">Download for your laptop</a>
       {guides.map((g) => (
         <a href={g.href} class="py-3 text-warm-700 hover:text-warm-900 transition-colors">{g.label}</a>
       ))}
