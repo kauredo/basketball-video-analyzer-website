@@ -77,10 +77,16 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
       {/* The hero keeps two lines' height so a one-line Windows or Linux sublabel does not move the page. */}
       <span className={`flex flex-col items-start gap-0.5 ${variant === "hero" ? "justify-center min-h-[4.025rem]" : ""}`}>
         <span className="font-display font-bold text-[1.0625rem] leading-6 whitespace-nowrap">{plan.button.label}</span>
-        <span className={`font-mono font-normal text-[0.8125rem] leading-[1.2rem] whitespace-nowrap ${onInk ? "text-warm-700" : "text-warm-400"}`}>
+        {/* Off the hero the lines share one row, and wrap between lines (never inside one) when the window is narrow. */}
+        <span className={`font-mono font-normal text-[0.8125rem] leading-[1.2rem] ${onInk ? "text-warm-700" : "text-warm-400"}`}>
           {variant === "hero"
-            ? plan.button.lines.map((line) => <span key={line} className="block">{line}</span>)
-            : plan.button.lines.join(" · ")}
+            ? plan.button.lines.map((line) => <span key={line} className="block whitespace-nowrap">{line}</span>)
+            : plan.button.lines.map((line, i) => (
+                <Fragment key={line}>
+                  {i > 0 && " · "}
+                  <span className="whitespace-nowrap">{line}</span>
+                </Fragment>
+              ))}
         </span>
       </span>
     </a>
