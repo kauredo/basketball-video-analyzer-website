@@ -66,7 +66,8 @@ copying, republishing or reuse needs written permission.
     License 1.1, which stays with them. Their licence texts ship in those
     packages.
   - npm packages. Every dependency in package.json keeps its own licence.
-  - Game footage. The screenshots show the app playing film of real games.
+  - Game footage. The screenshots, and the frame in src/assets/footage/ that
+    the homepage's drawings of the app use, show film of real games.
     That footage belongs to whoever recorded it and is not licensed by this
     file.
   - Third-party photos. The repository contains none at the time of writing.

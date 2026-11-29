@@ -1,0 +1,463 @@
+---
+// The app's workspace drawn in markup; redraw it when the app's workspace changes.
+import { Image } from 'astro:assets';
+import Mark from '@/components/ui/Mark.astro';
+import footage from '@/assets/footage/simecq-lobos-3620.jpg';
+import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
+
+// Scrub bar positions as fractions of the game. The playhead covers 40 seconds
+// of game in a 40 second loop, so it moves at playback speed.
+const ANIMATED_SECONDS = 40;
+const game = toSeconds(demoGame.duration);
+const markIn = toSeconds(demoGame.markIn);
+const at = markIn + demoGame.markedSeconds;
+const fraction = (seconds: number) => (seconds / game).toFixed(4);
+const markLength = formatLength(demoGame.markedSeconds);
+const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fraction(at + ANIMATED_SECONDS)}; --loop: ${ANIMATED_SECONDS}s`;
+---
+
+<figure class="hero-fig" style={scrubVars}>
+  <div class="frame">
+    <div
+      class="app"
+      role="img"
+      aria-label={`The Basketball Video Analyzer workspace with the ${demoGame.title} game loaded: the video, the scrub bar, and a clip start marked at ${demoGame.markIn}, ${demoGame.markedSeconds} seconds marked so far, with the hint to press M where the play ends.`}
+    >
+      <div class="head wide-only">
+        <Mark class="head-mark" />
+        <span class="title">{demoGame.title}</span>
+        <span class="layout">
+          <span class="micro">Layout</span>
+          <span class="sep sep-tall"></span>
+          <span class="tab tab-on">Tag</span>
+          <span class="tab">Study</span>
+          <span class="tab">Scout</span>
+        </span>
+        <span class="grow"></span>
+        <span class="tools">
+          <span class="tool"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6.5h6l2 2h10v10H3z"/></svg>Select Project</span>
+          <span class="sep"></span>
+          <span class="icon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M15 5v14"/></svg></span>
+          <span class="icon icon-on"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 14h18"/><path d="M3 14h18v5H3z" fill="currentColor" stroke="none" opacity=".55"/></svg></span>
+          <span class="sep"></span>
+          <span class="tool">Stats</span>
+          <span class="tool">Settings</span>
+          <span class="icon mono help">?</span>
+        </span>
+      </div>
+
+      <div class="vid">
+        <Image
+          src={footage}
+          alt=""
+          class="vid-img"
+          widths={[480, 800, 1200]}
+          sizes="(min-width: 768px) 747px, 100vw"
+          format="webp"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+
+      <div class="scrub wide-only">
+        <span class="track"></span>
+        <span class="played"></span>
+        <span class="marked"></span>
+        <span class="bracket"></span>
+        <span class="mono in-label">{demoGame.markIn}</span>
+        <span class="playhead"><span class="dot"></span></span>
+      </div>
+
+      <div class="markrow">
+        <span class="mk-in"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4H8v16h6"/></svg>Mark In (Z)</span>
+        <span class="mk-read mono"><span class="muted">Mark In:</span> <span class="hot">{demoGame.markIn}</span><span class="muted gap">Duration:</span> <span class="hot">{markLength}</span></span>
+        <span class="mk-hint">Press <span class="kc">M</span> where the play ends.</span>
+        <span class="mk-out"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 4h6v16h-6"/></svg>Mark Out (M)</span>
+        <span class="mk-clear wide-only">Clear Marks (Esc)</span>
+      </div>
+    </div>
+  </div>
+  <figcaption class="caption">
+    <span class="wide-only">The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.</span>
+    <span class="narrow-only">The video and the marking controls. Z marks the start of a clip, M marks the end.</span>
+  </figcaption>
+</figure>
+
+<style>
+  .hero-fig {
+    --deep: theme("colors.warm.950");
+    --ground: theme("colors.warm.900");
+    --rule: theme("colors.ink.rule");
+    --rule-2: theme("colors.ink.rule-2");
+    --text: theme("colors.warm.50");
+    --text-2: theme("colors.warm.400");
+    --muted: theme("colors.warm.500");
+    --accent: theme("colors.primary.400");
+    /* The app is drawn at a fixed width and zoomed to fit the column. */
+    --z: 1;
+    margin: 0;
+    flex: none;
+    width: 100%;
+  }
+  .frame {
+    border: 1px solid var(--ground);
+    background: var(--ground);
+  }
+  .app {
+    width: 100%;
+    background: var(--ground);
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .mono {
+    font-family: theme("fontFamily.mono");
+    font-variant-numeric: tabular-nums;
+  }
+  .wide-only {
+    display: none;
+  }
+
+  .head {
+    height: 60px;
+    align-items: center;
+    padding: 0 12px 0 20px;
+    border-bottom: 1px solid var(--rule);
+    white-space: nowrap;
+  }
+  .head :global(.head-mark) {
+    width: 30px;
+    height: 30px;
+    flex: none;
+  }
+  .title {
+    margin-left: 12px;
+    font-family: theme("fontFamily.display");
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+  }
+  .layout {
+    margin-left: 32px;
+    display: flex;
+    align-items: center;
+    height: 60px;
+  }
+  .micro {
+    font-family: theme("fontFamily.mono");
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .sep {
+    width: 1px;
+    height: 20px;
+    background: var(--rule);
+    margin: 0 6px;
+  }
+  .sep-tall {
+    height: 18px;
+    margin: 0 6px 0 12px;
+  }
+  .tab {
+    height: 60px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    color: var(--text-2);
+  }
+  .tab-on {
+    padding-top: 2px;
+    font-weight: 600;
+    color: var(--text);
+    border-bottom: 2px solid var(--text);
+  }
+  .grow {
+    flex: 1;
+  }
+  .tools {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    color: var(--text-2);
+  }
+  .tool {
+    height: 34px;
+    padding: 0 9px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .icon-on {
+    color: var(--text);
+  }
+  .help {
+    font-size: 14px;
+  }
+
+  .vid {
+    aspect-ratio: 16 / 9;
+    background: var(--deep);
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .vid :global(.vid-img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .scrub {
+    height: 34px;
+    position: relative;
+    margin: 0 16px;
+    overflow: hidden;
+  }
+  .scrub > span {
+    position: absolute;
+  }
+  .track {
+    left: 0;
+    right: 0;
+    top: 20px;
+    height: 2px;
+    background: var(--rule-2);
+  }
+  /* The moving parts are drawn at full length and scaled or shifted, so they
+     animate on the compositor. Their resting state is the first frame. */
+  .played {
+    left: 0;
+    width: 100%;
+    top: 20px;
+    height: 2px;
+    background: var(--muted);
+    transform-origin: left;
+    transform: scaleX(var(--at));
+  }
+  .marked {
+    left: calc(var(--in) * 100%);
+    width: calc((var(--end) - var(--in)) * 100%);
+    top: 6px;
+    height: 22px;
+    background: var(--accent);
+    opacity: 0.3;
+    transform-origin: left;
+    transform: scaleX(calc((var(--at) - var(--in)) / (var(--end) - var(--in))));
+  }
+  .bracket {
+    left: calc(var(--in) * 100%);
+    top: 6px;
+    width: 5px;
+    height: 22px;
+    border: 2px solid var(--accent);
+    border-right: 0;
+  }
+  .in-label {
+    left: calc(var(--in) * 100%);
+    margin-left: -46px;
+    top: 0;
+    width: 42px;
+    text-align: right;
+    font-size: 11px;
+    line-height: 14px;
+    color: var(--accent);
+  }
+  .playhead {
+    left: 0;
+    width: 100%;
+    top: 15px;
+    transform: translateX(calc(var(--at) * 100%));
+  }
+  .dot {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    margin-left: -6px;
+    border-radius: 50%;
+    background: var(--text);
+  }
+
+  /* Phone: Mark In and Mark Out on one line, the readout and the hint under them. */
+  .markrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    row-gap: 10px;
+    padding: 12px 12px 14px;
+    border-top: 1px solid var(--rule);
+  }
+  .mk-in,
+  .mk-out {
+    height: 32px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .mk-in {
+    padding: 0 12px 0 9px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .mk-out {
+    margin-left: 8px;
+    padding: 0 13px 0 10px;
+    background: var(--accent);
+    color: var(--ground);
+    font-weight: 600;
+  }
+  .mk-read {
+    order: 8;
+    width: 100%;
+    font-size: 12px;
+  }
+  .muted {
+    color: var(--muted);
+  }
+  .hot {
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .gap {
+    margin-left: 10px;
+  }
+  .mk-hint {
+    order: 9;
+    width: 100%;
+    color: var(--text-2);
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .kc {
+    font-family: theme("fontFamily.mono");
+    font-size: 11px;
+    line-height: 16px;
+    color: var(--text-2);
+    border: 1px solid var(--rule-2);
+    padding: 0 4px;
+    margin: 0 1px;
+    min-width: 20px;
+    display: inline-block;
+    text-align: center;
+    white-space: nowrap;
+  }
+  .mk-clear {
+    margin-left: 4px;
+    height: 32px;
+    padding: 0 9px;
+    align-items: center;
+    color: var(--text-2);
+    white-space: nowrap;
+  }
+
+  .caption {
+    margin: 0;
+    padding-top: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: theme("colors.warm.700");
+    max-width: 34rem;
+  }
+
+  /* From md the whole cropped workspace shows; below it the header, scrub bar
+     and Clear Marks would be too small to read, so the phone crop holds. */
+  @media (min-width: 768px) {
+    .hero-fig {
+      --z: 0.73;
+      width: calc(940px * var(--z) + 2px);
+    }
+    .app {
+      zoom: var(--z);
+      width: 940px;
+    }
+    .wide-only {
+      display: flex;
+    }
+    .caption .wide-only {
+      display: inline;
+    }
+    .narrow-only {
+      display: none;
+    }
+    .vid {
+      aspect-ratio: auto;
+      height: 420px;
+    }
+    .vid :global(.vid-img) {
+      width: 747px;
+      height: 420px;
+    }
+    .markrow {
+      flex-wrap: nowrap;
+      height: 50px;
+      padding: 0 16px;
+      white-space: nowrap;
+    }
+    .mk-out {
+      margin-left: 14px;
+      order: 3;
+    }
+    .mk-read {
+      order: 1;
+      width: auto;
+      margin-left: 12px;
+    }
+    .mk-hint {
+      order: 2;
+      width: auto;
+      margin-left: 14px;
+      white-space: nowrap;
+      line-height: inherit;
+    }
+    .mk-clear {
+      order: 4;
+    }
+  }
+  @media (min-width: 880px) {
+    .hero-fig {
+      --z: 0.8404;
+    }
+  }
+  /* Below xl the copy sits under the figure, so the figure takes the column. */
+  @media (min-width: 1024px) {
+    .hero-fig {
+      --z: 1;
+    }
+  }
+  /* From xl the copy sits beside it. */
+  @media (min-width: 1280px) {
+    .hero-fig {
+      --z: 0.8404;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .playhead {
+      animation: ph var(--loop) linear infinite both;
+    }
+    .played {
+      animation: played var(--loop) linear infinite both;
+    }
+    .marked {
+      animation: marked var(--loop) linear infinite both;
+    }
+  }
+  @keyframes ph {
+    to { transform: translateX(calc(var(--end) * 100%)); }
+  }
+  @keyframes played {
+    to { transform: scaleX(var(--end)); }
+  }
+  @keyframes marked {
+    to { transform: scaleX(1); }
+  }
+</style>

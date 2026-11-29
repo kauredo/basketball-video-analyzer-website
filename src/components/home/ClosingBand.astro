@@ -1,0 +1,93 @@
+---
+import { DownloadButton } from '@/components/features/DownloadButton';
+import Mark from '@/components/ui/Mark.astro';
+import type { ReleaseInfo } from '@/types/github';
+
+interface Props { release: ReleaseInfo }
+const { release } = Astro.props;
+---
+
+<section id="download" class="ground-ink bg-warm-900 text-warm-50 scroll-mt-16 sm:scroll-mt-20">
+  <div class="band max-w-[76rem] mx-auto px-4 sm:px-10">
+    <div class="grid grid-cols-1 lg:grid-cols-7 gap-8 lg:items-end">
+      <div class="lg:col-span-4">
+        <h2 class="font-display font-bold text-[2rem] lg:text-[2.75rem] leading-[1.05] tracking-[-0.02em] text-warm-50">Free, and the code is public.</h2>
+        <p class="mt-2 mb-6 font-display font-medium text-[1.375rem] text-warm-400">Your film stays on your computer.</p>
+        <p class="text-[1.0625rem] leading-relaxed text-warm-400 max-w-[36rem]">
+          There is no account and no paid version, and the code is on GitHub under the AGPL. If something breaks or you want a feature, open an issue there.
+        </p>
+        <DownloadButton release={release} client:idle variant="band" className="mt-8" />
+      </div>
+
+      <!-- The mark, its board level with the heading, and the net's knots
+           hanging under the hoop, one knot under the tip. -->
+      <div class="hoop lg:col-span-3" aria-hidden="true">
+        <div class="hoop-net"></div>
+        <div class="hoop-mark"><Mark class="block w-full h-full" /></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .band {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .hoop {
+    --w: 146px;
+    position: relative;
+    order: -1;
+    height: calc(var(--w) * 1.12);
+    margin-top: calc(var(--w) * -0.13);
+  }
+  .hoop-mark {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--w);
+    height: var(--w);
+    color: theme("colors.warm.400");
+  }
+  .hoop-net {
+    position: absolute;
+    left: calc(var(--w) * 0.25);
+    width: calc(var(--w) * 0.5);
+    top: calc(var(--w) * 0.85);
+    bottom: 0;
+    background: url(/brand/net-ink.svg) repeat;
+    background-size: 32px 19.2px;
+    background-position: calc(var(--w) * 0.25 - 8px) 1px;
+    clip-path: polygon(0 0, 100% 0, 70% 100%, 30% 100%);
+    -webkit-mask-image: linear-gradient(#000 55%, transparent);
+    mask-image: linear-gradient(#000 55%, transparent);
+  }
+
+  @media (min-width: 1024px) {
+    .band {
+      padding-top: 5rem;
+      padding-bottom: 5rem;
+    }
+    .hoop {
+      --w: 364px;
+      order: 0;
+      height: auto;
+      margin-top: 0;
+      align-self: stretch;
+    }
+    .hoop-mark {
+      left: auto;
+      right: 0;
+      top: calc(var(--w) * -0.13);
+    }
+    /* Ends 24px above the band's bottom edge, inside its 5rem padding. */
+    .hoop-net {
+      left: auto;
+      right: calc(var(--w) * 0.35);
+      width: calc(var(--w) * 0.3);
+      top: calc(var(--w) * 0.72);
+      bottom: calc(24px - 5rem);
+      background-position: calc(var(--w) * 0.15 - 8px) 1px;
+    }
+  }
+</style>

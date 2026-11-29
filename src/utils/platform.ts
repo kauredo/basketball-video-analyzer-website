@@ -1,4 +1,5 @@
-import type { Platform, Architecture, PlatformAsset } from "@/types/github";
+import type { Platform, Architecture, PlatformAsset, ReleaseInfo } from "@/types/github";
+import { RELEASES_URL } from "./fallback.ts";
 
 export interface NavigatorLike {
   userAgent: string;
@@ -59,8 +60,19 @@ export function getPlatformDisplayName(platform: Platform): string {
 }
 
 export function getDownloadLabel(platform: Platform): string {
-  const name = getPlatformDisplayName(platform);
-  return platform === "macos" ? `${name} (Apple Silicon)` : name;
+  return platform === "macos" ? "Mac" : getPlatformDisplayName(platform);
+}
+
+/** The desktop platforms other than this one; all three when it is unknown or a phone. */
+export function otherPlatforms(platform: Platform): Array<"windows" | "macos" | "linux"> {
+  const all = ["windows", "macos", "linux"] as const;
+  return all.filter(p => p !== platform);
+}
+
+/** The lines under the button label. The Mac build names its chip on a line of its own. */
+export function platformSublabel(platform: Platform, version: string, size: string): string[] {
+  const line = `${version} · ${size}`;
+  return platform === "macos" ? ["Apple Silicon (M1 or newer)", line] : [line];
 }
 
 export function formatFileSize(bytes: number): string {
@@ -68,7 +80,7 @@ export function formatFileSize(bytes: number): string {
   if (bytes === 0) return "0 Bytes";
 
   const i = Math.floor(Math.log(bytes) / Math.log(1024));
-  const size = (bytes / Math.pow(1024, i)).toFixed(1);
+  const size = (bytes / Math.pow(1024, i)).toFixed(i >= 2 ? 0 : 1);
 
   return `${size} ${sizes[i]}`;
 }
@@ -116,4 +128,88 @@ export function getRecommendedDownload(
   }
 
   return platformOptions[0];
+}
+
+export type Desktop = "windows" | "macos" | "linux";
+export type DownloadVariant = "plain" | "hero" | "band";
+
+const DESKTOPS: Desktop[] = ["windows", "macos", "linux"];
+const listFormat = new Intl.ListFormat("en", { type: "conjunction" });
+
+/** A link the download block renders, with what analytics records for it. */
+export interface DownloadLink {
+  href: string;
+  label: string;
+  platform: string;
+  fileType: string;
+}
+
+export interface DownloadPlan {
+  phone: boolean;
+  /** The big button. A phone gets none: there is no installer it can run. */
+  button: (DownloadLink & { lines: string[] }) | null;
+  /** The Intel DMG, offered under the button on a Mac when the release has one. */
+  intel: DownloadLink | null;
+  /** "Also for" when the button has a file, then the platform links. */
+  othersPrefix: string;
+  others: DownloadLink[];
+}
+
+/** What the download block shows for this variant, platform and release. */
+export function getDownloadPlan(
+  variant: DownloadVariant,
+  platform: Platform,
+  release: ReleaseInfo,
+): DownloadPlan {
+  if (platform === "mobile") {
+    return {
+      phone: true,
+      button: null,
+      intel: null,
+      othersPrefix: "",
+      others: DESKTOPS.map(p => ({
+        href: RELEASES_URL,
+        label: getPlatformDisplayName(p),
+        platform: p,
+        fileType: "release-page-mobile",
+      })),
+    };
+  }
+
+  const recommended = getRecommendedDownload(release.platforms, platform);
+  // A desktop the release has no file for, or the server render: the button
+  // goes to the releases page.
+  const lines = recommended
+    ? platformSublabel(platform, release.version, formatFileSize(recommended.size))
+    : variant === "hero"
+      ? [listFormat.format(DESKTOPS.map(getPlatformDisplayName)), release.version]
+      : [release.version];
+  const intelMac = platform === "macos" ? getIntelMacDownload(release.platforms) : null;
+
+  return {
+    phone: false,
+    button: {
+      href: recommended?.url ?? RELEASES_URL,
+      label: recommended ? `Download for ${getDownloadLabel(platform)}` : "Download",
+      platform,
+      fileType: recommended?.fileType ?? "release-page",
+      lines,
+    },
+    intel: intelMac && {
+      href: intelMac.url,
+      label: "Intel Mac? Download the Intel build",
+      platform: "macos-x64",
+      fileType: intelMac.fileType,
+    },
+    othersPrefix: recommended ? "Also for " : "",
+    others: (recommended ? otherPlatforms(platform) : DESKTOPS).map(p => {
+      const asset = getRecommendedDownload(release.platforms, p);
+      return {
+        href: asset?.url ?? RELEASES_URL,
+        label: getPlatformDisplayName(p),
+        platform: p,
+        fileType: asset?.fileType ?? "release-page",
+      };
+    }),
+  };
 }
