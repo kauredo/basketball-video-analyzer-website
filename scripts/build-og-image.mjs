@@ -1,5 +1,7 @@
 #!/usr/bin/env node
-// Renders scripts/og-image.html at 1200x630 to public/images/og-image.jpg.
+// Renders scripts/og-image.html at 1200x630 to public/images/og-image-2026-11.jpg.
+// Social sites cache a card by its URL, so a changed card gets a new dated file
+// name here and in BaseLayout.astro.
 // Uses Chrome through playwright, else its own Chromium. Run: npm run build:og
 import { chromium } from "playwright";
 import sharp from "sharp";
@@ -15,5 +17,5 @@ const plexLoaded = await page.evaluate(() => document.fonts.check('26px "IBM Ple
 if (!plexLoaded) throw new Error("IBM Plex Mono did not load; check the @font-face path in og-image.html");
 const png = await page.screenshot({ type: "png" });
 await browser.close();
-await sharp(png).jpeg({ quality: 86, mozjpeg: true }).toFile("public/images/og-image.jpg");
-console.log("public/images/og-image.jpg 1200x630");
+await sharp(png).jpeg({ quality: 86, mozjpeg: true }).toFile("public/images/og-image-2026-11.jpg");
+console.log("public/images/og-image-2026-11.jpg 1200x630");
