@@ -1,6 +1,6 @@
 import type { ReleaseInfo } from "@/types/github";
 
-const RELEASES_URL =
+export const RELEASES_URL =
   "https://github.com/kauredo/basketball-video-analyzer/releases/latest";
 
 // Asset file names carry the version, so these point at the releases page

@@ -6,7 +6,7 @@ import { guides } from '@/data/guides';
 import presentImg from '@/assets/screenshots/present-mode.png';
 import HeroStage from '@/components/ui/HeroStage.astro';
 import { getCachedLatestRelease } from '@/utils/cache';
-import { fallbackReleaseData } from '@/utils/fallback';
+import { fallbackReleaseData, RELEASES_URL } from '@/utils/fallback';
 import { jsonLd } from '@/utils/jsonLd';
 
 import videoCuttingImg from '@/assets/screenshots/video-cutting-interface.png';
@@ -70,7 +70,7 @@ const softwareSchema = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   isAccessibleForFree: true,
   license: 'https://www.gnu.org/licenses/agpl-3.0.html',
-  downloadUrl: 'https://github.com/kauredo/basketball-video-analyzer/releases/latest',
+  downloadUrl: RELEASES_URL,
   installUrl: 'https://basketballvideoanalyzer.com/#download',
   screenshot: absolute(videoCuttingImg),
   inLanguage: ['en', 'pt', 'es', 'fr', 'it', 'de', 'el', 'lt', 'sl', 'sr', 'tr'],
@@ -94,11 +94,11 @@ const faq = [
   },
   {
     q: 'Does it upload my game film anywhere?',
-    a: 'No. Videos, clips and projects stay in folders on your own computer. The app goes online only to check for updates, to import a YouTube video when you paste a link, and to send feedback when you write some.',
+    a: 'No. Videos, clips and projects stay in folders on your own computer. The app goes online only to check for updates, to import a YouTube or Vimeo video when you paste a link, and to send feedback when you write some.',
   },
   {
     q: 'Does it work offline?',
-    a: 'Yes, apart from YouTube import and update checks. Cutting, tagging, drawing and exporting all run on your machine.',
+    a: 'Yes, apart from YouTube or Vimeo import, update checks and sending feedback. Cutting, tagging, drawing and exporting all run on your machine.',
   },
   {
     q: 'Does it run on Mac and Windows?',
@@ -151,7 +151,7 @@ const faqSchema = {
         </div>
 
         <div class="mt-8 lg:mt-0 lg:shrink-0">
-          <DownloadButton release={release} client:idle />
+          <DownloadButton release={release} client:idle phone="note" />
           <p class="text-sm text-warm-900 mt-4">
             <a href="#download" class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">Windows, macOS, and Linux</a>
             &middot; Free &amp; open source
@@ -206,7 +206,7 @@ const faqSchema = {
             <h3 class="font-display font-semibold text-warm-900">Mark clips with keyboard shortcuts</h3>
           </div>
           <p class="text-warm-700 text-sm leading-relaxed">
-            Z marks the start, M marks the end, Space plays. Arrow keys step one frame.
+            Z marks the start, M marks the end, Space plays. Arrow keys skip five seconds; Shift and an arrow steps one frame.
           </p>
         </div>
 
@@ -516,7 +516,7 @@ const faqSchema = {
         </p>
 
         <div class="flex flex-col sm:flex-row items-start justify-center gap-4 mb-8">
-          <DownloadButton release={release} client:idle />
+          <DownloadButton release={release} client:idle phone="none" />
           <a
             href="https://github.com/kauredo/basketball-video-analyzer"
             target="_blank"
@@ -533,7 +533,10 @@ const faqSchema = {
         </div>
 
         <p class="text-sm text-warm-700">
-          Windows, macOS, and Linux &middot; {release.version}
+          <a href={RELEASES_URL} class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">Windows</a>,
+          <a href={RELEASES_URL} class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">macOS</a>, and
+          <a href={RELEASES_URL} class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">Linux</a>
+          &middot; {release.version}
         </p>
       </div>
     </div>

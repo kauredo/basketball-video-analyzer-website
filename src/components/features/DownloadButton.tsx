@@ -6,6 +6,7 @@ import {
   getRecommendedDownload,
   getIntelMacDownload,
 } from "@/utils/platform";
+import { RELEASES_URL } from "@/utils/fallback";
 import type { ReleaseInfo, PlatformAsset, Platform } from "@/types/github";
 
 interface DownloadButtonProps {
@@ -14,6 +15,19 @@ interface DownloadButtonProps {
   size?: "md" | "lg";
   showVersion?: boolean;
   showSize?: boolean;
+  phone?: "full" | "note" | "none";
+}
+
+function trackDownload(platform: string, version: string, fileType?: string) {
+  if (typeof window !== "undefined" && "gtag" in window) {
+    (window as any).gtag("event", "download", {
+      event_category: "engagement",
+      event_label: `${platform}-${version}`,
+      platform,
+      version,
+      file_type: fileType,
+    });
+  }
 }
 
 export function DownloadButton({
@@ -22,6 +36,7 @@ export function DownloadButton({
   size = "lg",
   showVersion = true,
   showSize = true,
+  phone = "full",
 }: DownloadButtonProps) {
   const [userPlatform, setUserPlatform] = useState<Platform>("unknown");
   const [recommendedDownload, setRecommendedDownload] =
@@ -36,32 +51,13 @@ export function DownloadButton({
 
   const handleDownload = () => {
     if (recommendedDownload) {
-      // Track download event
-      if (typeof window !== "undefined" && "gtag" in window) {
-        (window as any).gtag("event", "download", {
-          event_category: "engagement",
-          event_label: `${userPlatform}-${release.version}`,
-          platform: userPlatform,
-          version: release.version,
-          file_type: recommendedDownload.fileType,
-        });
-      }
-
-      // Trigger download
+      trackDownload(userPlatform, release.version, recommendedDownload.fileType);
       window.open(recommendedDownload.url, "_blank");
     }
   };
 
   const handleIntelDownload = () => {
-    if (typeof window !== "undefined" && "gtag" in window) {
-      (window as any).gtag("event", "download", {
-        event_category: "engagement",
-        event_label: `macos-x64-${release.version}`,
-        platform: "macos",
-        version: release.version,
-        file_type: intelMac?.fileType,
-      });
-    }
+    trackDownload("macos-x64", release.version, intelMac?.fileType);
   };
 
   // Platform icons
@@ -93,6 +89,23 @@ export function DownloadButton({
         );
     }
   };
+
+  if (userPlatform === "mobile") {
+    if (phone === "none") return null;
+    const link = "underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900";
+    return (
+      <span className={`inline-flex flex-col items-start gap-2 ${className}`}>
+        <span className="text-warm-900">It runs on a laptop or desktop, not on a phone.</span>
+        {phone === "full" && (
+          <span className="text-sm text-warm-700">
+            <a href={RELEASES_URL} className={link} onClick={() => trackDownload("windows", release.version, "release-page")}>Windows</a>,{" "}
+            <a href={RELEASES_URL} className={link} onClick={() => trackDownload("macos", release.version, "release-page")}>macOS</a>, and{" "}
+            <a href={RELEASES_URL} className={link} onClick={() => trackDownload("linux", release.version, "release-page")}>Linux</a>
+          </span>
+        )}
+      </span>
+    );
+  }
 
   if (!recommendedDownload) {
     return (

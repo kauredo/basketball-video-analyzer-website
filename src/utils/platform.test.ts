@@ -1,7 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseAssets } from "./assets.ts";
-import { getRecommendedDownload, getIntelMacDownload } from "./platform.ts";
+import {
+  getRecommendedDownload,
+  getIntelMacDownload,
+  platformFromNavigator,
+  detectPlatform,
+} from "./platform.ts";
 
 const release = (names: string[]) =>
   parseAssets(
@@ -39,14 +44,16 @@ test("the Intel DMG is found when it ships, and only then", () => {
   assert.equal(getIntelMacDownload(release(["BasketballVideoAnalyzer.dmg"])), null);
 });
 
-const withUserAgent = (ua: string, run: () => void) => {
-  (globalThis as any).window = { navigator: { userAgent: ua, platform: "Linux" } };
+const withNavigator = (navigator: object, run: () => void) => {
+  (globalThis as any).window = { navigator };
   try {
     run();
   } finally {
     delete (globalThis as any).window;
   }
 };
+const withUserAgent = (ua: string, run: () => void) =>
+  withNavigator({ userAgent: ua, platform: "Linux" }, run);
 
 test("Linux picks the package for its own architecture", () => {
   const linux = release([
@@ -59,4 +66,80 @@ test("Linux picks the package for its own architecture", () => {
   withUserAgent("Mozilla/5.0 (X11; Linux aarch64)", () =>
     assert.equal(getRecommendedDownload(linux, "linux")?.architecture, "arm64"),
   );
+});
+
+const IPHONE_UA =
+  "Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1";
+const MAC_UA =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15";
+
+test("an iPhone is a phone, not a Mac", () => {
+  assert.equal(platformFromNavigator({ userAgent: IPHONE_UA, platform: "iPhone", maxTouchPoints: 5 }), "mobile");
+});
+
+test("an iPad asking for the desktop site is still a tablet", () => {
+  assert.equal(platformFromNavigator({ userAgent: MAC_UA, platform: "MacIntel", maxTouchPoints: 5 }), "mobile");
+});
+
+test("an Android phone is a phone, not Linux", () => {
+  const ua =
+    "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36";
+  assert.equal(platformFromNavigator({ userAgent: ua, platform: "Linux armv81", maxTouchPoints: 5 }), "mobile");
+});
+
+test("a Mac without touch is a Mac", () => {
+  assert.equal(platformFromNavigator({ userAgent: MAC_UA, platform: "MacIntel", maxTouchPoints: 0 }), "macos");
+});
+
+test("a Windows PC is Windows", () => {
+  const ua =
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  assert.equal(platformFromNavigator({ userAgent: ua, platform: "Win32", maxTouchPoints: 0 }), "windows");
+});
+
+test("a Linux desktop is Linux", () => {
+  const ua =
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  assert.equal(platformFromNavigator({ userAgent: ua, platform: "Linux x86_64", maxTouchPoints: 0 }), "linux");
+});
+
+test("a phone gets no recommended download", () => {
+  assert.equal(getRecommendedDownload(both, "mobile"), null);
+});
+
+test("detectPlatform reads an iPhone as a phone", () => {
+  withUserAgent(IPHONE_UA, () => assert.equal(detectPlatform(), "mobile"));
+});
+
+test("detectPlatform without a window is unknown", () => {
+  assert.equal(detectPlatform(), "unknown");
+});
+
+test("detectPlatform reads a touch Mac as an iPad", () => {
+  withNavigator({ userAgent: MAC_UA, platform: "MacIntel", maxTouchPoints: 5 }, () =>
+    assert.equal(detectPlatform(), "mobile"),
+  );
+});
+
+test("a Mac with one touch point or none reported is a Mac", () => {
+  assert.equal(platformFromNavigator({ userAgent: MAC_UA, platform: "MacIntel", maxTouchPoints: 1 }), "macos");
+  assert.equal(platformFromNavigator({ userAgent: MAC_UA, platform: "MacIntel" }), "macos");
+});
+
+test("a navigator without platform still resolves from the user agent", () => {
+  assert.equal(platformFromNavigator({ userAgent: MAC_UA }), "macos");
+  assert.equal(platformFromNavigator({ userAgent: "" }), "unknown");
+});
+
+test("an iPad and an Android tablet are phones for download purposes", () => {
+  const ipad =
+    "Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1";
+  const androidTablet =
+    "Mozilla/5.0 (Linux; Android 14; SM-X710) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  assert.equal(platformFromNavigator({ userAgent: ipad, platform: "iPad", maxTouchPoints: 5 }), "mobile");
+  assert.equal(platformFromNavigator({ userAgent: androidTablet, platform: "Linux aarch64", maxTouchPoints: 10 }), "mobile");
+});
+
+test("an unknown platform gets no recommended download", () => {
+  assert.equal(getRecommendedDownload(both, "unknown"), null);
 });
