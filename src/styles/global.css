@@ -52,10 +52,6 @@
     @apply bg-warm-50 text-warm-900 hover:bg-warm-100;
   }
 
-  .btn-lg {
-    @apply text-[1.0625rem];
-  }
-
   /* A link inside a line of text: the underline sits in rule-2 and takes the
      text colour on hover. */
   .plat {

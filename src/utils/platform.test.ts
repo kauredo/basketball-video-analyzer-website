@@ -1,11 +1,13 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseAssets } from "./assets.ts";
+import { RELEASES_URL } from "./fallback.ts";
 import {
   getRecommendedDownload,
   getIntelMacDownload,
   platformFromNavigator,
   detectPlatform,
+  getDownloadPlan,
   otherPlatforms,
   getDownloadLabel,
   formatFileSize,
@@ -167,4 +169,94 @@ test("file sizes round to whole megabytes and keep a decimal for kilobytes", () 
 test("the Mac sublabel names the chip on its own line", () => {
   assert.deepEqual(platformSublabel("macos", "1.17.0", "208 MB"), ["Apple Silicon (M1 or newer)", "1.17.0 · 208 MB"]);
   assert.deepEqual(platformSublabel("windows", "1.17.0", "210 MB"), ["1.17.0 · 210 MB"]);
+});
+
+const DL = "https://github.com/kauredo/basketball-video-analyzer/releases/download/v1.17.0/";
+const fullRelease = (names: string[]) => ({
+  version: "1.17.0",
+  releaseDate: new Date("2026-11-28"),
+  releaseNotes: "",
+  isPrerelease: false,
+  downloadCount: 0,
+  platforms: parseAssets(
+    names.map((name, id) => ({
+      id,
+      name,
+      browser_download_url: DL + name,
+      size: 218045867,
+      download_count: 0,
+      content_type: "application/octet-stream",
+    })),
+  ),
+});
+const everything = fullRelease([
+  "BasketballVideoAnalyzer.dmg",
+  "BasketballVideoAnalyzer-x64.dmg",
+  "BasketballVideoAnalyzer-1.17.0.Setup.exe",
+  "basketball-video-analyzer_1.17.0_amd64.deb",
+]);
+const noIntel = fullRelease(["BasketballVideoAnalyzer.dmg", "BasketballVideoAnalyzer-1.17.0.Setup.exe"]);
+const VARIANTS = ["plain", "hero", "band"] as const;
+
+test("a phone is never offered an installer URL", () => {
+  for (const variant of VARIANTS) {
+    const plan = getDownloadPlan(variant, "mobile", everything);
+    assert.equal(plan.phone, true);
+    assert.equal(plan.button, null);
+    assert.equal(plan.intel, null);
+    assert.deepEqual(plan.others.map((l) => l.label), ["Windows", "macOS", "Linux"]);
+    for (const link of plan.others) {
+      assert.equal(link.href, RELEASES_URL);
+      assert.equal(link.fileType, "release-page-mobile");
+    }
+  }
+});
+
+test("a Mac gets the Apple Silicon DMG and the Intel link when an Intel DMG ships", () => {
+  const plan = getDownloadPlan("hero", "macos", everything);
+  assert.equal(plan.button?.href, DL + "BasketballVideoAnalyzer.dmg");
+  assert.equal(plan.button?.label, "Download for Mac");
+  assert.deepEqual(plan.button?.lines, ["Apple Silicon (M1 or newer)", "1.17.0 · 208 MB"]);
+  assert.equal(plan.intel?.href, DL + "BasketballVideoAnalyzer-x64.dmg");
+  assert.equal(plan.intel?.platform, "macos-x64");
+  assert.equal(plan.othersPrefix, "Also for ");
+  assert.deepEqual(plan.others.map((l) => l.platform), ["windows", "linux"]);
+});
+
+test("a Mac gets no Intel link when no Intel DMG ships", () => {
+  assert.equal(getDownloadPlan("hero", "macos", noIntel).intel, null);
+});
+
+test("Windows gets the installer and links to the other two", () => {
+  const plan = getDownloadPlan("band", "windows", everything);
+  assert.equal(plan.button?.href, DL + "BasketballVideoAnalyzer-1.17.0.Setup.exe");
+  assert.equal(plan.button?.label, "Download for Windows");
+  assert.deepEqual(plan.button?.lines, ["1.17.0 · 208 MB"]);
+  assert.equal(plan.intel, null);
+  assert.deepEqual(plan.others.map((l) => l.platform), ["macos", "linux"]);
+});
+
+test("Linux gets the .deb", () => {
+  const plan = getDownloadPlan("plain", "linux", everything);
+  assert.equal(plan.button?.href, DL + "basketball-video-analyzer_1.17.0_amd64.deb");
+  assert.equal(plan.button?.label, "Download for Linux");
+});
+
+test("an unknown desktop gets the releases page and all three platforms", () => {
+  const hero = getDownloadPlan("hero", "unknown", everything);
+  assert.equal(hero.button?.href, RELEASES_URL);
+  assert.equal(hero.button?.label, "Download");
+  assert.equal(hero.button?.fileType, "release-page");
+  assert.deepEqual(hero.button?.lines, ["Windows, macOS, and Linux", "1.17.0"]);
+  assert.equal(hero.othersPrefix, "");
+  assert.deepEqual(hero.others.map((l) => l.platform), ["windows", "macos", "linux"]);
+  assert.deepEqual(getDownloadPlan("plain", "unknown", everything).button?.lines, ["1.17.0"]);
+});
+
+test("a desktop the release has no file for keeps its own platform in analytics", () => {
+  const plan = getDownloadPlan("band", "linux", noIntel);
+  assert.equal(plan.button?.href, RELEASES_URL);
+  assert.equal(plan.button?.platform, "linux");
+  assert.equal(plan.button?.fileType, "release-page");
+  assert.equal(plan.others.find((l) => l.platform === "linux")?.href, RELEASES_URL);
 });
