@@ -28,7 +28,7 @@ const softwareSchema = {
   description: 'A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.',
   url: 'https://basketballvideoanalyzer.com/',
   applicationCategory: 'SportsApplication',
-  operatingSystem: 'Windows, macOS (Apple Silicon), Linux',
+  operatingSystem: 'Windows, macOS (Apple Silicon and Intel), Linux',
   softwareVersion: release.version,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   isAccessibleForFree: true,
@@ -90,7 +90,7 @@ const faqSchema = {
 
 const requirements = [
   { os: 'Windows', need: 'Windows 10 or later, 64-bit' },
-  { os: 'macOS', need: 'macOS 11 or later, Apple Silicon only (M1 or newer). There is no build for Intel Macs.' },
+  { os: 'macOS', need: 'macOS 11 or later, on Apple Silicon or Intel' },
   { os: 'Linux', need: '64-bit, .deb (Ubuntu 18.04 or later) or .rpm' },
   { os: 'Memory and disk', need: '4 GB of RAM (8 GB recommended), 2 GB free plus room for your clips' },
 ];

@@ -138,7 +138,7 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
       if (plan.phone) {
         const fileTypes: Record<Desktop, string> = {
           windows: ".exe",
-          macos: ".dmg, Apple Silicon",
+          macos: ".dmg, Apple Silicon or Intel",
           linux: ".deb or .rpm",
         };
         return (
