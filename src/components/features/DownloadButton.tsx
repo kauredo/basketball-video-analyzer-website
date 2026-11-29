@@ -104,6 +104,14 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
   );
 
   const phoneSentence = "It runs on a laptop or desktop, not on a phone.";
+  // A phone has nothing to install, so its button goes to the homepage's
+  // download list, where the coach can pick the file for their laptop.
+  const phoneButton = (
+    <a href="/#download" className="download-btn min-h-11 font-display font-bold text-[1.0625rem]">
+      <DownloadIcon />
+      Get it for your laptop
+    </a>
+  );
 
   switch (variant) {
     case "plain":
@@ -111,6 +119,7 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
         return (
           <span className={`inline-flex flex-col items-start gap-2 ${className}`}>
             <span className="text-warm-900">{phoneSentence}</span>
+            {phoneButton}
             <span className="text-sm text-warm-700">{others}</span>
           </span>
         );
@@ -125,7 +134,12 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
     case "hero":
       return (
         <div className={`flex flex-col items-start ${className}`}>
-          {plan.phone ? <p className="text-base leading-normal text-warm-900">{phoneSentence}</p> : button}
+          {plan.phone ? (
+            <>
+              <p className="mb-3 text-base leading-normal text-warm-900">{phoneSentence}</p>
+              {phoneButton}
+            </>
+          ) : button}
           {intelLink}
           <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm leading-normal text-warm-700">
             <span>{others}</span>
