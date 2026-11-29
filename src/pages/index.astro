@@ -50,7 +50,7 @@ const softwareSchema = {
 };
 
 // Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
-// `wide` spans two columns, so the grid fills 3 + 2 with no hole.
+// Six answers fill the three-column grid as 3 + 3.
 const faq = [
   {
     q: 'Is it really free?',
@@ -65,9 +65,12 @@ const faq = [
     a: 'Yes, apart from YouTube or Vimeo import, update checks and sending feedback. Cutting, tagging, drawing and exporting all run on your machine.',
   },
   {
+    q: 'Does it run on Mac and Windows?',
+    a: 'Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64.',
+  },
+  {
     q: 'Can I export to Sportscode, Hudl or Excel?',
     a: 'Clips export as MP4 files, one folder per category, which you can upload to Hudl, Google Drive or anywhere else. The clip list exports as CSV for Excel or Google Sheets, as JSON, or as a Sportscode-compatible timeline XML. There is no direct upload to Hudl.',
-    wide: true,
   },
   {
     q: 'Which video files does it open?',
@@ -172,8 +175,8 @@ const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }>
     <div class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:py-[4.5rem]">
       <h2 id="faq-heading" class="font-display font-bold text-[1.75rem] leading-tight mb-6">Questions coaches ask</h2>
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 border-t border-warm-900 pt-6">
-        {faq.map(({ q, a, wide }) => (
-          <div class:list={[wide && 'lg:col-span-2']}>
+        {faq.map(({ q, a }) => (
+          <div>
             <h3 class="font-display font-bold text-[1.0625rem] mb-2">{q}</h3>
             <p class="text-[0.9375rem] leading-[1.55] text-warm-700">{a}</p>
           </div>
