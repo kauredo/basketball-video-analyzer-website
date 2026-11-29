@@ -28,7 +28,7 @@ At build time `src/utils/github.ts` reads the latest release of the app repo fro
 
 ## Layout
 
-- `src/pages/`: the home page plus six guide pages (Hudl alternatives, film breakdown, scouting, and so on). `src/data/guides.ts` is the one list of guides; the footer and the related-guides block read it.
+- `src/pages/`: the home page plus ten guide pages (Hudl alternatives, film breakdown, scouting, and so on). `src/data/guides.ts` is the one list of guides; the nav menu, the homepage, the footer and the related-guides block read it.
 - `src/layouts/BaseLayout.astro`: meta tags, JSON-LD, analytics.
 - `public/llms.txt`: the summary answer engines read.
 - `docs/DESIGN.md` and `docs/design-system.md`: the visual system the site shares with the app.

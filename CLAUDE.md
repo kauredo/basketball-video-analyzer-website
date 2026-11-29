@@ -6,7 +6,7 @@ Astro 5 static site for the free desktop app. The app lives in `../app` (its own
 - Every URL ends in a slash (`trailingSlash: "always"`, plan 001). Internal links and JSON-LD URLs use the slash form.
 - `src/data/guides.ts` is the one list of guide pages. Add a page there and in `public/llms.txt`.
 - A tagged app release pings the Vercel deploy hook, which rebuilds the site with the new version. A push to `main` deploys too.
-- `docs/design-system.md` says who the site is for; `docs/DESIGN.md` holds the tokens (Scorebook: warm paper, teal accent, 1px rules). Match them.
+- `docs/design-system.md` says who the site is for; `docs/DESIGN.md` holds the tokens (Scorebook: paper and ink, rust on paper and orange on ink, 1px rules). Match them.
 - Copy is read by coaches and by answer engines. Plain sentences, no em dashes, no invented numbers or competitor prices without a source and a date.
 - Conventional commits, squash-merged PRs. Screenshots for PRs go on the `pr-assets` branch; never delete it.
 - Audit, Nov 2026: `docs/audit-2026-11.md` lists open work, won't-do decisions and competitors; open work has plans in `plans/` (most live in the app repo).
