@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseAssets } from "./assets.ts";
+import { RELEASES_URL } from "./fallback.ts";
 
 const names = [
   "basketball-video-analyzer-1.13.0-1.x86_64.rpm",
@@ -61,4 +62,34 @@ test("Windows and Linux files keep x64", () => {
 
 test("manifests and nupkg are skipped", () => {
   assert.equal(parsed.length, 5);
+});
+
+const withUrl = (browser_download_url: string) =>
+  parseAssets([
+    {
+      id: 1,
+      name: "BasketballVideoAnalyzer.dmg",
+      browser_download_url,
+      size: 1,
+      download_count: 0,
+      content_type: "application/octet-stream",
+    },
+  ])[0].url;
+
+test("a file in this repo's releases keeps its URL", () => {
+  const url =
+    "https://github.com/kauredo/basketball-video-analyzer/releases/download/v1.17.0/BasketballVideoAnalyzer.dmg";
+  assert.equal(withUrl(url), url);
+});
+
+test("any other URL falls back to the releases page", () => {
+  for (const url of [
+    "https://example.test/BasketballVideoAnalyzer.dmg",
+    "https://github.com/someone-else/basketball-video-analyzer/releases/download/v1/x.dmg",
+    "https://github.com/kauredo/basketball-video-analyzer.evil.test/x.dmg",
+    "http://github.com/kauredo/basketball-video-analyzer/releases/download/v1/x.dmg",
+    "javascript:alert(1)",
+  ]) {
+    assert.equal(withUrl(url), RELEASES_URL, url);
+  }
 });

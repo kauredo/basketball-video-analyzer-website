@@ -1,4 +1,13 @@
 import type { GitHubAsset, PlatformAsset } from "@/types/github";
+import { RELEASES_URL } from "./fallback.ts";
+
+const REPO_URL = "https://github.com/kauredo/basketball-video-analyzer/";
+
+// The download button links straight to this URL, so anything that is not a
+// file in this repo's releases goes to the releases page.
+function safeDownloadUrl(url: string): string {
+  return url.startsWith(REPO_URL) ? url : RELEASES_URL;
+}
 
 function detectArchitecture(
   filename: string,
@@ -48,7 +57,7 @@ export function parseAssets(assets: GitHubAsset[]): PlatformAsset[] {
       platform,
       architecture: detectArchitecture(filename, platform),
       fileType,
-      url: asset.browser_download_url,
+      url: safeDownloadUrl(asset.browser_download_url),
       size: asset.size,
       filename: asset.name,
     });
