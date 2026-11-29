@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "IBM Plex Mono"; font-weight: 400;
+    src: url("../node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; background: #F6F2EA; color: #1B1813; position: relative; overflow: hidden; }
+  /* The lockup carries the name; 200px tall is 810px wide. Its file has its own clear space. */
+  .lockup { position: absolute; left: 60px; top: 120px; height: 200px; }
+  /* The brand's playhead-on-track device: a 4px ink bar, a round rust playhead. */
+  .track { position: absolute; left: 72px; right: 72px; top: 420px; height: 4px; background: #1B1813; }
+  .playhead { position: absolute; top: 412px; left: 712px; width: 20px; height: 20px; border-radius: 50%; background: #AD430D; }
+  .url { position: absolute; left: 72px; bottom: 72px; font: 400 26px/1 "IBM Plex Mono", monospace; color: #5C5648; }
+</style>
+</head>
+<body>
+  <img class="lockup" src="../src/assets/brand/lockup-paper.svg" alt="">
+  <div class="track"></div><div class="playhead"></div>
+  <div class="url">basketballvideoanalyzer.com</div>
+</body>
+</html>

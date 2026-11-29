@@ -1,0 +1,8 @@
+---
+// The brand mark, inlined from src/assets/brand/mark.svg. Takes the text colour.
+import markSvg from '@/assets/brand/mark.svg?raw';
+interface Props { class?: string }
+const { class: className = '' } = Astro.props;
+const markPaths = markSvg.replace(/^\s*<svg[^>]*>|<\/svg>\s*$/g, '');
+---
+<svg viewBox="0 0 100 100" class={className} aria-hidden="true" focusable="false" set:html={markPaths} />

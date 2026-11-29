@@ -5,7 +5,7 @@
   "start_url": "/",
   "display": "browser",
   "background_color": "#F6F2EA",
-  "theme_color": "#0B7972",
+  "theme_color": "#F6F2EA",
   "orientation": "portrait-primary",
   "icons": [
     {

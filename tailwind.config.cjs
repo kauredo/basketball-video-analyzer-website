@@ -4,34 +4,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // The one accent, and it has one job: the action being taken right
-        // now. 500 and 600 are the same hexes the desktop app uses for its
-        // action colour, so a coach clicking Download and then opening the
-        // program sees one colour do one thing.
+        // The one accent, for pause and playback only. Rust on paper, orange
+        // on ink, never swapped. Buttons are ink, not accent.
         primary: {
-          50: "#F0F9F9",
-          100: "#DDF3F2",
-          200: "#BAE8E5",
-          300: "#8BDAD5",
-          400: "#2FC6BC",
-          500: "#0B7972",
-          600: "#075450",
-          700: "#064742",
-          800: "#043935",
-          900: "#032B28",
+          400: "#FF964F", // orange, on ink. Ink text on it, never white.
+          500: "#AD430D", // rust, on paper. White on it 5.86:1.
+          600: "#8E360A", // rust pressed and hover, as in the app's light theme.
         },
         court: {
           wood: "#D4A574",
           line: "#FFFFFF",
           net: "#E8E8E8",
         },
-        // Scorebook paper. The names are the old scale's so the ~230 class
-        // usages did not have to move; the values are the direction's, and the
-        // job each one does is named here because a number does not say it.
-        //
-        // The scale was near-white before: warm-50 was #FDFBF7, which is 99%
-        // white, and the two band grounds differed by 1.05:1. That is what
-        // "so much white" was. Paper is a colour, not the absence of one.
+        // Scorebook paper and ink under the old scale's names; each stop's job is beside it.
         warm: {
           50: "#F6F2EA", // paper. The page ground.
           100: "#EDE7DB", // paper-2. The alternate band. 1.10:1 against paper.
@@ -55,7 +40,7 @@ module.exports = {
           "sans-serif",
         ],
         body: ["DM Sans Variable", "DM Sans", "SF Pro Text", "system-ui", "sans-serif"],
-        mono: ["JetBrains Mono", "SF Mono", "Consolas", "monospace"],
+        mono: ["IBM Plex Mono", "ui-monospace", "SF Mono", "Consolas", "monospace"],
       },
       spacing: {
         18: "4.5rem",
