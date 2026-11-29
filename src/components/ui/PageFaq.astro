@@ -1,0 +1,21 @@
+---
+// The questions a guide page also sends as FAQPage JSON-LD. Search engines
+// expect FAQ markup to match text a reader can see, so the page shows them here.
+interface Props {
+  faq: { q: string; a: string }[];
+}
+
+const { faq } = Astro.props;
+---
+
+<h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+  Questions
+</h2>
+<div class="border-t border-warm-300">
+  {faq.map(({ q, a }) => (
+    <div class="py-5 border-b border-warm-300">
+      <h3 class="font-display font-bold text-[1.0625rem] text-warm-900 mb-2">{q}</h3>
+      <p class="text-warm-700 leading-relaxed">{a}</p>
+    </div>
+  ))}
+</div>
