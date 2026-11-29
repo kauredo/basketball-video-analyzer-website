@@ -20,7 +20,7 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
     <!-- The prose column sits on the site's own content edge rather than
          centred in the viewport, so a guide's H1 starts where the wordmark
          above it does. max-w-xl still sets the measure. -->
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10">
       <div class="max-w-xl">
       <h1 class="font-display text-4xl sm:text-5xl font-bold text-warm-900 leading-[1.1] mb-6">
         Free basketball video breakdown software
@@ -62,7 +62,7 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
       <!-- The comparison table is not prose, so it breaks out of the reading
            column back to the 44rem it had before the measure was tightened.
            Centred on the page axis, and never wider than the viewport. -->
-      <div class="overflow-x-auto my-8 relative left-1/2 -translate-x-1/2 w-[min(100vw-2rem,44rem)]">
+      <div class="overflow-x-auto my-8 w-[min(100vw-2rem,44rem)] sm:w-[min(100vw-5rem,44rem)]">
         <table class="w-full text-left border-collapse text-sm">
           <thead>
             <tr class="border-b border-warm-300">
@@ -135,7 +135,7 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
         games week after week, this is the one built for it.
       </p>
 
-      <div class="overflow-x-auto my-8 relative left-1/2 -translate-x-1/2 w-[min(100vw-2rem,44rem)]">
+      <div class="overflow-x-auto my-8 w-[min(100vw-2rem,44rem)] sm:w-[min(100vw-5rem,44rem)]">
         <table class="w-full text-left border-collapse text-sm">
           <thead>
             <tr class="border-b border-warm-300">
@@ -187,7 +187,7 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
     </div>
   </article>
 
-  <RelatedGuides containerClass="max-w-6xl" current="/free-alternative/" />
+  <RelatedGuides containerClass="max-w-[76rem]" current="/free-alternative/" />
 
   <!-- FAQPage (not Article): this page is Q&A, deliberately different from the
        guide pages, to be eligible for FAQ rich results. -->

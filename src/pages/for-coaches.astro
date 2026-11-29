@@ -64,7 +64,7 @@ const schema = {
     <!-- The prose column sits on the site's own content edge rather than
          centred in the viewport, so a guide's H1 starts where the wordmark
          above it does. max-w-xl still sets the measure. -->
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10">
       <div class="max-w-xl">
       <h1 class="font-display text-4xl sm:text-5xl font-bold text-warm-900 leading-[1.1] mb-6">
         Film review that players actually watch
@@ -135,7 +135,7 @@ const schema = {
     </div>
   </article>
 
-  <RelatedGuides containerClass="max-w-6xl" current="/for-coaches/" />
+  <RelatedGuides containerClass="max-w-[76rem]" current="/for-coaches/" />
 
   <script type="application/ld+json" set:html={jsonLd(schema)} />
 </BaseLayout>
