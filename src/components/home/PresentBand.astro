@@ -1,0 +1,65 @@
+---
+// Present mode as markup: the clip on black, ten progress segments, the
+// caption band under the picture. Clip 4 is the row marked "On screen below".
+import { Image } from 'astro:assets';
+import footage from '@/assets/footage/simecq-lobos-3620.jpg';
+
+const segments = Array.from({ length: 10 }, (_, i) => (i < 3 ? 'played' : i === 3 ? 'current' : 'next'));
+---
+
+<section class="ground-ink bg-warm-900 text-warm-50">
+  <div class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-7 gap-x-8 gap-y-10 items-start">
+      <div class="lg:col-span-2">
+        <h2 class="font-display font-bold text-[1.75rem] leading-tight mb-4 text-warm-50">Play them back in front of the team</h2>
+        <p class="text-[1.0625rem] leading-relaxed text-warm-400">
+          Filter to the clips you want and hit Present. They run back to back, full screen, with the clip title and count under the picture so you know how many are left. No dragging files into a separate player ten minutes before practice.
+        </p>
+      </div>
+
+      <div
+        class="lg:col-span-5 relative bg-black border border-ink-rule p-4 pb-5 md:pt-8 md:px-10 md:pb-9"
+        role="img"
+        aria-label="Present mode on a film room screen: the clip plays on black, with Clip 4 of 10, Transition, early rim run, its category and the playback controls under the picture"
+      >
+        <span class="hidden md:flex absolute right-1.5 top-1.5 w-7 h-7 items-center justify-center text-warm-400">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </span>
+        <Image
+          src={footage}
+          alt=""
+          class="block w-full aspect-[1244/700] object-cover"
+          widths={[480, 800, 1200]}
+          sizes="(min-width: 1024px) 640px, 100vw"
+          format="webp"
+        />
+        <span class="flex gap-1 h-1.5 mt-2.5">
+          {segments.map((s) => (
+            <span class:list={['flex-1', s === 'played' && 'bg-warm-50/60', s === 'current' && 'bg-primary-400', s === 'next' && 'bg-warm-50/[0.18]']}></span>
+          ))}
+        </span>
+        <span class="flex flex-col items-start gap-4 md:flex-row md:items-end md:gap-6 mt-5">
+          <span class="flex-1 min-w-0">
+            <span class="block font-mono text-[0.9375rem] md:text-[1.0625rem] leading-none text-warm-400">Clip <span class="text-warm-50 font-medium">4</span> of 10</span>
+            <span class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-3">
+              <span class="font-semibold text-[1.375rem] md:text-[1.75rem] leading-[1.05] tracking-[-0.015em] md:whitespace-nowrap">Transition, early rim run</span>
+              <span class="inline-flex items-center px-2.5 py-1.5 text-warm-900 text-[1.0625rem] font-bold leading-none" style="background:#06954C">Transition</span>
+            </span>
+          </span>
+          <span class="flex-none flex flex-col items-start md:items-end gap-2.5">
+            <span class="flex gap-1.5">
+              <span class="w-[2.375rem] h-[2.375rem] border border-ink-rule-2 flex items-center justify-center"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4"><path d="M6 5v14" stroke="currentColor" stroke-width="2"/><path d="M19 5.5v13L9 12z" fill="currentColor"/></svg></span>
+              <span class="w-[2.375rem] h-[2.375rem] border border-ink-rule-2 flex items-center justify-center text-primary-400"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-[1.0625rem] h-[1.0625rem]" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg></span>
+              <span class="w-[2.375rem] h-[2.375rem] border border-ink-rule-2 flex items-center justify-center"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4"><path d="M18 5v14" stroke="currentColor" stroke-width="2"/><path d="M5 5.5v13L15 12z" fill="currentColor"/></svg></span>
+            </span>
+            <span class="flex items-center gap-2 text-xs leading-none text-warm-400 whitespace-nowrap">
+              Auto-advance to next clip
+              <span class="relative block flex-none w-8 h-[1.125rem] bg-warm-50"><span class="absolute right-0.5 top-0.5 w-3.5 h-3.5 bg-black"></span></span>
+              <span class="text-warm-50 font-semibold">On</span>
+            </span>
+          </span>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>

@@ -30,6 +30,12 @@ module.exports = {
           900: "#1B1813", // tx. Headline and primary ink, 15.85:1 on paper.
           950: "#100E0B", // the deepest ink. Reserved.
         },
+        // The app's dark tones, for the ink bands and the drawings of the app.
+        ink: {
+          raised: "#23201A", // a raised surface or a hover on ink.
+          rule: "#37322A", // the hairline on ink.
+          "rule-2": "#4A443A", // the stronger rule on ink: outlines, keycaps.
+        },
       },
       fontFamily: {
         display: [

@@ -6,6 +6,10 @@ import {
   getIntelMacDownload,
   platformFromNavigator,
   detectPlatform,
+  otherPlatforms,
+  getDownloadLabel,
+  formatFileSize,
+  platformSublabel,
 } from "./platform.ts";
 
 const release = (names: string[]) =>
@@ -142,4 +146,25 @@ test("an iPad and an Android tablet are phones for download purposes", () => {
 
 test("an unknown platform gets no recommended download", () => {
   assert.equal(getRecommendedDownload(both, "unknown"), null);
+});
+
+test("otherPlatforms lists the desktop platforms other than this one", () => {
+  assert.deepEqual(otherPlatforms("macos"), ["windows", "linux"]);
+  assert.deepEqual(otherPlatforms("windows"), ["macos", "linux"]);
+  assert.deepEqual(otherPlatforms("mobile"), ["windows", "macos", "linux"]);
+  assert.deepEqual(otherPlatforms("unknown"), ["windows", "macos", "linux"]);
+});
+
+test("the Mac button says Mac", () => {
+  assert.equal(getDownloadLabel("macos"), "Mac");
+});
+
+test("file sizes round to whole megabytes and keep a decimal for kilobytes", () => {
+  assert.equal(formatFileSize(218045867), "208 MB");
+  assert.equal(formatFileSize(1536), "1.5 KB");
+});
+
+test("the Mac sublabel names the chip on its own line", () => {
+  assert.deepEqual(platformSublabel("macos", "1.17.0", "208 MB"), ["Apple Silicon (M1 or newer)", "1.17.0 · 208 MB"]);
+  assert.deepEqual(platformSublabel("windows", "1.17.0", "210 MB"), ["1.17.0 · 210 MB"]);
 });

@@ -59,8 +59,19 @@ export function getPlatformDisplayName(platform: Platform): string {
 }
 
 export function getDownloadLabel(platform: Platform): string {
-  const name = getPlatformDisplayName(platform);
-  return platform === "macos" ? `${name} (Apple Silicon)` : name;
+  return platform === "macos" ? "Mac" : getPlatformDisplayName(platform);
+}
+
+/** The desktop platforms other than this one; all three when it is unknown or a phone. */
+export function otherPlatforms(platform: Platform): Array<"windows" | "macos" | "linux"> {
+  const all = ["windows", "macos", "linux"] as const;
+  return all.filter(p => p !== platform);
+}
+
+/** The lines under the button label. The Mac build names its chip on a line of its own. */
+export function platformSublabel(platform: Platform, version: string, size: string): string[] {
+  const line = `${version} · ${size}`;
+  return platform === "macos" ? ["Apple Silicon (M1 or newer)", line] : [line];
 }
 
 export function formatFileSize(bytes: number): string {
@@ -68,7 +79,7 @@ export function formatFileSize(bytes: number): string {
   if (bytes === 0) return "0 Bytes";
 
   const i = Math.floor(Math.log(bytes) / Math.log(1024));
-  const size = (bytes / Math.pow(1024, i)).toFixed(1);
+  const size = (bytes / Math.pow(1024, i)).toFixed(i >= 2 ? 0 : 1);
 
   return `${size} ${sizes[i]}`;
 }
