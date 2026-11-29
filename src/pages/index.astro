@@ -65,7 +65,7 @@ const softwareSchema = {
   description: 'A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.',
   url: 'https://basketballvideoanalyzer.com/',
   applicationCategory: 'SportsApplication',
-  operatingSystem: 'Windows, macOS (Apple Silicon), Linux',
+  operatingSystem: 'Windows, macOS (Apple Silicon and Intel), Linux',
   softwareVersion: release.version,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   isAccessibleForFree: true,
@@ -102,7 +102,7 @@ const faq = [
   },
   {
     q: 'Does it run on Mac and Windows?',
-    a: 'It runs on Windows 10 and later, on macOS 11 and later with an Apple Silicon chip (M1 or newer), and on Linux as a .deb or .rpm package. There is no build for Intel Macs.',
+    a: 'Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64.',
   },
   {
     q: 'Can I export to Sportscode, Hudl or Excel?',
@@ -482,7 +482,7 @@ const faqSchema = {
             </div>
             <div>
               <dt class="font-medium text-warm-900">macOS</dt>
-              <dd class="text-warm-700">macOS 11 or later, Apple Silicon only</dd>
+              <dd class="text-warm-700">macOS 11 or later, on Apple Silicon or Intel</dd>
             </div>
             <div>
               <dt class="font-medium text-warm-900">Linux</dt>

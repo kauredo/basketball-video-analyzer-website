@@ -2,7 +2,7 @@
 
 > Free, open-source basketball video analysis tool built by a coach, for coaches.
 
-Basketball Video Analyzer is a desktop application for cutting, tagging, organizing, and exporting basketball game footage. It runs on Windows, macOS on Apple Silicon (there is no Intel Mac build), and Linux, works offline (YouTube or Vimeo import, update checks and sending feedback need a connection), and costs nothing.
+Basketball Video Analyzer is a desktop application for cutting, tagging, organizing, and exporting basketball game footage. It runs on Windows, macOS (Apple Silicon and Intel Macs), and Linux (x64 and arm64), works offline (YouTube or Vimeo import, update checks and sending feedback need a connection), and costs nothing.
 
 ## Key Features
 
@@ -12,6 +12,7 @@ Basketball Video Analyzer is a desktop application for cutting, tagging, organiz
 - **Player Tagging**: Tag clips with the players involved and filter the library by player
 - **Court Positions**: Mark where on the floor a play happened
 - **Stats Dashboard**: Clip counts and durations broken down by category, player, and quarter
+- **Scouting Report (PDF)**: Save a project's stats as a PDF: clip counts and durations by category, quarter and player, the shot chart, and the clip list with notes
 - **Court Map**: Stats shows every located clip as a dot on a half court (a shot chart when the clips are shots); click a dot to play that clip on a loop, step through its category, or open it in the main video
 - **Layout Presets**: Switch the workspace from the header between Tag (cutting clips), Study (reviewing clips) and Scout (watching an opponent)
 - **Present Mode**: Play a filtered set of clips back to back for a team film session
@@ -20,6 +21,7 @@ Basketball Video Analyzer is a desktop application for cutting, tagging, organiz
 - **Video formats**: MP4, MOV, MKV, WebM and M4V open as they are. Camera files (.mts, .m2ts), AVI, WMV, FLV, MPEG and ProRes get an MP4 copy first, after the app asks. The original file is never changed.
 - **Export**: Cut clips out as MP4 organized into category folders, or export the clip list as CSV, JSON, or Sportscode-compatible timeline XML
 - **Project Organization**: Keep footage separated by game, opponent, or practice session
+- **Project Sharing**: Share a project with another coach as one folder holding the project file (`.bvap`), every cut clip and, if you choose, the game videos. Send it by USB stick, Google Drive or Dropbox. When the project comes back with changes, the app lists what is new, changed or deleted before anything is applied, and you pick which version to keep where you both edited the same thing
 
 ## Languages
 
@@ -48,7 +50,7 @@ The interface ships in 11 languages: English, Portuguese, Spanish, French, Itali
 ## Technical Details
 
 - Built with Electron, React, and TypeScript; video processing uses FFmpeg
-- Cross-platform: Windows, macOS (signed and notarized), Linux (.deb and .rpm)
+- Cross-platform: Windows (.exe), macOS 11 or later (a signed and notarized .dmg each for Apple Silicon and Intel), Linux (.deb and .rpm, for x64 and arm64)
 - Free and open source under AGPL-3.0
 - No subscriptions, no accounts, no data collection; clips and projects stay on your own machine
 - Created by kauredo (https://github.com/kauredo)
