@@ -1,6 +1,8 @@
 ---
 // What the app does, beside the clip list of one game. The category colours
 // are data: they mark the squares, never the UI.
+import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
+
 const features = [
   { h: 'Mark with the keyboard', p: 'Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame.' },
   { h: 'Categories inside categories', p: 'I keep Offense on top with Pick & Roll and Isolation under it. Build your own tree, or save it as a preset for next season.' },
@@ -16,24 +18,8 @@ const smallPrint = [
   { h: 'Layout presets', p: 'Layout presets in the header set the screen up for cutting clips, reviewing them, or scouting an opponent.' },
 ];
 
-const clips = [
-  { title: 'Horns into early drag', path: 'Offense › Pick & Roll', color: '#DF5D9F', q: 'Q1', in: '03:12', len: '0:24' },
-  { title: 'Weak-side cut off the stagger', path: 'Offense › Isolation', color: '#B477AC', q: 'Q1', in: '07:48', len: '0:19' },
-  { title: '2-3 zone, short corner leak', path: 'Defense › Zone Defense', color: '#656392', q: 'Q2', in: '18:05', len: '0:31' },
-  { title: 'Transition, early rim run', path: 'Transition', color: '#06954C', q: 'Q2', in: '24:40', len: '0:22', onScreen: true },
-  { title: 'Box-out miss, #21 crashes', path: 'Rebounding › Offensive Rebound', color: '#489A7B', q: 'Q2', in: '29:57', len: '0:14' },
-  { title: 'Full-court press break', path: 'Defense › Press', color: '#0B7E8C', q: 'Q3', in: '34:10', len: '0:28' },
-  { title: 'Post seal, left block', path: 'Offense › Post Up', color: '#945665', q: 'Q3', in: '41:15', len: '0:26' },
-  { title: 'Turnover on the skip pass', path: 'Turnovers', color: '#E05E6B', q: 'Q3', in: '47:33', len: '0:12' },
-  { title: 'ATO: floppy for the corner three', path: 'Special Plays', color: '#9D810C', q: 'Q4', in: '1:12:20', len: '0:35' },
-  { title: 'Man-to-Man, switch everything', path: 'Defense › Man-to-Man', color: '#3593C9', q: 'Q4', in: '1:19:04', len: '0:41' },
-];
-
-const totalSeconds = clips.reduce((sum, c) => {
-  const [m, s] = c.len.split(':').map(Number);
-  return sum + m * 60 + s;
-}, 0);
-const total = `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padStart(2, '0')}`;
+const { clips } = demoGame;
+const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
 ---
 
 <section class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:pt-20 md:pb-[4.5rem]">
@@ -60,8 +46,8 @@ const total = `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padS
 
     <div class="lg:col-span-4 border-t border-warm-900">
       <div class="flex flex-wrap justify-between items-baseline gap-4 pt-5 pb-4">
-        <h3 class="font-display font-bold text-[1.375rem]">SIMECQ vs Lobos, Sen. M</h3>
-        <span class="font-mono text-[0.8125rem] text-warm-700 whitespace-pre">simecq-lobos-2026-11-22.mp4  1:25:39</span>
+        <h3 class="font-display font-bold text-[1.375rem]">{demoGame.title}</h3>
+        <span class="font-mono text-[0.8125rem] text-warm-700 whitespace-pre">{`${demoGame.fileName}  ${demoGame.duration}`}</span>
       </div>
       <div class="trow thead font-mono text-xs text-warm-700 border-b border-warm-400" aria-hidden="true">
         <span></span><span>Clip</span><span class="th-d">Qtr</span><span class="th-d text-right">In</span><span class="th-d text-right">Length</span><span class="th-m">In · Length</span>
@@ -73,7 +59,7 @@ const total = `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padS
             <span>
               <span class:list={['block', c.onScreen ? 'font-bold' : 'font-medium']}>{c.title}</span>
               <span class="flex items-center gap-1.5 text-[0.8125rem] text-warm-700 mt-0.5">
-                <span class="w-2 h-2 flex-none" style={`background:${c.color}`}></span>{c.path}
+                <span class="w-2 h-2 flex-none" style={`background:${c.color}`}></span>{c.category.join(' › ')}
               </span>
               {c.onScreen && (
                 <span class="flex items-center gap-1.5 text-[0.8125rem] text-warm-900 mt-1.5">

@@ -1,22 +1,31 @@
 ---
-// The app's workspace drawn in markup, in the app's dark tones: header, video,
-// scrub bar and mark row, cropped there so the shot can be shown large. It goes
-// stale when the app's workspace changes, like a screenshot would.
+// The app's workspace drawn in markup; redraw it when the app's workspace changes.
 import { Image } from 'astro:assets';
 import Mark from '@/components/ui/Mark.astro';
 import footage from '@/assets/footage/simecq-lobos-3620.jpg';
+import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
+
+// Scrub bar positions as fractions of the game. The playhead covers 40 seconds
+// of game in a 40 second loop, so it moves at playback speed.
+const ANIMATED_SECONDS = 40;
+const game = toSeconds(demoGame.duration);
+const markIn = toSeconds(demoGame.markIn);
+const at = markIn + demoGame.markedSeconds;
+const fraction = (seconds: number) => (seconds / game).toFixed(4);
+const markLength = formatLength(demoGame.markedSeconds);
+const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fraction(at + ANIMATED_SECONDS)}; --loop: ${ANIMATED_SECONDS}s`;
 ---
 
-<figure class="hero-fig">
+<figure class="hero-fig" style={scrubVars}>
   <div class="frame">
     <div
       class="app"
       role="img"
-      aria-label="The Basketball Video Analyzer workspace with the SIMECQ vs Lobos game loaded: the video, the scrub bar, and a clip start marked at 36:02, 18 seconds marked so far, with the hint to press M where the play ends."
+      aria-label={`The Basketball Video Analyzer workspace with the ${demoGame.title} game loaded: the video, the scrub bar, and a clip start marked at ${demoGame.markIn}, ${demoGame.markedSeconds} seconds marked so far, with the hint to press M where the play ends.`}
     >
       <div class="head wide-only">
         <Mark class="head-mark" />
-        <span class="title">SIMECQ vs Lobos, Sen. M</span>
+        <span class="title">{demoGame.title}</span>
         <span class="layout">
           <span class="micro">Layout</span>
           <span class="sep sep-tall"></span>
@@ -46,6 +55,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
           sizes="(min-width: 768px) 747px, 100vw"
           format="webp"
           loading="eager"
+          fetchpriority="high"
         />
       </div>
 
@@ -54,13 +64,13 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
         <span class="played"></span>
         <span class="marked"></span>
         <span class="bracket"></span>
-        <span class="mono in-label">36:02</span>
-        <span class="playhead"></span>
+        <span class="mono in-label">{demoGame.markIn}</span>
+        <span class="playhead"><span class="dot"></span></span>
       </div>
 
       <div class="markrow">
         <span class="mk-in"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4H8v16h6"/></svg>Mark In (Z)</span>
-        <span class="mk-read mono"><span class="muted">Mark In:</span> <span class="hot">36:02</span><span class="muted gap">Duration:</span> <span class="hot">0:18</span></span>
+        <span class="mk-read mono"><span class="muted">Mark In:</span> <span class="hot">{demoGame.markIn}</span><span class="muted gap">Duration:</span> <span class="hot">{markLength}</span></span>
         <span class="mk-hint">Press <span class="kc">M</span> where the play ends.</span>
         <span class="mk-out"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 4h6v16h-6"/></svg>Mark Out (M)</span>
         <span class="mk-clear wide-only">Clear Marks (Esc)</span>
@@ -83,8 +93,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     --text-2: theme("colors.warm.400");
     --muted: theme("colors.warm.500");
     --accent: theme("colors.primary.400");
-    /* The app is drawn at 940px and zoomed to fit; each step is the largest
-       that fits the column at that width. */
+    /* The app is drawn at a fixed width and zoomed to fit the column. */
     --z: 1;
     margin: 0;
     flex: none;
@@ -106,7 +115,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     font-variant-numeric: tabular-nums;
   }
   .wide-only {
-    display: none !important;
+    display: none;
   }
 
   .head {
@@ -210,6 +219,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     height: 34px;
     position: relative;
     margin: 0 16px;
+    overflow: hidden;
   }
   .scrub > span {
     position: absolute;
@@ -221,23 +231,29 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     height: 2px;
     background: var(--rule-2);
   }
+  /* The moving parts are drawn at full length and scaled or shifted, so they
+     animate on the compositor. Their resting state is the first frame. */
   .played {
     left: 0;
-    width: 42.42%;
+    width: 100%;
     top: 20px;
     height: 2px;
     background: var(--muted);
+    transform-origin: left;
+    transform: scaleX(var(--at));
   }
   .marked {
-    left: 42.07%;
-    width: 0.35%;
+    left: calc(var(--in) * 100%);
+    width: calc((var(--end) - var(--in)) * 100%);
     top: 6px;
     height: 22px;
     background: var(--accent);
     opacity: 0.3;
+    transform-origin: left;
+    transform: scaleX(calc((var(--at) - var(--in)) / (var(--end) - var(--in))));
   }
   .bracket {
-    left: 42.07%;
+    left: calc(var(--in) * 100%);
     top: 6px;
     width: 5px;
     height: 22px;
@@ -245,7 +261,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     border-right: 0;
   }
   .in-label {
-    left: 42.07%;
+    left: calc(var(--in) * 100%);
     margin-left: -46px;
     top: 0;
     width: 42px;
@@ -255,8 +271,13 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
     color: var(--accent);
   }
   .playhead {
-    left: 42.42%;
+    left: 0;
+    width: 100%;
     top: 15px;
+    transform: translateX(calc(var(--at) * 100%));
+  }
+  .dot {
+    position: absolute;
     width: 12px;
     height: 12px;
     margin-left: -6px;
@@ -348,7 +369,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
   }
 
   /* From md the whole cropped workspace shows; below it the header, scrub bar
-     and Clear Marks would render under 8px, so the phone crop holds until then. */
+     and Clear Marks would be too small to read, so the phone crop holds. */
   @media (min-width: 768px) {
     .hero-fig {
       --z: 0.73;
@@ -359,10 +380,10 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
       width: 940px;
     }
     .wide-only {
-      display: flex !important;
+      display: flex;
     }
     .caption .wide-only {
-      display: inline !important;
+      display: inline;
     }
     .narrow-only {
       display: none;
@@ -412,7 +433,7 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
       --z: 1;
     }
   }
-  /* From xl the copy sits beside it, which leaves 790px. */
+  /* From xl the copy sits beside it. */
   @media (min-width: 1280px) {
     .hero-fig {
       --z: 0.8404;
@@ -421,25 +442,22 @@ import footage from '@/assets/footage/simecq-lobos-3620.jpg';
 
   @media (prefers-reduced-motion: no-preference) {
     .playhead {
-      animation: ph 40s linear infinite both;
+      animation: ph var(--loop) linear infinite both;
     }
     .played {
-      animation: played 40s linear infinite both;
+      animation: played var(--loop) linear infinite both;
     }
     .marked {
-      animation: marked 40s linear infinite both;
+      animation: marked var(--loop) linear infinite both;
     }
   }
   @keyframes ph {
-    from { left: 42.42%; }
-    to { left: 43.2%; }
+    to { transform: translateX(calc(var(--end) * 100%)); }
   }
   @keyframes played {
-    from { width: 42.42%; }
-    to { width: 43.2%; }
+    to { transform: scaleX(var(--end)); }
   }
   @keyframes marked {
-    from { width: 0.35%; }
-    to { width: 1.13%; }
+    to { transform: scaleX(1); }
   }
 </style>

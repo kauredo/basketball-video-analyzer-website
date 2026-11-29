@@ -1,10 +1,15 @@
 ---
-// Present mode as markup: the clip on black, ten progress segments, the
-// caption band under the picture. Clip 4 is the row marked "On screen below".
+// Present mode as markup: the clip on black, a progress segment per clip, the
+// caption band under the picture. The clip is the row marked "On screen below".
 import { Image } from 'astro:assets';
 import footage from '@/assets/footage/simecq-lobos-3620.jpg';
+import { demoGame } from '@/data/demoGame';
 
-const segments = Array.from({ length: 10 }, (_, i) => (i < 3 ? 'played' : i === 3 ? 'current' : 'next'));
+const { clips } = demoGame;
+const current = clips.findIndex((c) => c.onScreen);
+const clip = clips[current];
+const category = clip.category[clip.category.length - 1];
+const segments = clips.map((_, i) => (i < current ? 'played' : i === current ? 'current' : 'next'));
 ---
 
 <section class="ground-ink bg-warm-900 text-warm-50">
@@ -20,7 +25,7 @@ const segments = Array.from({ length: 10 }, (_, i) => (i < 3 ? 'played' : i === 
       <div
         class="lg:col-span-5 relative bg-black border border-ink-rule p-4 pb-5 md:pt-8 md:px-10 md:pb-9"
         role="img"
-        aria-label="Present mode on a film room screen: the clip plays on black, with Clip 4 of 10, Transition, early rim run, its category and the playback controls under the picture"
+        aria-label={`Present mode on a film room screen: the clip plays on black, with Clip ${current + 1} of ${clips.length}, ${clip.title}, its category and the playback controls under the picture`}
       >
         <span class="hidden md:flex absolute right-1.5 top-1.5 w-7 h-7 items-center justify-center text-warm-400">
           <svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6 6 18"/></svg>
@@ -40,10 +45,10 @@ const segments = Array.from({ length: 10 }, (_, i) => (i < 3 ? 'played' : i === 
         </span>
         <span class="flex flex-col items-start gap-4 md:flex-row md:items-end md:gap-6 mt-5">
           <span class="flex-1 min-w-0">
-            <span class="block font-mono text-[0.9375rem] md:text-[1.0625rem] leading-none text-warm-400">Clip <span class="text-warm-50 font-medium">4</span> of 10</span>
+            <span class="block font-mono text-[0.9375rem] md:text-[1.0625rem] leading-none text-warm-400">Clip <span class="text-warm-50 font-medium">{current + 1}</span> of {clips.length}</span>
             <span class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-3">
-              <span class="font-semibold text-[1.375rem] md:text-[1.75rem] leading-[1.05] tracking-[-0.015em] md:whitespace-nowrap">Transition, early rim run</span>
-              <span class="inline-flex items-center px-2.5 py-1.5 text-warm-900 text-[1.0625rem] font-bold leading-none" style="background:#06954C">Transition</span>
+              <span class="font-semibold text-[1.375rem] md:text-[1.75rem] leading-[1.05] tracking-[-0.015em] md:whitespace-nowrap">{clip.title}</span>
+              <span class="inline-flex items-center px-2.5 py-1.5 text-warm-900 text-[1.0625rem] font-bold leading-none" style={`background:${clip.color}`}>{category}</span>
             </span>
           </span>
           <span class="flex-none flex flex-col items-start md:items-end gap-2.5">
