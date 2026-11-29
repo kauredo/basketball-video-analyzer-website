@@ -6,8 +6,58 @@ import ProductShot from '@/components/ui/ProductShot.astro';
 import cuttingImg from '@/assets/screenshots/video-cutting-interface.png';
 import { getCachedLatestRelease } from '@/utils/cache';
 import { fallbackReleaseData } from '@/utils/fallback';
+import PageFaq from '@/components/ui/PageFaq.astro';
+import { jsonLd } from '@/utils/jsonLd';
 
 const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
+
+// Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
+const faq = [
+  {
+    q: "Is Kinovea good for basketball film breakdown?",
+    a: "Kinovea is built for studying one movement: slow motion, side-by-side comparison, and angle and distance measurement. Its feature list does not mention tagging a game into clips. For breaking down whole games, Basketball Video Analyzer cuts and tags clips by category and player.",
+  },
+  {
+    q: "Does Kinovea run on a Mac?",
+    a: "Kinovea's download page lists Windows 7 to 11 and says it does not run on Apple Silicon Macs, even through Parallels (checked 16 November 2026). Basketball Video Analyzer runs on Windows, macOS and Linux.",
+  },
+  {
+    q: "Are both free?",
+    a: "Yes. Kinovea is free and open source under the GPL v2. Basketball Video Analyzer is free and open source under the AGPL.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "url": "https://basketballvideoanalyzer.com/vs-kinovea/",
+      "mainEntity": faq.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a },
+      }))
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://basketballvideoanalyzer.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "vs Kinovea",
+          "item": "https://basketballvideoanalyzer.com/vs-kinovea/"
+        }
+      ]
+    }
+  ]
+};
 ---
 
 <BaseLayout
@@ -140,6 +190,8 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
         use this one. They cost nothing, so plenty of coaches keep both.
       </p>
 
+      <PageFaq faq={faq} />
+
       <div class="mt-12 pt-8 border-t border-warm-300">
         <h2 class="font-display text-2xl font-bold text-warm-900 mb-4">Try it free</h2>
         <p class="text-warm-700 mb-6 max-w-lg">
@@ -153,48 +205,5 @@ const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
 
   <RelatedGuides containerClass="max-w-[76rem]" current="/vs-kinovea/" />
 
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "FAQPage",
-          "url": "https://basketballvideoanalyzer.com/vs-kinovea/",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is Kinovea good for basketball film breakdown?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Kinovea is built for studying one movement: slow motion, side-by-side comparison, and angle and distance measurement. Its feature list does not mention tagging a game into clips. For breaking down whole games, Basketball Video Analyzer cuts and tags clips by category and player."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does Kinovea run on a Mac?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Kinovea's download page lists Windows 7 to 11 and says it does not run on Apple Silicon Macs, even through Parallels (checked 16 November 2026). Basketball Video Analyzer runs on Windows, macOS and Linux."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Are both free?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Kinovea is free and open source under the GPL v2. Basketball Video Analyzer is free and open source under the AGPL."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://basketballvideoanalyzer.com/" },
-            { "@type": "ListItem", "position": 2, "name": "vs Kinovea", "item": "https://basketballvideoanalyzer.com/vs-kinovea/" }
-          ]
-        }
-      ]
-    }
-  </script>
+  <script type="application/ld+json" set:html={jsonLd(schema)} />
 </BaseLayout>
