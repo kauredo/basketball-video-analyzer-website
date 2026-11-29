@@ -1,7 +1,9 @@
 ---
 // What the app does, beside the clip list of one game. The category colours
 // are data: they mark the squares, never the UI.
+import { Image } from 'astro:assets';
 import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
+import libraryImg from '@/assets/screenshots/clip-library-browser.png';
 
 const features = [
   { h: 'Mark with the keyboard', p: 'Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame.' },
@@ -78,6 +80,25 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
         <span>{clips.length} clips</span><span class="font-mono text-warm-900">{total}</span>
       </p>
     </div>
+
+    <!-- The one real screenshot on the page, under the clip list it matches.
+         Same frame and image sizes as ProductShot on the guide pages. -->
+    <figure class="lg:col-span-7 grid grid-cols-1 lg:grid-cols-7 gap-x-8 gap-y-3 items-start">
+      <div class="lg:col-span-4 lg:col-start-4 overflow-hidden border border-warm-400">
+        <Image
+          src={libraryImg}
+          alt="The app's clip library beside the game video, listing the ten clips from SIMECQ vs Lobos in a table with each one's category, length and Keep, Review or Discard status, under Present, Open Clips Folder and Share project."
+          widths={[704, 1408]}
+          sizes="(min-width: 1216px) 635px, (min-width: 1024px) 52vw, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 2rem)"
+          format="webp"
+          quality={80}
+          loading="lazy"
+        />
+      </div>
+      <figcaption class="lg:col-span-3 lg:row-start-1 max-w-sm text-sm leading-normal text-warm-700">
+        The same ten clips in the app's clip library, beside the game they came from. Filter them, then hit Present.
+      </figcaption>
+    </figure>
   </div>
 </section>
 
