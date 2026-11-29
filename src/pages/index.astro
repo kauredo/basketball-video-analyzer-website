@@ -5,7 +5,7 @@ import HeroWorkspace from '@/components/home/HeroWorkspace.astro';
 import FeatureTracks from '@/components/home/FeatureTracks.astro';
 import PresentBand from '@/components/home/PresentBand.astro';
 import ClosingBand from '@/components/home/ClosingBand.astro';
-import { guides } from '@/data/guides';
+import { guides, type Guide } from '@/data/guides';
 import { getCachedLatestRelease } from '@/utils/cache';
 import { fallbackReleaseData, RELEASES_URL } from '@/utils/fallback';
 import { jsonLd } from '@/utils/jsonLd';
@@ -93,7 +93,7 @@ const requirements = [
 ];
 
 const howToGuides = guides.filter((g) => g.group === 'guide');
-const comparisons = guides.filter((g) => g.group === 'compare');
+const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }> => g.group === 'compare');
 ---
 
 <BaseLayout
@@ -102,7 +102,6 @@ const comparisons = guides.filter((g) => g.group === 'compare');
   description="Free, open-source basketball video analysis for coaches. Cut and tag clips with keyboard shortcuts, draw on the film, and export them. Windows, macOS and Linux."
 >
 
-  <!-- Hero: the workspace first, the copy beside it from xl and under it below. -->
   <section class="max-w-[76rem] mx-auto px-4 sm:px-10 pt-4 sm:pt-5">
     <div class="flex flex-col xl:flex-row xl:items-start xl:gap-8">
       <HeroWorkspace />

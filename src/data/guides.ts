@@ -1,13 +1,17 @@
-export interface Guide {
+interface GuideBase {
   href: string;
   label: string;
   /** One line, condensed from that page's own lede and headings. */
   blurb: string;
-  /** Where the homepage and the footer file it: a how-to, the roundup, or a one-tool comparison. */
-  group: 'guide' | 'roundup' | 'compare';
-  /** The other tool's name, for the homepage's "How it compares" line. Every 'compare' entry has one. */
-  short?: string;
 }
+
+/** Where the homepage and the footer file it: a how-to, the roundup, or a one-tool comparison. */
+export type Guide =
+  | (GuideBase & { group: 'guide' | 'roundup' })
+  /** `short` is the other tool's name, for the homepage's "How it compares" line. */
+  | (GuideBase & { group: 'compare'; short: string });
+
+export const GUIDE_GROUPS = ['guide', 'roundup', 'compare'] as const;
 
 // Single source of truth for the guide pages, used by both the Footer nav and
 // the RelatedGuides cross-links so labels and the list can't drift.
