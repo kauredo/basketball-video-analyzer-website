@@ -97,6 +97,11 @@ const requirements = [
 
 const howToGuides = guides.filter((g) => g.group === 'guide');
 const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }> => g.group === 'compare');
+// The roundup first, then each comparison named in full, so every link says where it goes.
+const compareLinks = [
+  ...guides.filter((g) => g.group === 'roundup').map((g) => ({ ...g, text: g.label })),
+  ...comparisons.map((g) => ({ ...g, text: `Basketball Video Analyzer vs ${g.short}` })),
+];
 ---
 
 <BaseLayout
@@ -163,11 +168,15 @@ const comparisons = guides.filter((g): g is Extract<Guide, { group: 'compare' }>
           </li>
         ))}
       </ul>
-      <p class="mt-8 text-[1.0625rem] leading-[1.8] text-warm-700">
-        How it compares: {comparisons.map((g, i) => (
-          <>{i > 0 && ', '}<a href={g.href} class="plat text-warm-900">{g.short}</a></>
+      <h3 class="mt-10 mb-4 font-display font-bold text-[1.0625rem]">How it compares</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+        {compareLinks.map((g) => (
+          <li>
+            <a href={g.href} class="plat text-warm-900">{g.text}</a>
+            <span class="block mt-0.5 text-sm leading-normal text-warm-700">{g.blurb}</span>
+          </li>
         ))}
-      </p>
+      </ul>
     </div>
   </section>
 

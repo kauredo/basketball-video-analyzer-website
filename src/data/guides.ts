@@ -8,7 +8,7 @@ interface GuideBase {
 /** Where the homepage and the footer file it: a how-to, the roundup, or a one-tool comparison. */
 export type Guide =
   | (GuideBase & { group: 'guide' | 'roundup' })
-  /** `short` is the other tool's name, for the homepage's "How it compares" line. */
+  /** `short` is the other tool's name, for the homepage's "How it compares" links. */
   | (GuideBase & { group: 'compare'; short: string });
 
 export const GUIDE_GROUPS = ['guide', 'roundup', 'compare'] as const;
