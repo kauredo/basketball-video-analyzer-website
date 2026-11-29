@@ -190,8 +190,10 @@ the corners itself) and `icon-192.png` from the SVG with `sharp`, and builds
 brand files.
 
 `scripts/build-og-image.mjs` renders `scripts/og-image.html` at 1200x630 in
-Chrome and writes `public/images/og-image.jpg`. It stops if IBM Plex Mono did
-not load, so a fallback face never ships in the image.
+Chrome and writes `public/images/og-image-2026-11.jpg`. It stops if IBM Plex
+Mono did not load, so a fallback face never ships in the image. Facebook,
+LinkedIn and X cache the card by its URL, so a new card gets a new dated file
+name, changed in the script and in `BaseLayout.astro` together.
 
 ## Type
 
