@@ -5,9 +5,9 @@ on 2026-11-28: teal and the plum graphite were retired for rust on paper and
 orange on ink, and a backboard-and-playhead mark replaced the basketball. The
 owner approved it on the design canvas
 (https://claude.ai/artifact/Bc3Q2xrvhBm6N2ctGR1Mn5, Final page). The local copy
-of that canvas is `marketing/rebrand-canvas/` and the brand package is
-`marketing/brand-package/`, both beside the app and website repos and in
-neither.
+of that canvas is `../marketing/rebrand-canvas/` and the brand package is
+`../marketing/brand-package/`, both in the folder that holds the app and
+website repos and in neither repo.
 
 `design-system.md` is the other half of this pair. It says who the product is
 for and what it should feel like, and it does not change when tokens do.
@@ -46,8 +46,6 @@ one per ground, and they never swap.
 | `#FF964F` | orange | ink | Orange on ink 8.20:1. Text on an orange fill is ink, never white. |
 
 In Tailwind these are `primary-500`, `primary-600` and `primary-400`.
-`global.css` also holds rust as `--accent-rgb: 173, 67, 13`, which nothing
-reads today.
 
 **One accent, one job: pause and playback.** On the site that means the
 lockup's pause bars and the parts of the app the homepage draws: the marked
@@ -91,7 +89,7 @@ of the page, painted explicitly.
 
 On `origin/main`, `app/src/renderer/styles/variables.css` still sets
 `--color-primary` to the retired accent. These are the approved values from
-`marketing/rebrand-canvas/BRIEF.md`. Once the app ships them, read this table
+`../marketing/rebrand-canvas/BRIEF.md`. Once the app ships them, read this table
 from that file and drop the qualifier.
 
 | Job | Dark (default) | Light |
@@ -124,7 +122,7 @@ never borrows it. The site uses it only where it draws the app's data: the
 track listing's squares and the Present band's chip.
 
 The owner approved the new default palette on 2026-11-28
-(`marketing/rebrand-canvas/LEDGER.md`). It applies to new projects only;
+(`../marketing/rebrand-canvas/LEDGER.md`). It applies to new projects only;
 existing projects keep their colours. The app
 still seeds the older palette at 1.17.0 and ships this one with its rebrand.
 The site's drawings already use it.
@@ -169,7 +167,7 @@ of whatever holds it. `src/components/ui/Mark.astro` inlines it.
 **Lockups** come in two: ink letters with rust bars for paper, and paper
 letters with orange bars for ink. Both are 640:158. Use a lockup only at 200px
 wide or more, because its "Video Analyzer" line blurs below that
-(`marketing/rebrand-canvas/PRODUCTION.md`). Below 200px use the mark with the
+(`../marketing/rebrand-canvas/PRODUCTION.md`). Below 200px use the mark with the
 one-line name in Space Grotesk 700, as the nav does (mark 28px, name 16px; 32px and 18px from
 `sm`), or the mark alone. The footer is the one lockup on the site, the paper
 one at 211px wide.
@@ -252,7 +250,7 @@ down the mark, narrows to 40% of its own width at the foot, and fades from 55%
 of its height. On desktop it is 30% of the mark wide and ends 24px above the
 band's lower edge; on phone it is 50% of the mark wide. The app's well
 uses the same drawing with the mark at 112px in its muted colour, per the
-canvas System board (`marketing/rebrand-canvas/boards/System.dc.html`).
+canvas System board (`../marketing/rebrand-canvas/boards/System.dc.html`).
 
 **The playhead on its track** is the progress and loading shape: a 4px bar with
 a 12px round playhead in the accent, centred on it. The playhead's position is
@@ -352,7 +350,7 @@ unfocused.
 ## Rejected
 
 Settled in the design loop (`LEDGER.md` and the System board in
-`marketing/rebrand-canvas/`), so nobody needs to try them again:
+`../marketing/rebrand-canvas/`), so nobody needs to try them again:
 
 - Teal `#0B7972` and the plum graphite. Retired for rust and orange on
   2026-11-28.
