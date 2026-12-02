@@ -21,6 +21,7 @@ Basketball Video Analyzer is a desktop application for cutting, tagging, organiz
 - **Video formats**: MP4, MOV, MKV, WebM and M4V open as they are. Camera files (.mts, .m2ts), AVI, WMV, FLV, MPEG and ProRes get an MP4 copy first, after the app asks. The original file is never changed.
 - **Export**: Cut clips out as MP4 organized into category folders, or export the clip list as CSV, JSON, or Sportscode-compatible timeline XML
 - **Project Organization**: Keep footage separated by game, opponent, or practice session
+- **Read the Scoreboard (experimental)**: When a stream burns a score graphic into the video, the app reads it twice a second and drafts a clip for every basket, with quarter, game clock, team, and 2PT, 3PT or free throw. The coach draws a box around each score (the game clock and shot clock are optional) and types what a few frames show, so it works with any graphic. With a shot clock, baskets are tagged transition, half court, late clock or second chance. It does not work on a scoreboard filmed by a moving camera
 - **Project Sharing**: Share a project with another coach as one folder holding the project file (`.bvap`), every cut clip and, if you choose, the game videos. Send it by USB stick, Google Drive or Dropbox. When the project comes back with changes, the app lists what is new, changed or deleted before anything is applied, and you pick which version to keep where you both edited the same thing
 
 ## Languages
