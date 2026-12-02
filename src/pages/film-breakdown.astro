@@ -6,6 +6,7 @@ import { DownloadButton } from '@/components/features/DownloadButton';
 import RelatedGuides from '@/components/ui/RelatedGuides.astro';
 import ProductShot from '@/components/ui/ProductShot.astro';
 import cuttingImg from '@/assets/screenshots/video-cutting-interface.png';
+import scoreboardImg from '@/assets/screenshots/scoreboard-review.png';
 import { getCachedLatestRelease } from '@/utils/cache';
 import { fallbackReleaseData } from '@/utils/fallback';
 
@@ -114,6 +115,31 @@ const schema = {
         src={cuttingImg}
         alt={"The app with a game paused at 36:20 of 1:25:39 and an In marker on the scrub bar. Below it, between the Mark In (Z) and Mark Out (M) buttons, the readout says Mark In 36:02 and Duration 0:18, with the hint \"Press M where the play ends.\""}
         caption={"Z set the start at 36:02. The playhead is 18 seconds on, so pressing M now would end the clip at 36:20."}
+      />
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        If the stream shows the score, let the app find the baskets
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        A lot of club streams burn a score graphic into the corner of the video.
+        The Read the scoreboard button, above the video, scans that graphic twice
+        a second and lists every basket with its quarter, game clock, team, and 2PT or
+        3PT. You draw a box around each score once, and around the game clock
+        and shot clock if the graphic has them. Then you type the numbers a few
+        frames show, and the app learns that graphic's digits.
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        A 25-minute video takes a minute or two to read. It is still marked
+        experimental, so check the drafts you're unsure of, untick any misreads,
+        and cut the rest in one go. With a shot clock it also tags each basket Transition,
+        Half court, Late clock or Second chance. It won't work on a scoreboard
+        filmed by a moving camera, because the boxes have to stay put.
+      </p>
+
+      <ProductShot
+        src={scoreboardImg}
+        alt={"The Read the scoreboard window at step 4 of 4: SIMECQ 78, Lobos 70, the score in each quarter, points per possession and five scoring runs, then a list of 62 draft clips with when, team, shot and possession, above the buttons Change the boxes and Cut clips (62)."}
+        caption={"The review step, here on made-up readings. Free throws stay out of the drafts unless you tick the box, and the clips land in team, 3PT and possession categories."}
       />
 
       <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
