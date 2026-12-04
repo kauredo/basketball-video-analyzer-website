@@ -45,8 +45,10 @@ export default defineConfig({
       "process.env.NODE_ENV": JSON.stringify(process.env.NODE_ENV),
     },
     build: {
-      // Enable CSS code splitting
-      cssCodeSplit: true,
+      // One stylesheet for every page. With splitting on, the 26 page entries
+      // (13 pages, English and [lang]) made two overlapping chunks, and every
+      // page blocked on both.
+      cssCodeSplit: false,
       // Rollup options for better tree shaking
       rollupOptions: {
         output: {
