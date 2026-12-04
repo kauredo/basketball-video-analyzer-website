@@ -2,9 +2,10 @@
 
 Astro 5 static site for the free desktop app. The app lives in `../app` (its own repo, with most plans in `app/plans/`); the feedback worker in `../worker`.
 
-- `npm run build` is the only gate. Check `dist/` with grep for anything SEO-shaped (canonical, JSON-LD, sitemap). `src/utils/assets.test.ts`, `src/utils/platform.test.ts`, `src/data/pageDates.test.ts` and `src/data/guides.test.ts` run with `node --experimental-strip-types --test`. Bump a page's `modified` in `src/data/pageDates.ts` when its content changes.
+- `npm run build` is the only gate. Check `dist/` with grep for anything SEO-shaped (canonical, JSON-LD, sitemap). `src/utils/assets.test.ts`, `src/utils/platform.test.ts`, `src/data/pageDates.test.ts`, `src/data/guides.test.ts` and `src/i18n/catalogs.test.ts` run with `node --experimental-strip-types --test`; after a build, `node scripts/check-i18n.mjs` checks hreflang, canonicals and language-local links. Bump a page's `modified` in `src/data/pageDates.ts` when its content changes.
 - Every URL ends in a slash (`trailingSlash: "always"`, plan 001). Internal links and JSON-LD URLs use the slash form.
-- `src/data/guides.ts` is the one list of guide pages. Add a page there and in `public/llms.txt`.
+- 11 languages (README, Languages). Copy lives in `src/i18n/<code>.json`, never inline in a view; every catalog keeps en.json's keys and `{placeholders}`. `src/i18n/routes.ts` is the one list of pages, and each page is a view in `src/views/` rendered by `src/pages/<slug>.astro` and `src/pages/[lang]/<slug>.astro`. Internal links go through `path()` or `localize()` so they stay in the page's language.
+- `src/data/guides.ts` is the one list of guide pages. Add a page there, in `routes.ts` and in `public/llms.txt`.
 - A tagged app release pings the Vercel deploy hook, which rebuilds the site with the new version. A push to `main` deploys too.
 - `docs/design-system.md` says who the site is for; `docs/DESIGN.md` holds the tokens (Scorebook: paper and ink, rust on paper and orange on ink, 1px rules). Match them.
 - Copy is read by coaches and by answer engines. Plain sentences, no em dashes, no invented numbers or competitor prices without a source and a date.

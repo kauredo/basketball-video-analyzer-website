@@ -13,7 +13,18 @@ npm run build     # the only gate; there is no lint or typecheck script
 npm run preview
 ```
 
-Three small test files cover the release-asset parser, platform detection and the page-date table: `node --experimental-strip-types --test src/utils/assets.test.ts src/utils/platform.test.ts src/data/pageDates.test.ts`.
+Five small test files cover the release-asset parser, platform detection, the page-date table, the guide list and the language catalogs: `node --experimental-strip-types --test src/utils/assets.test.ts src/utils/platform.test.ts src/data/pageDates.test.ts src/data/guides.test.ts src/i18n/catalogs.test.ts`.
+
+After a build, `node scripts/check-i18n.mjs` checks every page in `dist/` for its `<html lang>`, one canonical, hreflang links for all eleven languages plus x-default, and links that stay in the page's language.
+
+## Languages
+
+The site is in 11 languages. English keeps the bare URLs; Portuguese, Spanish, French, German, Italian, Slovenian, Serbian (Latin), Lithuanian, Turkish and Greek live under `/pt/`, `/es/` and so on, with the same slugs.
+
+- `src/i18n/en.json` holds every visible string, nested by page or component. Each other language has its own `<code>.json` with exactly the same keys and `{placeholders}`; `src/i18n/catalogs.test.ts` fails when one drifts. A sentence with a link inside it is one string with a `{link}` placeholder, and the link text is a key of its own.
+- `src/i18n/routes.ts` is the one list of languages and pages. The language menu, hreflang, the canonical URL, the sitemap alternates and `pageDates` read it.
+- Each page is written once, in `src/views/`, with a `lang` prop. `src/pages/<slug>.astro` renders it in English and `src/pages/[lang]/<slug>.astro` renders the other ten.
+- A new page needs a route in `routes.ts`, a view, both page files, its strings in every catalog, its dates in `src/data/pageDates.ts`, and a line in `public/llms.txt`.
 
 ## How the download button works
 
@@ -28,7 +39,7 @@ At build time `src/utils/github.ts` reads the latest release of the app repo fro
 
 ## Layout
 
-- `src/pages/`: the home page plus ten guide pages (Hudl alternatives, film breakdown, scouting, and so on). `src/data/guides.ts` is the one list of guides; the nav menu, the homepage, the footer and the related-guides block read it.
+- `src/views/`: the home page plus ten guide pages (Hudl alternatives, film breakdown, scouting, and so on), the privacy page and the 404, each written once. `src/pages/` holds the thin files that render them per language. `src/data/guides.ts` is the one list of guides; the nav menu, the homepage, the footer and the related-guides block read it.
 - `src/layouts/BaseLayout.astro`: meta tags, JSON-LD, analytics.
 - `public/llms.txt`: the summary answer engines read.
 - `docs/DESIGN.md` and `docs/design-system.md`: the visual system the site shares with the app.
