@@ -84,11 +84,12 @@ const compareLinks = [
 >
 
   <section class="max-w-[76rem] mx-auto px-4 sm:px-10 pt-4 sm:pt-5">
-    <!-- The text comes first in the source, so crawlers and screen readers
-         meet the H1 before the drawing's labels; order-last keeps the drawing
-         first on screen at every width. -->
+    <!-- The drawing comes first in the source as well as on screen. With the
+         text first and order-last, Chrome could paint the text at the top
+         before parsing the drawing, then push it 380px down (0.32 CLS). -->
     <div class="flex flex-col xl:flex-row xl:items-start xl:gap-8">
-      <div class="order-last flex-1 min-w-0 max-w-[40rem] pt-7 xl:pt-6">
+      <HeroWorkspace lang={lang} />
+      <div class="flex-1 min-w-0 max-w-[40rem] pt-7 xl:pt-6">
         <h1 class="font-display font-bold text-[2rem] md:text-[2.25rem] leading-[1.08] tracking-[-0.02em] text-warm-900">
           {h.h1}
         </h1>
@@ -97,7 +98,6 @@ const compareLinks = [
         </p>
         <DownloadButton release={release} lang={lang} strings={t(lang).download} client:idle variant="hero" className="mt-6" />
       </div>
-      <HeroWorkspace lang={lang} />
     </div>
   </section>
 
