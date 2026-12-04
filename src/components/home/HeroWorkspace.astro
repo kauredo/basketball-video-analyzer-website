@@ -4,6 +4,13 @@ import { Image } from 'astro:assets';
 import Mark from '@/components/ui/Mark.astro';
 import footage from '@/assets/footage/simecq-lobos-3620.jpg';
 import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
+import { t, fill, split } from '@/i18n';
+import type { Lang } from '@/i18n/routes';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const h = t(lang).home.hero;
+const [hintBefore, hintAfter] = split(h.hint, 'key');
 
 // Scrub bar positions as fractions of the game. The playhead covers 40 seconds
 // of game in a 40 second loop, so it moves at playback speed.
@@ -21,27 +28,27 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     <div
       class="app"
       role="img"
-      aria-label={`The Basketball Video Analyzer workspace with the ${demoGame.title} game loaded: the video, the scrub bar, and a clip start marked at ${demoGame.markIn}, ${demoGame.markedSeconds} seconds marked so far, with the hint to press M where the play ends.`}
+      aria-label={fill(h.label, { title: demoGame.title, markIn: demoGame.markIn, seconds: demoGame.markedSeconds })}
     >
       <div class="head wide-only">
         <Mark class="head-mark" />
         <span class="title">{demoGame.title}</span>
         <span class="layout">
-          <span class="micro">Layout</span>
+          <span class="micro">{h.layout}</span>
           <span class="sep sep-tall"></span>
-          <span class="tab tab-on">Tag</span>
-          <span class="tab">Study</span>
-          <span class="tab">Scout</span>
+          <span class="tab tab-on">{h.tag}</span>
+          <span class="tab">{h.study}</span>
+          <span class="tab">{h.scout}</span>
         </span>
         <span class="grow"></span>
         <span class="tools">
-          <span class="tool"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6.5h6l2 2h10v10H3z"/></svg>Select Project</span>
+          <span class="tool"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6.5h6l2 2h10v10H3z"/></svg>{h.selectProject}</span>
           <span class="sep"></span>
           <span class="icon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M15 5v14"/></svg></span>
           <span class="icon icon-on"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 14h18"/><path d="M3 14h18v5H3z" fill="currentColor" stroke="none" opacity=".55"/></svg></span>
           <span class="sep"></span>
-          <span class="tool">Stats</span>
-          <span class="tool">Settings</span>
+          <span class="tool">{h.stats}</span>
+          <span class="tool">{h.settings}</span>
           <span class="icon mono help">?</span>
         </span>
       </div>
@@ -69,17 +76,17 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
       </div>
 
       <div class="markrow">
-        <span class="mk-in"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4H8v16h6"/></svg>Mark In (Z)</span>
-        <span class="mk-read mono"><span class="muted">Mark In:</span> <span class="hot">{demoGame.markIn}</span><span class="muted gap">Duration:</span> <span class="hot">{markLength}</span></span>
-        <span class="mk-hint">Press <span class="kc">M</span> where the play ends.</span>
-        <span class="mk-out"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 4h6v16h-6"/></svg>Mark Out (M)</span>
-        <span class="mk-clear wide-only">Clear Marks (Esc)</span>
+        <span class="mk-in"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4H8v16h6"/></svg>{h.markIn}</span>
+        <span class="mk-read mono"><span class="muted">{h.markInAt}</span> <span class="hot">{demoGame.markIn}</span><span class="muted gap">{h.duration}</span> <span class="hot">{markLength}</span></span>
+        <span class="mk-hint">{hintBefore}<span class="kc">M</span>{hintAfter}</span>
+        <span class="mk-out"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M10 4h6v16h-6"/></svg>{h.markOut}</span>
+        <span class="mk-clear wide-only">{h.clear}</span>
       </div>
     </div>
   </div>
   <figcaption class="caption">
-    <span class="wide-only">The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.</span>
-    <span class="narrow-only">The video and the marking controls. Z marks the start of a clip, M marks the end.</span>
+    <span class="wide-only">{h.captionWide}</span>
+    <span class="narrow-only">{h.captionNarrow}</span>
   </figcaption>
 </figure>
 

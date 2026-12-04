@@ -1,0 +1,9 @@
+---
+import HudlAlternatives from '@/views/HudlAlternatives.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<HudlAlternatives lang={lang} />

@@ -1,0 +1,9 @@
+---
+import FreeAlternative from '@/views/FreeAlternative.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<FreeAlternative lang={lang} />

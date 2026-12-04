@@ -1,24 +1,37 @@
 ---
-import { guides } from '@/data/guides';
 import Mark from '@/components/ui/Mark.astro';
+import LangSwitch from '@/components/ui/LangSwitch.astro';
+import { t, guideLinks } from '@/i18n';
+import { path, localize, type Lang, type RouteId } from '@/i18n/routes';
+
+interface Props {
+  lang: Lang;
+  route: RouteId;
+}
+
+const { lang, route } = Astro.props;
+const n = t(lang).nav;
+const home = path('home', lang);
+const guides = guideLinks(lang);
 ---
 
-<nav aria-label="Main" class="fixed top-0 left-0 right-0 z-50 bg-warm-50 border-b border-warm-300">
+<nav aria-label={n.main} class="fixed top-0 left-0 right-0 z-50 bg-warm-50 border-b border-warm-300">
   <div class="max-w-[76rem] mx-auto px-4 sm:px-10">
     <div class="flex items-center gap-3 sm:gap-6 h-16 sm:h-20">
-      <a href="/" aria-label="Basketball Video Analyzer, home" class="flex items-center gap-2 text-warm-900 shrink-0">
+      <a href={home} aria-label={n.homeLabel} class="flex items-center gap-2 text-warm-900 shrink-0">
         <Mark class="w-7 h-7 sm:w-8 sm:h-8 shrink-0" />
         <span class="font-display font-bold text-base sm:text-lg whitespace-nowrap">Basketball Video Analyzer</span>
       </a>
 
       <span class="flex-1"></span>
-      <a href="/#guides" class="hidden sm:inline text-[0.9375rem] text-warm-700 hover:underline underline-offset-[3px]">Guides</a>
-      <a href="/#faq" class="hidden sm:inline text-[0.9375rem] text-warm-700 hover:underline underline-offset-[3px]">Questions</a>
+      <a href={localize('/#guides', lang)} class="hidden sm:inline text-[0.9375rem] text-warm-700 hover:underline underline-offset-[3px]">{n.guides}</a>
+      <a href={localize('/#faq', lang)} class="hidden sm:inline text-[0.9375rem] text-warm-700 hover:underline underline-offset-[3px]">{n.questions}</a>
+      <LangSwitch lang={lang} route={route} />
       <a
         href="https://github.com/kauredo/basketball-video-analyzer"
         target="_blank"
         rel="noopener noreferrer"
-        class="flex p-1 text-warm-900"
+        class="hidden sm:flex p-1 text-warm-900"
         aria-label="GitHub"
       >
         <svg viewBox="0 0 24 24" aria-hidden="true" class="w-[1.375rem] h-[1.375rem]" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
@@ -27,7 +40,9 @@ import Mark from '@/components/ui/Mark.astro';
         type="button"
         id="nav-menu-toggle"
         class="sm:hidden inline-flex items-center justify-center w-11 h-11 shrink-0 border border-warm-400 text-warm-900"
-        aria-label="Open menu"
+        aria-label={n.openMenu}
+        data-open-label={n.openMenu}
+        data-close-label={n.closeMenu}
         aria-expanded="false"
         aria-controls="nav-menu"
       >
@@ -36,22 +51,22 @@ import Mark from '@/components/ui/Mark.astro';
         </svg>
       </button>
       <a
-        href="/#download"
+        href={localize('/#download', lang)}
         class="hidden sm:inline-flex items-center px-4 py-2 text-[0.9375rem] font-display font-medium
           bg-warm-900 text-warm-50 hover:bg-warm-800 transition-colors duration-[120ms]"
       >
-        Download
+        {n.download}
       </a>
     </div>
   </div>
 
-  <!-- Below sm the bar carries only the name, GitHub and this toggle, so the
+  <!-- Below sm the bar carries only the name, the language menu and this toggle, so the
        guides live here. Same source as the footer, so the list cannot drift. -->
   <div id="nav-menu" hidden class="sm:hidden border-t border-warm-300 bg-warm-50">
-    <nav aria-label="Guides" class="max-w-6xl mx-auto px-4 py-2 flex flex-col">
+    <nav aria-label={n.guides} class="max-w-6xl mx-auto px-4 py-2 flex flex-col">
       <!-- The app does not run on a phone, but a coach browsing on one still
            needs a way to the download list to send to their laptop. -->
-      <a href="/#download" class="py-3 font-display font-medium text-warm-900 underline underline-offset-[3px]">Download for your laptop</a>
+      <a href={localize('/#download', lang)} class="py-3 font-display font-medium text-warm-900 underline underline-offset-[3px]">{n.laptop}</a>
       {guides.map((g) => (
         <a href={g.href} class="py-3 text-warm-700 hover:text-warm-900 transition-colors">{g.label}</a>
       ))}
@@ -85,7 +100,7 @@ import Mark from '@/components/ui/Mark.astro';
     const setOpen = (open: boolean) => {
       menu.hidden = !open;
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.setAttribute('aria-label', (open ? toggle.dataset.closeLabel : toggle.dataset.openLabel) ?? '');
     };
 
     toggle.addEventListener('click', () => setOpen(menu.hidden));

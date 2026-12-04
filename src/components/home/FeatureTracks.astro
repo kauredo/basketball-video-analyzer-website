@@ -4,30 +4,22 @@
 import { Image } from 'astro:assets';
 import { demoGame, formatLength, toSeconds } from '@/data/demoGame';
 import libraryImg from '@/assets/screenshots/clip-library-browser.png';
+import { t, fill } from '@/i18n';
+import type { Lang } from '@/i18n/routes';
 
-const features = [
-  { h: 'Mark with the keyboard', p: 'Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame.' },
-  { h: 'Categories inside categories', p: 'I keep Offense on top with Pick & Roll and Isolation under it. Build your own tree, or save it as a preset for next season.' },
-  { h: 'A folder per category', p: 'Export writes one folder of MP4s per category, ready for the staff drive or a USB stick.' },
-  { h: 'Draw on the frame', p: 'Pause on a frame and draw the screen or the closeout. The drawing goes out with the exported clip.' },
-];
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const f = t(lang).home.features;
+const words = t(lang).home.demo.clips;
+const features = f.main;
+const smallPrint = f.small;
 
-const smallPrint = [
-  { h: 'Players', p: 'Tag who is in each clip and filter the list down to one player.' },
-  { h: 'Stats and a scouting report', p: 'Counts what you tagged, by category and by quarter, and saves a scouting report as a PDF.' },
-  { h: 'Court map', p: 'Each clip can carry the spot on the court where it happened. Click a dot on the court map and that clip plays.' },
-  { h: '11 languages', p: 'English, Portuguese, Spanish, French, German, Italian, Greek, Turkish and three more.' },
-  { h: 'Layout presets', p: 'Layout presets in the header set the screen up for cutting clips, reviewing them, or scouting an opponent.' },
-  { h: 'Read the scoreboard', p: 'If the stream burns the score into the video, the app reads it and drafts a clip for every basket, with the quarter and game clock. Still experimental.' },
-  { h: 'Share with your staff', p: 'Share project hands the whole project to another coach as one folder. When it comes back, you see what they changed before you keep it.' },
-];
-
-const { clips } = demoGame;
+const clips = demoGame.clips.map((c, i) => ({ ...c, ...words[i] }));
 const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
 ---
 
 <section class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:pt-20 md:pb-[4.5rem]">
-  <h2 class="sr-only">What it does</h2>
+  <h2 class="sr-only">{f.heading}</h2>
   <div class="grid grid-cols-1 lg:grid-cols-7 gap-x-8 gap-y-10 items-start">
     <div class="lg:col-span-3">
       <ul class="border-t border-warm-900">
@@ -54,7 +46,7 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
         <span class="font-mono text-[0.8125rem] text-warm-700 whitespace-pre">{`${demoGame.fileName}  ${demoGame.duration}`}</span>
       </div>
       <div class="trow thead font-mono text-xs text-warm-700 border-b border-warm-400" aria-hidden="true">
-        <span></span><span>Clip</span><span class="th-d">Qtr</span><span class="th-d text-right">In</span><span class="th-d text-right">Length</span><span class="th-m">In · Length</span>
+        <span></span><span>{f.clip}</span><span class="th-d">{f.qtr}</span><span class="th-d text-right">{f.in}</span><span class="th-d text-right">{f.length}</span><span class="th-m">{f.inLength}</span>
       </div>
       <ol>
         {clips.map((c, i) => (
@@ -68,7 +60,7 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
               {c.onScreen && (
                 <span class="flex items-center gap-1.5 text-[0.8125rem] text-warm-900 mt-1.5">
                   <svg viewBox="0 0 12 12" aria-hidden="true" class="w-3 h-3 flex-none" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5v8.5M2.5 6.5 6 10l3.5-3.5"/></svg>
-                  On screen below
+                  {f.onScreen}
                 </span>
               )}
             </span>
@@ -79,7 +71,7 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
         ))}
       </ol>
       <p class="flex justify-between pt-3 px-2 text-sm text-warm-700">
-        <span>{clips.length} clips</span><span class="font-mono text-warm-900">{total}</span>
+        <span>{fill(f.count, { count: clips.length })}</span><span class="font-mono text-warm-900">{total}</span>
       </p>
     </div>
 
@@ -89,7 +81,7 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
       <div class="lg:col-span-4 lg:col-start-4 overflow-hidden border border-warm-400">
         <Image
           src={libraryImg}
-          alt="The app's clip library beside the game video, listing the ten clips from SIMECQ vs Lobos in a table with each one's category, length and Keep, Review or Discard status, under Present, Open Clips Folder and Share project."
+          alt={f.libraryAlt}
           widths={[704, 1408]}
           sizes="(min-width: 1216px) 635px, (min-width: 1024px) 52vw, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 2rem)"
           format="webp"
@@ -98,7 +90,7 @@ const total = formatLength(clips.reduce((sum, c) => sum + toSeconds(c.len), 0));
         />
       </div>
       <figcaption class="lg:col-span-3 lg:row-start-1 max-w-sm text-sm leading-normal text-warm-700">
-        The same ten clips in the app's clip library, beside the game they came from. Filter them, then hit Present.
+        {f.libraryCaption}
       </figcaption>
     </figure>
   </div>

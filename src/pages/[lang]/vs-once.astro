@@ -1,0 +1,9 @@
+---
+import VsOnce from '@/views/VsOnce.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<VsOnce lang={lang} />

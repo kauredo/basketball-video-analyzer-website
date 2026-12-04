@@ -1,7 +1,11 @@
-// First published, and last changed in substance, for every indexable page.
-// The sitemap's lastmod, the article meta tags and the Article JSON-LD all read
-// this, so bump `modified` when a page's content changes.
-export const pageDates: Record<string, { published: string; modified: string }> = {
+import { otherLangs, localize, type Lang } from '../i18n/routes.ts';
+
+type Dates = { published: string; modified: string };
+
+// First published, and last changed in substance, for every indexable English
+// page. The sitemap's lastmod, the article meta tags and the Article JSON-LD all
+// read this, so bump `modified` when a page's content changes.
+const english: Record<string, Dates> = {
   '/': { published: '2025-09-20', modified: '2026-12-02' },
   '/film-breakdown/': { published: '2026-06-01', modified: '2026-12-02' },
   '/for-coaches/': { published: '2026-06-01', modified: '2026-11-29' },
@@ -15,3 +19,30 @@ export const pageDates: Record<string, { published: string; modified: string }> 
   '/shot-chart/': { published: '2026-11-16', modified: '2026-11-29' },
   '/privacy/': { published: '2026-11-16', modified: '2026-11-28' },
 };
+
+// The day each language's pages went up. Bump a language's date when its
+// catalog changes in substance; a page's modified date is the later of this
+// and the English page's.
+const translated: Record<Exclude<Lang, 'en'>, string> = {
+  pt: '2026-12-04',
+  es: '2026-12-04',
+  fr: '2026-12-04',
+  de: '2026-12-04',
+  it: '2026-12-04',
+  sl: '2026-12-04',
+  sr: '2026-12-04',
+  lt: '2026-12-04',
+  tr: '2026-12-04',
+  el: '2026-12-04',
+};
+
+const later = (a: string, b: string) => (a > b ? a : b);
+
+/** Every indexable URL in every language. */
+export const pageDates: Record<string, Dates> = { ...english };
+for (const lang of otherLangs) {
+  for (const [path, { modified }] of Object.entries(english)) {
+    const day = translated[lang];
+    pageDates[localize(path, lang)] = { published: day, modified: later(day, modified) };
+  }
+}

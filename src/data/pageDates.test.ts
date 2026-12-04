@@ -1,12 +1,16 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { pageDates } from "./pageDates.ts";
-import { guides } from "./guides.ts";
+import { langs, path, routes, type RouteId } from "../i18n/routes.ts";
 import { jsonLd } from "../utils/jsonLd.ts";
 
-test("the home page and every guide have dates", () => {
-  for (const path of ["/", ...guides.map((g) => g.href)]) {
-    assert.ok(pageDates[path], `${path} is missing from pageDates`);
+test("every indexed page has dates in every language", () => {
+  for (const id of Object.keys(routes) as RouteId[]) {
+    if (!routes[id].indexed) continue;
+    for (const lang of langs) {
+      const p = path(id, lang);
+      assert.ok(pageDates[p], `${p} is missing from pageDates`);
+    }
   }
 });
 

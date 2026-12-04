@@ -1,0 +1,1234 @@
+{
+  "lang": {
+    "name": "Türkçe",
+    "short": "TR",
+    "label": "Dil",
+    "menu": "Dil: {name}"
+  },
+  "meta": {
+    "titleSuffix": "{title} | Basketball Video Analyzer",
+    "description": "Ücretsiz basketbol video analiz programı. Maç görüntülerini kesin, düzenleyin ve dışa aktarın. Bir antrenör tarafından, antrenörler için yapıldı.",
+    "imageAlt": "Pas rengi oynatma imleçli bir zaman çizelgesi üzerinde Basketball Video Analyzer logosu ve adı, altında basketballvideoanalyzer.com adresi",
+    "keywords": "basketbol video analizi, basketbol maç analizi, basketbol antrenör programı, basketbol klip düzenleyici, maç videosu kesme, basketbol scouting aracı, ücretsiz video analizi, açık kaynak spor yazılımı, basketbol oyun kategorileri, basketbol video kesici",
+    "website": "Bir antrenör tarafından antrenörler için yapılmış ücretsiz basketbol video analiz programı.",
+    "home": "Ana sayfa"
+  },
+  "nav": {
+    "main": "Ana menü",
+    "homeLabel": "Basketball Video Analyzer, ana sayfa",
+    "guides": "Kılavuzlar",
+    "questions": "Sorular",
+    "download": "İndir",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "laptop": "Dizüstü bilgisayarınız için indirin"
+  },
+  "footer": {
+    "madeBy": "Yapan: {name}",
+    "onGithub": "({name} GitHub'da)",
+    "guides": "Kılavuzlar",
+    "compared": "Karşılaştırmalar",
+    "project": "Proje",
+    "statsApp": "(istatistik tutma uygulamam)",
+    "hallstream": "(kulüp yayınları için skor tabelası grafiğim)",
+    "privacy": "Gizlilik",
+    "github": "GitHub",
+    "issues": "Sorunlar",
+    "releases": "Sürümler",
+    "donate": "Bağış yap",
+    "contact": "İletişim"
+  },
+  "guides": {
+    "filmBreakdown": {
+      "label": "Maç videosu nasıl analiz edilir",
+      "blurb": "Bir maçta üç geçiş: yükleyin, oyunları işaretleyin, klasörleri dışa aktarın."
+    },
+    "forCoaches": {
+      "label": "Antrenörler için video analizi",
+      "blurb": "Tek oturuşta biten haftalık bir düzen."
+    },
+    "scouting": {
+      "label": "Videodan rakip analizi",
+      "blurb": "Bir takımın alışkanlıklarını kendi maç videolarından, birden fazla maç üzerinden okuyun."
+    },
+    "freeAlternative": {
+      "label": "Hudl'a ücretsiz bir alternatif",
+      "blurb": "Hudl'ın yapıp bunun yapmadıkları ve bunun yaptıkları."
+    },
+    "vsInboundStudio": {
+      "label": "Inbound Studio ile karşılaştırma",
+      "blurb": "Buradaki en yakın karşılaştırma. İkisi de bilgisayarınızda çalışır; biri aylık 14,99 €."
+    },
+    "hudlAlternatives": {
+      "label": "Basketbol için Hudl alternatifleri",
+      "blurb": "VLC'de elle yapmak dahil beş araç karşılaştırması."
+    },
+    "vsKinovea": {
+      "label": "Kinovea ile karşılaştırma",
+      "blurb": "İkisi de ücretsiz. Kinovea Windows'ta tek bir hareketi ölçer; bu program maçların tamamını keser ve etiketler."
+    },
+    "vsHoopsalytics": {
+      "label": "Hoopsalytics ile karşılaştırma",
+      "blurb": "Hoopsalytics yüklediğiniz maçları teklif usulü bir fiyatla etiketler; bu program ücretsizdir ve bilgisayarınızda kalır."
+    },
+    "vsOnce": {
+      "label": "Once Sport Analyser ile karşılaştırma",
+      "blurb": "Once aylık 12 € ile 72 € arasında canlı etiketleme ve takip ekler; bu program maç sonrası analizi ücretsiz yapar."
+    },
+    "shotChart": {
+      "label": "Maç videosundan şut haritası",
+      "blurb": "Klibi keserken her şutun yerine tıklayın, sonra haritayı oyuncuya, periyoda veya oyuna göre filtreleyin."
+    }
+  },
+  "related": {
+    "label": "İlgili kılavuzlar",
+    "title": "Diğer kılavuzlar"
+  },
+  "pageFaq": {
+    "heading": "Sorular"
+  },
+  "download": {
+    "button": "{platform} için indir",
+    "plain": "İndir",
+    "appleSilicon": "Apple Silicon (M1 veya daha yeni)",
+    "intel": "Intel Mac mi? Intel sürümünü indirin",
+    "alsoFor": "Diğer sistemler",
+    "phone": "Telefonda değil, dizüstü veya masaüstü bilgisayarda çalışır.",
+    "phoneButton": "Dizüstü bilgisayarınız için alın",
+    "free": "Ücretsiz ve açık kaynak",
+    "github": "GitHub'da görüntüle",
+    "fileTypes": {
+      "windows": ".exe",
+      "macos": ".dmg, Apple Silicon veya Intel",
+      "linux": ".deb veya .rpm"
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Ücretsiz Basketbol Video Analiz Programı",
+      "fullTitle": "Basketball Video Analyzer | Ücretsiz Basketbol Video Analizi",
+      "description": "Antrenörler için ücretsiz, açık kaynak basketbol video analizi. Kısayollarla klip kesin, etiketleyin, üzerine çizin, dışa aktarın. Windows, macOS, Linux."
+    },
+    "schema": {
+      "description": "Basketbol maç videolarını kesmek, etiketlemek ve dışa aktarmak için ücretsiz, açık kaynak bir masaüstü uygulaması. Bir antrenör tarafından, antrenörler için yapıldı.",
+      "featureList": [
+        "Klavye kısayollarıyla klip kesme",
+        "İç içe kategoriler ve kayıtlı şablonlar",
+        "Oyuncu etiketleme ve saha konumları",
+        "Duraklatılmış videoya çizim, klip ile birlikte oynatılır",
+        "Video toplantıları için sunum modu",
+        "Kategori klasörlerinde MP4, CSV, JSON veya Sportscode uyumlu XML olarak dışa aktarma",
+        "Videodaki skor grafiğinden her basket için taslak klip (deneysel)"
+      ]
+    },
+    "h1": "Basketbol maç videolarını kendi dizüstü bilgisayarınızda analiz edin.",
+    "intro": "Ben bir basketbol antrenörüyüm. Maç kayıtlarını VLC'de ileri geri sarmaktan bıktım ve bu ücretsiz video analiz programını yaptım. Oyunları işaretleyin, klipleri düzenleyin, klasörleri dışa aktarın. Hepsi bu.",
+    "video": {
+      "label": "Tanıtım videosu",
+      "heading": "Nasıl çalıştığını görün",
+      "body": "Maç kaydını içe aktarmaktan düzenli klipleri dışa aktarmaya kadar tüm akışın kısa bir turunu izleyin.",
+      "title": "Basketball Video Analyzer Tanıtımı"
+    },
+    "hero": {
+      "label": "{title} maçı yüklenmiş Basketball Video Analyzer çalışma alanı: video, ilerleme çubuğu ve {markIn} konumunda işaretlenmiş bir klip başlangıcı; şu ana kadar {seconds} saniye işaretlenmiş, oyunun bittiği yerde M'ye basma ipucuyla.",
+      "layout": "Düzen",
+      "tag": "Etiket",
+      "study": "İnceleme",
+      "scout": "Keşif",
+      "selectProject": "Proje Seç",
+      "stats": "İstatistik",
+      "settings": "Ayarlar",
+      "markIn": "Başlangıç İşaretle (Z)",
+      "markInAt": "Başlangıç:",
+      "duration": "Süre:",
+      "hint": "Oyunun bittiği yerde {key} tuşuna basın.",
+      "markOut": "Bitiş İşaretle (M)",
+      "clear": "İşaretleri Temizle (Esc)",
+      "captionWide": "Video bölmesi, ilerleme çubuğu ve işaretleme kontrolleri. Z klibin başlangıcını, M bitişini işaretler.",
+      "captionNarrow": "Video ve işaretleme kontrolleri. Z klibin başlangıcını, M bitişini işaretler."
+    },
+    "features": {
+      "heading": "Ne yapar",
+      "main": [
+        {
+          "h": "Klavyeyle işaretleyin",
+          "p": "Oyunun başladığı yerde Z'ye, bittiği yerde M'ye basın. Boşluk tuşu oynatır ve duraklatır, oklar beş saniye atlar, Shift ile ok tuşu bir kare ilerler."
+        },
+        {
+          "h": "Kategorilerin içinde kategoriler",
+          "p": "Ben en üste Hücum'u koyarım, altına Pick & Roll ve İzolasyon. Kendi ağacınızı kurun veya gelecek sezon için şablon olarak kaydedin."
+        },
+        {
+          "h": "Her kategoriye bir klasör",
+          "p": "Dışa aktarma her kategori için bir MP4 klasörü yazar; teknik ekibin ortak sürücüsüne veya bir USB belleğe hazır."
+        },
+        {
+          "h": "Kareye çizin",
+          "p": "Bir karede durun ve perdeyi veya closeout'u çizin. Çizim dışa aktarılan klible birlikte gider."
+        }
+      ],
+      "small": [
+        {
+          "h": "Oyuncular",
+          "p": "Her klipte kimin olduğunu etiketleyin ve listeyi tek bir oyuncuya göre filtreleyin."
+        },
+        {
+          "h": "İstatistik ve scouting raporu",
+          "p": "Etiketlediklerinizi kategoriye ve periyoda göre sayar, scouting raporunu PDF olarak kaydeder."
+        },
+        {
+          "h": "Saha haritası",
+          "p": "Her klip, sahada olduğu yeri taşıyabilir. Saha haritasında bir noktaya tıklayın, o klip oynar."
+        },
+        {
+          "h": "11 dil",
+          "p": "İngilizce, Portekizce, İspanyolca, Fransızca, Almanca, İtalyanca, Yunanca, Türkçe ve üç dil daha."
+        },
+        {
+          "h": "Düzen şablonları",
+          "p": "Üst çubuktaki düzen şablonları ekranı klip kesmeye, klipleri incelemeye veya rakip izlemeye göre ayarlar."
+        },
+        {
+          "h": "Skor tabelasını oku",
+          "p": "Yayın skoru videonun üzerine basıyorsa uygulama onu okur ve her basket için periyot ve maç saatiyle bir taslak klip hazırlar. Hâlâ deneysel."
+        },
+        {
+          "h": "Teknik ekibinizle paylaşın",
+          "p": "Projeyi paylaş, projenin tamamını tek bir klasör olarak başka bir antrenöre verir. Klasör geri geldiğinde, kabul etmeden önce neleri değiştirdiğini görürsünüz."
+        }
+      ],
+      "clip": "Klip",
+      "qtr": "Per.",
+      "in": "Başlangıç",
+      "length": "Süre",
+      "inLength": "Başlangıç · Süre",
+      "onScreen": "Aşağıda ekranda",
+      "count": "{count} klip",
+      "libraryAlt": "Maç videosunun yanında uygulamanın klip kütüphanesi: SIMECQ - Lobos maçından on klip bir tabloda, her birinin kategorisi, süresi ve Tut, Gözden geçir veya Çıkar durumu; üstte Sun, Klipler Klasörünü Aç ve Projeyi paylaş.",
+      "libraryCaption": "Aynı on klip, uygulamanın klip kütüphanesinde, geldikleri maçın yanında. Filtreleyin, sonra Sun'a basın."
+    },
+    "demo": {
+      "clips": [
+        {
+          "title": "Horns'tan erken drag",
+          "category": [
+            "Hücum",
+            "Pick & Roll"
+          ]
+        },
+        {
+          "title": "Stagger sonrası zayıf taraf kesmesi",
+          "category": [
+            "Hücum",
+            "İzolasyon"
+          ]
+        },
+        {
+          "title": "2-3 alan, kısa köşeye sızma",
+          "category": [
+            "Savunma",
+            "Alan Savunması"
+          ]
+        },
+        {
+          "title": "Geçiş, pota koşusu",
+          "category": [
+            "Geçiş hücumu"
+          ]
+        },
+        {
+          "title": "Box-out kaçtı, #21 içeri giriyor",
+          "category": [
+            "Ribaund",
+            "Hücum Ribaundu"
+          ]
+        },
+        {
+          "title": "Tam saha pres kırma",
+          "category": [
+            "Savunma",
+            "Pres"
+          ]
+        },
+        {
+          "title": "Post mühürleme, sol blok",
+          "category": [
+            "Hücum",
+            "Post Up"
+          ]
+        },
+        {
+          "title": "Skip pasta top kaybı",
+          "category": [
+            "Top Kayıpları"
+          ]
+        },
+        {
+          "title": "Mola sonrası: köşe üçlüğü için floppy",
+          "category": [
+            "Özel Setler"
+          ]
+        },
+        {
+          "title": "Adam adama, her şeyi değiş",
+          "category": [
+            "Savunma",
+            "Adam Adama"
+          ]
+        }
+      ]
+    },
+    "present": {
+      "heading": "Takımın önünde oynatın",
+      "body": "İstediğiniz klipleri filtreleyin ve Sun'a basın. Klipler art arda, tam ekran oynar; görüntünün altında klip başlığı ve sırası durur, böylece kaç tane kaldığını bilirsiniz. Antrenmandan on dakika önce dosyaları ayrı bir oynatıcıya sürüklemek yok.",
+      "label": "Video odası ekranında sunum modu: klip siyah zemin üzerinde oynuyor, görüntünün altında Klip {n} / {total}, {title}, kategorisi ve oynatma kontrolleri",
+      "clipOf": "Klip {n} / {total}",
+      "auto": "Sonraki klibe otomatik geç",
+      "on": "Açık"
+    },
+    "guides": {
+      "heading": "Antrenör kılavuzları",
+      "compares": "Diğerleriyle karşılaştırma",
+      "vs": "Basketball Video Analyzer ve {tool}"
+    },
+    "faq": {
+      "heading": "Antrenörlerin sorduğu sorular",
+      "items": [
+        {
+          "q": "Gerçekten ücretsiz mi?",
+          "a": "Evet. Ücretli sürüm, deneme süresi veya hesap yok. Kod AGPL-3.0 lisansıyla açık kaynaktır, herkes GitHub'da okuyabilir."
+        },
+        {
+          "q": "Maç videolarımı bir yere yüklüyor mu?",
+          "a": "Hayır. Videolar, klipler ve projeler kendi bilgisayarınızdaki klasörlerde kalır. Uygulama internete yalnızca güncellemeleri kontrol etmek, bir bağlantı yapıştırdığınızda YouTube veya Vimeo videosunu içe aktarmak ve yazdığınız geri bildirimi göndermek için bağlanır."
+        },
+        {
+          "q": "İnternetsiz çalışır mı?",
+          "a": "Evet; YouTube veya Vimeo'dan içe aktarma, güncelleme kontrolü ve geri bildirim gönderme dışında. Kesme, etiketleme, çizim ve dışa aktarma tamamen bilgisayarınızda çalışır."
+        },
+        {
+          "q": "Mac ve Windows'ta çalışır mı?",
+          "a": "Evet, Linux'ta da. Windows 10 ve sonrası için bir .exe yükleyici var. macOS 11 ve sonrasında iki disk görüntüsü var: Apple Silicon (M1 veya daha yeni) için BasketballVideoAnalyzer.dmg ve Intel Mac'ler için BasketballVideoAnalyzer-x64.dmg. Linux için x64 veya arm64 üzerinde .deb ya da .rpm paketi var."
+        },
+        {
+          "q": "Sportscode, Hudl veya Excel'e aktarabilir miyim?",
+          "a": "Klipler her kategori için bir klasörde MP4 dosyaları olarak dışa aktarılır; bunları Hudl'a, Google Drive'a veya başka bir yere yükleyebilirsiniz. Klip listesi Excel veya Google E-Tablolar için CSV, JSON ya da Sportscode uyumlu zaman çizelgesi XML olarak dışa aktarılır. Hudl'a doğrudan yükleme yok."
+        },
+        {
+          "q": "Hangi video dosyalarını açar?",
+          "a": "MP4, MOV, MKV, WebM ve M4V olduğu gibi açılır. Kamera dosyaları (.mts ve .m2ts), AVI, WMV, FLV, MPEG ve ProRes için uygulama oynatabileceği bir MP4 kopyası yapmayı önerir ve orijinal dosyaya dokunmaz."
+        }
+      ],
+      "requirements": "Sistem gereksinimleri",
+      "needs": [
+        {
+          "os": "Windows",
+          "need": "Windows 10 veya sonrası, 64 bit"
+        },
+        {
+          "os": "macOS",
+          "need": "macOS 11 veya sonrası, Apple Silicon veya Intel"
+        },
+        {
+          "os": "Linux",
+          "need": "64 bit, .deb (Ubuntu 18.04 veya sonrası) ya da .rpm"
+        },
+        {
+          "os": "Bellek ve disk",
+          "need": "4 GB RAM (8 GB önerilir), 2 GB boş alan ve klipleriniz için yer"
+        }
+      ]
+    },
+    "closing": {
+      "heading": "Ücretsiz, kodu da herkese açık.",
+      "sub": "Videolarınız bilgisayarınızda kalır.",
+      "body": "Hesap ve ücretli sürüm yok, kod AGPL lisansıyla GitHub'da. Bir şey bozulursa veya bir özellik isterseniz orada bir konu açın."
+    }
+  },
+  "filmBreakdown": {
+    "meta": {
+      "title": "Maç Videosu Hızlıca Nasıl Analiz Edilir",
+      "fullTitle": "Basketbol Maç Videosu Hızlı Analiz | Basketball Video Analyzer",
+      "description": "Maç kaydından basketbol kliplerini kesmek, etiketlemek ve dışa aktarmak için basit bir akış ve tüm klavye kısayolları. Ücretsiz ve açık kaynak."
+    },
+    "schema": {
+      "headline": "Basketbol maç videosu hızlıca nasıl analiz edilir",
+      "description": "Maç kaydından basketbol kliplerini kesmek, etiketlemek ve dışa aktarmak için üç geçişli basit bir akış ve tüm klavye kısayolları.",
+      "breadcrumb": "Maç videosu nasıl analiz edilir"
+    },
+    "h1": "Maç videosu hızlıca nasıl analiz edilir",
+    "intro": "Bunu eskiden VLC'de yapardım: bir oyuna sar, zamanı not et, bir sonrakine sar. Sonunda elinizde bir sayfa zaman damgası olur ve bunların hiçbirini bir oyuncuya göstermenin iyi bir yolu olmaz. Şimdi şöyle yapıyorum. Maç süresi artı birkaç dakika sürüyor.",
+    "pass1": {
+      "heading": "1. geçiş: maçı yükleyin, proje kurun",
+      "body": "Maç dosyasını sürükleyip bırakın ve ona bir proje oluşturun. Ben her maç veya rakip için bir proje tutarım, böylece farklı akşamların klipleri üst üste yığılmaz. MP4 ve MOV hemen açılır. Kamera dosyaları ve eski AVI'ler için önce bir MP4 kopyası gerekir, onu uygulama sizin için yapar."
+    },
+    "pass2": {
+      "heading": "2. geçiş: önemli oyunları işaretleyin",
+      "body": "Maçı baştan sona izleyin ve saklamak istediğiniz oyunları yakalayın. Her biri için bir başlangıç ve bir bitiş noktası belirleyip etiketlersiniz. Kısayollar, bunların hepsini ellerinizi klavyeden kaldırmadan yapabilmeniz için var:",
+      "keys": [
+        {
+          "key": "Boşluk",
+          "text": "oynat / duraklat"
+        },
+        {
+          "key": "Z",
+          "text": "klibin başlangıcını işaretle"
+        },
+        {
+          "key": "M",
+          "text": "bitişi işaretle, klip formunu açar"
+        },
+        {
+          "key": "Shift + ← →",
+          "text": "kenarları kırpmak için kare kare ilerle"
+        }
+      ],
+      "configurable": "İki işaretleme tuşu da Ayarlar'dan değiştirilebilir.",
+      "tagging": "Klipleri keserken etiketleyin. Bir klibin birden fazla etiketi olabilir; hem pick and roll hem de kaçırılmış bir rotasyon olan bir hücum ikisinin altına da girebilir. Bunu maçı ikinci kez baştan izlemek yerine izlerken yapın.",
+      "shot": {
+        "alt": "1:25:39'luk bir maçın 36:20'sinde duraklatılmış uygulama ve ilerleme çubuğunda bir başlangıç işareti. Altında, Başlangıç İşaretle (Z) ve Bitiş İşaretle (M) düğmeleri arasında Başlangıç 36:02 ve Süre 0:18 yazıyor, \"Oyunun bittiği yerde M tuşuna basın.\" ipucuyla.",
+        "caption": "Z başlangıcı 36:02'ye koydu. Oynatma imleci 18 saniye ileride, yani şimdi M'ye basmak klibi 36:20'de bitirir."
+      }
+    },
+    "scoreboard": {
+      "heading": "Yayında skor görünüyorsa basketları uygulama bulsun",
+      "body": "Birçok kulüp yayını videonun köşesine bir skor grafiği basar. Videonun üstündeki Skor tabelasını oku düğmesi bu grafiği saniyede iki kez tarar ve her basketi periyodu, maç saati, takımı ve 2 veya 3 sayılık olmasıyla listeler. Her skorun etrafına bir kez kutu çizersiniz; grafikte varsa maç saatinin ve hücum saatinin etrafına da. Sonra birkaç karede görünen sayıları yazarsınız ve uygulama o grafiğin rakamlarını öğrenir.",
+      "body2": "25 dakikalık bir videoyu okumak bir iki dakika sürer. Hâlâ deneysel olarak işaretli, bu yüzden emin olmadığınız taslakları kontrol edin, yanlış okunanların işaretini kaldırın ve geri kalanını tek seferde kesin. Hücum saati varsa her basketi Geçiş hücumu, Set hücumu, Hücum sonu veya İkinci şans olarak da etiketler. Hareket eden bir kameranın çektiği skor tabelasında çalışmaz, çünkü kutuların yerinde durması gerekir.",
+      "shot": {
+        "alt": "4 adımın 4.'sünde Skor tabelasını oku penceresi: SIMECQ 78, Lobos 70, her periyodun skoru, hücum başına sayı ve beş seri; sonra zaman, takım, şut ve hücum bilgisiyle 62 taslak klibin listesi, en altta Kutuları değiştir ve Klipleri kes (62) düğmeleri.",
+        "caption": "Uydurma okumalarla gözden geçirme adımı. Kutuyu işaretlemezseniz serbest atışlar taslaklara girmez; klipler takım, 3 sayı ve hücum kategorilerine düşer."
+      }
+    },
+    "categories": {
+      "heading": "Oyunu nasıl anlatıyorsanız öyle kategoriler kurun",
+      "body": "Kategoriler iç içe geçer, bu yüzden onları antrenmanda zaten kullandığınız dille kurun. Başlamak için bu kadarı yeter:",
+      "examples": [
+        "Hücum → Pick & Roll, Geçiş, Post oyunu, Mola sonrası setler",
+        "Savunma → Alan, Değişme, Closeout, Ribaund",
+        "Öğretim → Harika hücumlar, Top kayıpları, Efor oyunları"
+      ],
+      "body2": "Başlangıçta listeyi kısa tutun. Her maçta kullandığınız beş altı kategori, kasımda bakımını bıraktığınız derin bir ağaçtan daha çok işinize yarar. Sezon ilerledikçe adları değiştirip yerlerini taşıyabilirsiniz."
+    },
+    "pass3": {
+      "heading": "3. geçiş: klasörleri dışa aktarın",
+      "body": "Bitirince dışa aktarın. Her kategori için içinde klipler olan, birbirinden ayırt edebileceğiniz adlarla bir klasör alırsınız. Ortak bir sürücüye koyun, video odası için bir belleğe kopyalayın veya sunum yaptığınız programa çekin. Bunlar sıradan video dosyalarıdır ve hiçbir şey bir yere yüklenmez, bu yüzden onları bu uygulamayı hiç duymamış bir oyuncuya da verebilirsiniz.",
+      "stats": "Aynı maçın sayılarını da istiyorsanız istatistik ayrı bir iş. Aynı geliştiricinin {link} uygulaması, istatistikleri yedek kulübesinden telefon veya tabletle canlı kaydeder.",
+      "statsLink": "Basketball Stats App"
+    },
+    "cta": {
+      "heading": "Bu akışı deneyin",
+      "body": "Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Videolarınız bilgisayarınızda kalır."
+    }
+  },
+  "forCoaches": {
+    "meta": {
+      "title": "Basketbol Antrenörleri İçin Video Analizi",
+      "fullTitle": "Basketbol Antrenörleri İçin Video Analizi | Basketball Video Analyzer",
+      "description": "Platforma para ödemeden haftalık video analizi: öğretici anları kesin, temaya göre gruplayın, oyunculara gerçekten izleyecekleri bir klasör verin."
+    },
+    "schema": {
+      "headline": "Basketbol antrenörleri için video analizi",
+      "description": "Basketbol antrenörleri için haftalık bir video analizi akışı: öğretici anları kesin, maçlar arasında temaya göre gruplayın ve oyuncuların izleyeceği kısa klasörler paylaşın.",
+      "breadcrumb": "Antrenörler için video analizi"
+    },
+    "h1": "Oyuncuların gerçekten izlediği video analizi",
+    "intro": "Bir maçın tamamı, kimsenin ikinci kez oturup izleyemeyeceği kadar uzun. Video analizinin büyük kısmı, onu konuşmaya değer on on beş hücuma indirmektir. İşte bunu tek oturuşta tutan haftalık bir düzen.",
+    "fresh": {
+      "heading": "Maç tazeyken klip kesin",
+      "body": "Maçtan sonraki gün kayıtla oturun ve bir kez baştan sona geçin. Gündeme getirmek istediğiniz hücumları işaretleyin, örneğin iyi bir closeout veya düzeltmek istediğiniz bir rotasyon, ve ilerlerken her birini etiketleyin. Henüz dersi kurmuyorsunuz, yalnızca ders için kullanacağınız klipleri topluyorsunuz."
+    },
+    "group": {
+      "heading": "Klipleri derse göre gruplayın",
+      "body": "Kategoriler aynı anda birden fazla maçtan klip çekmenizi sağlar. Son üç maçınızın kliplerini içeren bir \"geçiş savunması\" klasörü, tekrarlayan sorunu bir oyuncuya üç maç dosyasını baştan izlemesinden daha iyi gösterir. Aynı hatanın art arda beş örneği çoğu zaman kendi başına yeter.",
+      "shot": {
+        "alt": "Ayarlar penceresindeki kategori listesi. Mavi Savunma'nın altında girintili Adam Adama, Pres ve Alan Savunması; sonra mürdüm rengi Hücum'un altında Hızlı Hücum, İzolasyon, Pick & Roll ve Post Up; sonra yeşil Ribaund'un altında Savunma Ribaundu ve Hücum Ribaundu.",
+        "caption": "Her alt kategori rengini üst kategorisinin renk ailesinden alır: Savunma altında maviler ve bir camgöbeği, Hücum altında morlar ve pembeler, Ribaund altında yeşiller."
+      }
+    },
+    "share": {
+      "heading": "Oyunculara açacakları bir biçimde verin",
+      "body": "Klasörleri dışa aktarın ve takımınızın zaten olduğu yere bırakın: ortak bir sürücü, bir grup sohbeti veya video odası için bir bellek. Birkaç kısa, etiketli klibi açmak kolay, izlemek hızlıdır ve oyuncuların onlara bakmasını sağlayan şeyin çoğu budur. Klipler sıradan video olduğu için kurulacak bir şey veya uğraşılacak bir oturum açma yoktur."
+    },
+    "assistants": {
+      "heading": "İşi yardımcılarınızla bölüşün",
+      "body": "Bir yardımcınız sonraki rakibi izliyorsa veya aynı maçın birer yarısını alıyorsanız, klip kütüphanesinde Projeyi paylaş'ı kullanın. Projeyi, tüm klipleri ve kutuyu işaretlerseniz maç videolarını içeren tek bir klasör yazar. Klasörü ortak bir sürücüde veya bellekte verin, onlar da Paylaşılan projeyi aç ile açsın. Klasör geri geldiğinde uygulama, hiçbir şey uygulanmadan önce yeni, değişmiş veya silinmiş olanları listeler. İkinizin de aynı klibi düzenlediği yerde hangi sürümün kalacağını siz seçersiniz."
+    },
+    "reels": {
+      "heading": "Gelişim için kişisel klip derlemeleri tutun",
+      "body": "Klipleri temanın yanında oyuncuya göre de etiketlerseniz her oyuncuya yalnızca kendi hücumlarından oluşan kısa bir derleme verebilirsiniz: iyi okumalar ve düzeltilecek birkaç şey. Aynı kütüphaneye başka bir açıdan bakmaktır ve bireysel gelişim çalışmasının çoğu burada olur."
+    },
+    "cta": {
+      "heading": "Her takım için ücretsiz",
+      "body": "Abonelik ve kişi başı ücret yok. Teknik ekibin dizüstü bilgisayarına kurun ve klip kesmeye başlayın. Windows, macOS ve Linux."
+    }
+  },
+  "scouting": {
+    "meta": {
+      "title": "Maç Videosundan Rakip Analizi (Scouting)",
+      "fullTitle": "Maç Videosundan Rakip Analizi | Basketball Video Analyzer",
+      "description": "Rakibin maç kaydını bir scouting raporuna dönüştürün: setlerini kesin, alışkanlıklarını etiketleyin ve maçtan önce çalışılacak bir klasör dışa aktarın."
+    },
+    "schema": {
+      "headline": "Maç videosundan rakip analizi",
+      "description": "Rakibin maç kayıtlarından basketbol scouting raporu hazırlama: kategorileri kurun, alışkanlıkları birden fazla maç üzerinden kesin ve teknik ekip için bir scouting klasörü dışa aktarın.",
+      "breadcrumb": "Videodan rakip analizi"
+    },
+    "h1": "Rakibi kendi maç videosundan analiz edin",
+    "intro": "Bir scouting raporunu göstererek anlattığınızda takım onu daha kolay benimser. \"Çok horns oynuyorlar\" sözü, oyuncular bunun beş örneğini izledikten sonra daha çok şey ifade eder. Bunu doğrudan rakibin maç kaydından hazırlayabilirsiniz.",
+    "categories": {
+      "heading": "Önce kategorileri kurun",
+      "body": "İzlemeden önce yanıtlamanız gereken soruları kategorilere çevirin: en sık oynadıkları setler, mola sonrası oyunlar, oyun dışından başlayan oyunlar, presi nasıl kırdıkları, periyodun son şutunda ne yaptıkları. Bunlar hazır olunca kaydı izlemek çoğunlukla her hücumu doğru kategoriye bırakmaktan ibarettir."
+    },
+    "tendencies": {
+      "heading": "Alışkanlıklarını kesin",
+      "body": "İşe yarayan bilgilerin çoğu tekrar ettikleri şeylerdedir. En iyi skorerlerinin favori hareketini, belirli bir guardın hangi yöne penetre ettiğini, değişmelerde kimi hedeflediklerini, ne zaman hücum ribaunduna gidip ne zaman geri döndüklerini etiketleyin. Tek bir klip pek bir şey göstermez, ama aynı alışkanlığın on hücumunu etiketlediğinizde etrafında plan yapabileceğiniz somut bir şeyiniz olur.",
+      "shot": {
+        "alt": "Videonun yanındaki klip kütüphanesi: SIMECQ - Lobos maçından 10 klip, her birinin Savunma › Pres, Hücum › Post Up, Geçiş hücumu ve Top Kayıpları gibi kategorisi, süresi ve durumu.",
+        "caption": "Bir maçtan on klip, her biri bir kategoriye dosyalanmış. İki maçı daha aynı kategorilere kesin, hangi oyunların alışkanlık olduğunu görürsünüz."
+      }
+    },
+    "games": {
+      "heading": "Birden fazla maçtan alın",
+      "body": "Tek maç yanıltabilir. Bir takım ısınır ya da bir set bir kez işe yarar ve bir daha hiç görmezsiniz. İki üç maçını bulabiliyorsanız hepsini aynı kategorilere kesin. Her maçta ortaya çıkan alışkanlıklar, hazırlanmaya değer olanlardır.",
+      "stats": "Video nasıl oynadıklarını, sayılar ne sıklıkla oynadıklarını gösterir. Maçlarınızın istatistiğini tutuyorsanız, aynı geliştiricinin {link} uygulaması yedek kulübesinden kutu skorlarını ve şut haritalarını tutar; şut haritası da kliplerin düşündürdüğünü hızlıca kontrol etmenin yoludur.",
+      "statsLink": "Basketball Stats App"
+    },
+    "export": {
+      "heading": "Teknik ekip için bir scouting klasörü dışa aktarın",
+      "body": "Kategorileri klasör olarak dışa aktarın, elinizde paylaşabileceğiniz bir scouting paketi olsun: \"Horns\", \"Presleri\", \"Mola sonrası setler\"; teknik ekiple üzerinden geçmeye veya bir gün önce oyunculara göstermeye hazır. Yazılı bir raporla iyi gider, çünkü klipler yazdıklarınızı destekler. Her şey bilgisayarınızda kalır, yani bir rakibin videosunu hiçbir yere yüklemezsiniz."
+    },
+    "cta": {
+      "heading": "Sonraki scouting raporunuzu hazırlayın",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta. Hesap yok, ne kadar klip keseceğinize de sınır yok."
+    }
+  },
+  "shotChart": {
+    "meta": {
+      "title": "Maç Videosundan Şut Haritası",
+      "fullTitle": "Maç Videosundan Basketbol Şut Haritası Yapma | Ücretsiz",
+      "description": "Kendi maç videonuzdan şut haritası yapın: klibi keserken şutun yerini yarım sahada işaretleyin, haritayı oyuncu, periyot veya oyun türüne göre süzün."
+    },
+    "schema": {
+      "breadcrumb": "Maç videosundan şut haritası"
+    },
+    "h1": "Maç videosundan şut haritası",
+    "intro": "Şut haritası, kutu skorun yanıtlayamadığı soruları yanıtlar. Maç yakınken en iyi skorerleri nereden şut atıyor? Takımınız son periyotta boyalı alana gitmeyi bırakıyor mu? Maç videonuzu zaten kliplere kesiyorsanız harita, şut başına birkaç ek tıklamadır.",
+    "mark": {
+      "heading": "Klibi keserken yeri işaretleyin",
+      "body": "Basketball Video Analyzer'da bir oyunun başlangıcını ve bitişini Z ve M ile işaretler, sonra kategorileri ve oyuncularıyla kaydedersiniz. Aynı formda isteğe bağlı bir saha konumu vardır: şutun geldiği yere tıkladığınız bir yarım saha. Bunu oyun hâlâ ekrandayken yapmak hızlı yoldur. Şutları yerleştirmek için maçı sonra yeniden taramak çok daha uzun sürer.",
+      "body2": "Şutları daha sonra nasıl okumak istiyorsanız öyle etiketleyin. Oyun türü için bir kategori (pick and roll, post up, geçiş) ve oyuncu olarak şutu atan, çoğu scouting sorusu için yeterlidir."
+    },
+    "read": {
+      "heading": "Haritayı okuyun",
+      "body": "İstatistik'i açın ve Saha haritası sekmesine geçin. Şut haritası budur. Konumu olan her klip, ilk kategorisinin renginde sahada bir noktadır ve bir noktanın üzerine gelince klibin başlığı görünür. Üç filtre daraltır: oyuncu, periyot ve kategori. Son periyotta tek bir oyuncu veya yalnızca pick and roll, bir açılır menüde tek bir değişikliktir. Konumu olmayan klipler haritanın altında sayılır, böylece neyin dışarıda kaldığını bilirsiniz.",
+      "body2": "Bir noktaya tıklayın, klibi orada, İstatistik içinde döngüyle oynar. Yarı hıza düşürebilir, aynı kategorideki önceki veya sonraki klibe geçebilir ya da çevresinde ne olduğunu görmek için ana videoda açabilirsiniz."
+    },
+    "games": {
+      "heading": "Birden fazla maç üzerinden",
+      "body": "Tek bir maçın haritası bir avuç noktadır. Bir rakip için iki üç maçını aynı kategorilerle haritalayın, nereden şut atmayı sevdiklerini görecek kadar şut birikir. Maçtan maça tekrar kullanabileceğiniz kategorileri kurmayı {link} anlatır.",
+      "scoutingLink": "rakip analizi kılavuzu"
+    },
+    "faq": [
+      {
+        "q": "Maç videosundan nasıl şut haritası yapılır?",
+        "a": "Basketball Video Analyzer'da her şutu bir klip olarak kesin ve klip formundaki yarım sahada geldiği yere tıklayın. İstatistik'teki Saha haritası sekmesi, konumu olan her klibi kategorisinin renginde bir nokta olarak çizer."
+      },
+      {
+        "q": "Şut haritasını oyuncuya veya periyoda göre filtreleyebilir miyim?",
+        "a": "Evet. Şut haritasında oyuncu, periyot ve kategori filtreleri var."
+      },
+      {
+        "q": "Bir noktanın arkasındaki klibi izleyebilir miyim?",
+        "a": "Evet. Saha haritasında bir noktaya tıklayın, o klip İstatistik penceresinde döngüyle oynar. Önceki ve sonraki düğmeleri kategorideki diğer kliplerde gezinir, Ana videoda aç da videoyu o ana götürür."
+      },
+      {
+        "q": "Ücretsiz mi?",
+        "a": "Evet. Basketball Video Analyzer ücretsiz ve açık kaynaktır; videonuzu yüklemeden Windows, macOS ve Linux'ta çalışır."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta. Videolarınız bilgisayarınızda kalır."
+    }
+  },
+  "freeAlternative": {
+    "meta": {
+      "title": "Ücretsiz Basketbol Video Analiz Yazılımı",
+      "fullTitle": "Ücretsiz Basketbol Video Analiz Yazılımı | Dürüst Bir Hudl Alternatifi",
+      "description": "Ücretsiz, açık kaynak basketbol video analiz yazılımı. Kendi maç videonuzdan klip kesin, etiketleyin, dışa aktarın. Hudl, Premiere ve VLC karşılaştırması."
+    },
+    "schema": {
+      "breadcrumb": "Basketbol video analiz yazılımı"
+    },
+    "heading": "Ücretsiz basketbol video analiz yazılımı",
+    "intro": "Bu bir Hudl yerine geçmez ve öyleymiş gibi yapmayacağım. Hudl koca bir platform. Ama birçok antrenör o platforma para ödüyor ve onu yalnızca kendi videolarından klip kesip paylaşmak için kullanıyor. Yaptığınızın çoğu buysa, bu program onu ücretsiz karşılar.",
+    "notHudl": {
+      "heading": "Hudl'ın yapıp bunun yapmadıkları",
+      "body": "Neyden vazgeçeceğinizi açıkça bilmekte fayda var. Hudl videonuzu bulutta barındırır, maçları canlı kaydeder, kutu skor istatistiklerini videoyla eşler, oyuncu hesapları ve mesajlaşmayla bir paylaşım platformu işletir ve koca bir spor kulübü yapısını destekler. Bunlar gerçek özellikler. İhtiyacınız varsa parasını ödeyin. Bu araç bunların hiçbirini yapmaya çalışmaz."
+    },
+    "does": {
+      "heading": "Bunun yaptıkları",
+      "body": "Analiz döngüsünü yapar, pek fazlasını değil. Kendi maç dosyanızı yüklersiniz, klavye kısayollarıyla klipleri işaretlersiniz, onları kategorilere etiketler ve klasörleri dışa aktarırsınız. Bilgisayarınızda çalışır, video oradan hiç çıkmaz, hesap yoktur; ücretsiz ve açık kaynaktır."
+    },
+    "shot": {
+      "alt": "Son üç projeyi listeleyen Proje Seç penceresi: her birinin mp4 dosya adı, antrenörün yazdığı bir not, oluşturulma ve son açılma tarihleri.",
+      "caption": "Üç proje, üç mp4, hepsi tek bir dizüstü bilgisayarda. Uygulamayı kaldırsanız da video dosyaları koyduğunuz yerde durur."
+    },
+    "compare": {
+      "head": [
+        "Bu araç",
+        "Hudl",
+        "Premiere / VLC"
+      ],
+      "rows": [
+        [
+          "Fiyat",
+          "Ücretsiz",
+          "Ücretli abonelik",
+          "Ücretli / ücretsiz"
+        ],
+        [
+          "Klipleri kategoriye göre kesme ve etiketleme",
+          "Evet",
+          "Evet",
+          "Elle"
+        ],
+        [
+          "Düzenli klasörler halinde dışa aktarma",
+          "Evet",
+          "Evet",
+          "Elle"
+        ],
+        [
+          "Bulutta barındırma ve paylaşım platformu",
+          "Hayır",
+          "Evet",
+          "Hayır"
+        ],
+        [
+          "Canlı kayıt ve eşlenmiş istatistikler",
+          "Hayır",
+          "Evet",
+          "Hayır"
+        ],
+        [
+          "İnternetsiz çalışır, video bilgisayarda kalır",
+          "Evet",
+          "Hayır",
+          "Evet"
+        ]
+      ]
+    },
+    "byHand": {
+      "heading": "Elle yapmakla karşılaştırma",
+      "body": "Bunu kullanacak antrenörlerin çoğu onunla Premiere arasında seçim yapmıyor. Onunla, işin tamamını VLC'de elle yapmak arasında seçim yapıyor: her oyuna sarmak ve dosyaları yeniden adlandırmak. Bir maçı bu şekilde de analiz edebilirsiniz. Yalnızca etiketlemeyi ve kategoriye göre dışa aktarmayı kaybedersiniz, zamanınızın çoğu da dosya yönetmeye gider. Bu programın sizden almak için yapıldığı kısım budur."
+    },
+    "freeOptions": {
+      "heading": "Ücretsiz seçenekler yan yana",
+      "body": "Bütçe sıfırsa gerçek seçenekler bunlar. Tek bir hareketi yakından incelemek için en iyi ücretsiz araç Kinovea, LongoMatch'in ücretsiz planı da etiketlemelerini tek bir maçta denemeye yeter. Haftadan haftaya maçların tamamını analiz etmek için yapılmış olan ise bu.",
+      "head": [
+        "Araç",
+        "Maliyet",
+        "Çalıştığı sistemler",
+        "En iyi olduğu iş"
+      ],
+      "rows": [
+        [
+          "Basketball Video Analyzer",
+          "Ücretsiz, sınırsız",
+          "Windows, macOS (Apple Silicon ve Intel), Linux",
+          "Maç videosu kesme ve etiketleme"
+        ],
+        [
+          "Kinovea",
+          "Ücretsiz, sınırsız",
+          "Windows",
+          "Ağır çekim, yan yana karşılaştırma, teknik ölçümü"
+        ],
+        [
+          "LongoMatch Basic",
+          "Ücretsiz: 1 proje, proje başına 50 olay",
+          "Windows, macOS",
+          "Düğme paneliyle etiketleme; ücretli planlar yıllık 50 €'dan başlar"
+        ],
+        [
+          "VLC ile elle",
+          "Ücretsiz",
+          "Her yerde",
+          "İzleme ve kırpma, etiketleme yok"
+        ]
+      ],
+      "checked": "16 Kasım 2026'da kinovea.org ve longomatch.com üzerinden kontrol edildi."
+    },
+    "faq": [
+      {
+        "q": "Basketball Video Analyzer gerçekten ücretsiz mi?",
+        "a": "Evet. Ücretsiz ve açık kaynaktır; abonelik, kişi başı ücret veya ücretli sürüm yok. İndirip kullanırsınız."
+      },
+      {
+        "q": "Hudl'ın yerini tutar mı?",
+        "a": "Hayır. Hudl; bulut barındırma, canlı kayıt, eşlenmiş istatistikler ve takım yönetimi olan eksiksiz bir platform. Bu araç yalnızca analiz döngüsünü yapar: kendi maç dosyanızdan klip kesme, etiketleme ve dışa aktarma. Hudl'ı yalnızca bunun için kullanıyorsanız o kısmın yerini ücretsiz tutabilir."
+      },
+      {
+        "q": "Maç videom bir yere yükleniyor mu?",
+        "a": "Hayır. Bilgisayarınızda çalışır ve video dosyalarınız oradan hiç çıkmaz. Hesap ve bulut yok."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta. İhtiyacınızı karşılayıp karşılamadığını görmek için indirmeye değer."
+    }
+  },
+  "hudlAlternatives": {
+    "meta": {
+      "title": "Basketbol İçin Hudl Alternatifleri",
+      "fullTitle": "Basketbol Antrenörleri İçin Hudl Alternatifleri | Ücretsiz ve Ücretli",
+      "description": "Basketbol video analizi için Hudl alternatiflerine dürüst bir bakış: ücretsiz açık kaynak araçlardan ücretli analiz paketlerine, hangisi kime uyar."
+    },
+    "schema": {
+      "breadcrumb": "Hudl alternatifleri"
+    },
+    "heading": "Basketbol için Hudl alternatifleri",
+    "intro": "Hudl eksiksiz bir platform ve birçok takım için doğru cevap. Ama birçok antrenör ona para ödüyor ve onu yalnızca kendi videolarından klip kesip paylaşmak için kullanıyor. Siz de öyleyseniz veya bütçe yoksa, bilmeye değer araçlar ve her birinin kime uyduğu burada.",
+    "bva": {
+      "heading": "Basketball Video Analyzer",
+      "body": "Önce açık olayım: bu site bu aracın etrafında kurulu, tanıtımı bunu akılda tutarak okuyun. Ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır ve analiz döngüsünü yapar: maç dosyanızı yüklersiniz, klavye kısayollarıyla klipleri işaretlersiniz, kategoriye ve oyuncuya göre etiketlersiniz, videonun üzerine çizersiniz ve düzenli klasörler halinde dışa aktarırsınız. Ayrıca şut haritası çıkarır ve temel istatistikleri gösterir. Video bilgisayarınızdan hiç çıkmaz. Yapmadıkları: bulutta video barındırmak, maçları canlı kaydetmek veya bir takım paylaşım platformu işletmek. Özellikle Hudl karşısındaki yeri için {link} yazısına bakın.",
+      "link": "Hudl'a ücretsiz alternatif"
+    },
+    "shot": {
+      "alt": "Tablo görünümünde videonun yanındaki klip kütüphanesi: on klip, her birinin kategorisi, süresi ve Tut, Gözden geçir veya Çıkar durumu; üstte Klipleri Dışa Aktar, Klipler Klasörünü Aç ve Projeyi paylaş.",
+      "caption": "Klipler sıradan klasörlerde sıradan video dosyaları olarak dışa aktarılır, her kategoriye bir klasör."
+    },
+    "kinovea": {
+      "heading": "Kinovea",
+      "body": "Ücretsiz ve açık kaynak, yalnızca Windows. Kinovea hareket analizi için yapılmış genel bir spor video aracıdır: kare kare inceleme, çizim, açı ve mesafe ölçümü. Basketbola özel etiketleme veya klip düzenleme yoktur; bu yüzden hücum hücum analizden çok teknik ve biyomekanik çalışmaya uyar."
+    },
+    "longomatch": {
+      "heading": "LongoMatch",
+      "body": "Kökleri açık kaynağa dayanan genel bir spor etiketleme aracı. Maç sırasında veya sonrasında olayları kodlamak için özelleştirilebilir bir düğme paneli kullanır, bu da basketbolda işe yarar. Ücretsiz Basic planı 50 olaylı bir projeye izin verir, ücretli planlar yıllık 50 €'dan başlar (16 Kasım 2026'da longomatch.com'da kontrol edildi). Windows ve macOS'ta çalışır."
+    },
+    "nacsport": {
+      "heading": "Nacsport",
+      "body": "Birçok sporda kullanılan, ücretli, profesyonel bir performans analizi paketi. Kapsamlı ve saygın; ciddi analistlere yönelik kademeli planları var. Analizi işinizin gerçek bir parçası olarak yapıyorsanız ve Hudl'ın tam platformuna varmayan olgun, ücretli bir araç istiyorsanız sık tercih edilen bir seçenek. Fiyatlar kademeli; güncel rakamlar için sitelerine bakın."
+    },
+    "vlc": {
+      "heading": "VLC'de elle yapmak",
+      "body": "Ücretsiz ve çoğu antrenörün aslında karşılaştırdığı başlangıç noktası. VLC'de maçı sarabilir, zamanları not edebilir ve klipleri elle kırpabilirsiniz. Çalışır. Yalnızca etiketlemeyi, kategoriye göre dışa aktarmayı ve bir akşamın çoğunu dosya yönetmeye kaybedersiniz. Özel bir aracın sizden aldığı kısım bu dosya karıştırma işidir."
+    },
+    "table": {
+      "head": [
+        "Araç",
+        "Fiyat",
+        "Basketbol etiketleme",
+        "Platform"
+      ],
+      "rows": [
+        [
+          "Basketball Video Analyzer",
+          "Ücretsiz",
+          "Evet",
+          "Win, macOS, Linux"
+        ],
+        [
+          "Kinovea",
+          "Ücretsiz",
+          "Hayır (hareket analizi)",
+          "Windows"
+        ],
+        [
+          "LongoMatch",
+          "Ücretsiz Basic planı; ücretli yıllık 50 €'dan başlar",
+          "Evet (genel)",
+          "Windows, macOS"
+        ],
+        [
+          "Nacsport",
+          "Ücretli, kademeli",
+          "Evet (genel)",
+          "Windows"
+        ],
+        [
+          "VLC (elle)",
+          "Ücretsiz",
+          "Hayır",
+          "Win, macOS, Linux"
+        ]
+      ],
+      "note": "Kinovea ve LongoMatch bilgileri 16 Kasım 2026'da, Nacsport bilgileri Temmuz 2026'da kendi sitelerinden kontrol edildi. Ücretli araçların fiyatları ve platform desteği değişir, karar vermeden önce güncel durumu her aracın kendi sitesinden doğrulayın."
+    },
+    "cost": {
+      "heading": "Hudl basketbol için ne kadar",
+      "body": "Hudl, ABD kulüp basketbolu için fiyatlarını takım başına yıllık olarak yayımlıyor: Bronze 400 $, Silver 1.000 $ ve Gold 1.600 $. Planlar çoğunlukla video depolama alanında (50, 100 ve 200 saat) ayrılıyor; Hudl'ın maçları sizin için etiketlediği Hudl Assist ise üçünde de ek hizmet. Kulübün tamamı için paketin listelenmiş bir fiyatı yok. Liseler takım başına değil program başına alıyor: Silver+ için yıllık 1.500 $'dan Platinum+ için 4.000 $'a kadar, bu da tüm sporları kapsıyor.",
+      "source": "Fiyatlar USD cinsinden, Hudl'ın {club} ve {highSchool} sayfalarından, 16 Kasım 2026'da kontrol edildi. ABD dışındaki kulüpler için fiyatlar orada listelenmiyor.",
+      "clubLink": "kulüp basketbolu fiyatları",
+      "highSchoolLink": "lise fiyatları"
+    },
+    "stillHudl": {
+      "heading": "Hudl'ın hâlâ doğru cevap olduğu durumlar",
+      "body": "İhtiyacınız olan şey platformun kendisiyse bunların hiçbiri Hudl'ın yerini tutmaz: tüm takımınızın her yerden izleyebilmesi için bulut barındırma, canlı kayıt, eşlenmiş istatistikler, oyuncu keşfi görünürlüğü ve lig çapında video değişimi. Bunlara dayanan takımlar Hudl'a para ödemeli. Yukarıdaki araçlar, asıl ihtiyacı kendi videolarından klip kesmek, etiketlemek ve paylaşmak olan antrenörler için."
+    },
+    "faq": [
+      {
+        "q": "Basketbol için Hudl'a ücretsiz bir alternatif var mı?",
+        "a": "Evet. Basketball Video Analyzer ücretsiz ve açık kaynaktır ve analiz döngüsünü yapar: kendi maç videonuzdan klip kesme, etiketleme, üzerine çizme ve dışa aktarma. Kinovea ve VLC de ücretsizdir, ama ikisi de basketbola özel etiketleme yapmaz."
+      },
+      {
+        "q": "Hudl basketbol için ne kadar?",
+        "a": "ABD kulüp basketbolu için Hudl takım başına yıllık Bronze'u 400 $, Silver'ı 1.000 $ ve Gold'u 1.600 $ olarak listeliyor (16 Kasım 2026'da hudl.com'da kontrol edildi). Liseler program başına yıllık 1.500 $ ile 4.000 $ arasında ödüyor. Basketball Video Analyzer ücretsiz."
+      },
+      {
+        "q": "Bu araçlar Hudl'ın yerini tamamen tutabilir mi?",
+        "a": "Platformun tamamının değil. Hudl bulut barındırma, canlı kayıt, eşlenmiş istatistikler, oyuncu keşfi ve lig video değişimi ekler. Buradaki alternatifler, kendi videonuzdan klip kesme, etiketleme ve paylaşma kısmının yerini tutar; birçok antrenör Hudl'ı zaten yalnızca bunun için kullanıyor."
+      },
+      {
+        "q": "Basketbol video analizi için en iyi ücretsiz seçenek hangisi?",
+        "a": "Basketbola özel kesme ve etiketleme için Basketball Video Analyzer. Genel hareket analizi için Kinovea. Kurulum yapmadan elle yapmak için VLC."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz olanı deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta. Analiz akışınızı karşılayıp karşılamadığını görmek için hızlı bir indirme."
+    }
+  },
+  "vsInboundStudio": {
+    "meta": {
+      "title": "Basketball Video Analyzer ve Inbound Studio",
+      "fullTitle": "Basketball Video Analyzer ve Inbound Studio | Ücretsiz ve Ücretli Video Analizi",
+      "description": "Ücretsiz, açık kaynak masaüstü aracı Basketball Video Analyzer ile ücretli Inbound Studio karşılaştırması: abonelik ne kazandırır, hangisi kime uyar."
+    },
+    "schema": {
+      "breadcrumb": "Inbound Studio karşılaştırması"
+    },
+    "heading": "Basketball Video Analyzer ve Inbound Studio",
+    "intro": "Bu iki araç, bu sitedeki çoğu karşılaştırmadan daha çok birbirine benziyor. İkisi de kendi bilgisayarınızda çalışır, ikisi de videonuzu yerelde tutar ve ikisi de basketbol maç görüntülerini kesmek ve etiketlemek için yapılmıştır. Inbound Studio ücretli bir ürün; bu ise ücretsiz ve açık kaynak. Yani dürüst soru, aboneliğin size ne kazandırdığı ve buna ihtiyacınız olup olmadığı.",
+    "inbound": {
+      "heading": "Inbound Studio nedir",
+      "body": "Inbound Studio, Mac ve Windows için aylık 14,99 €'dan başlayan profesyonel düzeyde bir basketbol analiz yazılımıdır. Dizüstü bilgisayarınızda yerel, internetsiz bir veritabanıyla çalışır ve vaadi, elit scouting araçlarını sıradan kulüplerin erişimine sunmaktır. Akış; özelleştirilebilir bir etiketleme düğme paneli, proje başına birden fazla maç ve hızlı klip kesme üzerine kurulu. Kulüpler ve akademiler için bir yönetim paneli, çoklu cihaz desteği ve takım lisans paketleri ekler. Bir program yönetiyorsanız ve birkaç antrenörün tek lisans altında farklı cihazlarda etiketleme yapması gerekiyorsa, bu yönetim katmanı gerçekten parasını ödeyeceğiniz bir şeydir ve buna değer."
+    },
+    "thisTool": {
+      "heading": "Bu araç nedir",
+      "body": "Basketball Video Analyzer aynı temel döngüyü ücretsiz yapar: maç dosyanızı yüklersiniz, klavye kısayollarıyla klipleri işaretlersiniz, kategorilere ve oyuncuya göre etiketlersiniz ve düzenli klasörler halinde dışa aktarırsınız. Bunun üzerine videoya çizer (dışa aktarılan kliplere basabileceğiniz oklar, şekiller ve yazılar), klipleri sunum modunda tam ekran oynatır, şutları sahada haritalar, bir istatistik paneli gösterir ve 11 dilde gelir. Windows, macOS ve Linux'ta çalışır, video bilgisayarınızdan hiç çıkmaz ve kaynak kodu AGPL lisansıyla herkese açıktır."
+    },
+    "shot": {
+      "alt": "Yan panel ve alt panel gizlenmiş uygulama: video, başlangıç işaretli ilerleme çubuğu, 1:25:39'un 36:20'sini gösteren oynatma satırı ve Başlangıç İşaretle (Z) ile Bitiş İşaretle (M) düğmeleri arasında Başlangıç 36:02 ve Süre 0:18 yazan işaret satırı.",
+      "caption": "İki paneli de gizleyip yalnızca bu ekranda kesebilirsiniz. Aylık 14,99 yönetim panelini ve çoklu cihaz lisanslarını satın alır, bu ekranı değil."
+    },
+    "table": {
+      "head": [
+        "Basketball Video Analyzer",
+        "Inbound Studio"
+      ],
+      "rows": [
+        [
+          "Fiyat",
+          "Ücretsiz",
+          "Aylık 14,99 €'dan başlar"
+        ],
+        [
+          "Klipleri kategoriye göre kesme ve etiketleme",
+          "Evet",
+          "Evet"
+        ],
+        [
+          "Bilgisayarınızda çalışır, video yerelde kalır",
+          "Evet",
+          "Evet"
+        ],
+        [
+          "Platformlar",
+          "Windows, macOS, Linux",
+          "Windows, macOS"
+        ],
+        [
+          "Videoya çizim (telestrasyon)",
+          "Evet",
+          "Özellik listelerine bakın"
+        ],
+        [
+          "Şut haritası ve istatistik",
+          "Evet",
+          "Özellik listelerine bakın"
+        ],
+        [
+          "Kulüp yönetim paneli ve çoklu cihaz",
+          "Hayır",
+          "Evet"
+        ],
+        [
+          "Açık kaynak",
+          "Evet (AGPL)",
+          "Hayır"
+        ]
+      ],
+      "note": "Inbound Studio fiyatları ve özellikleri Temmuz 2026'da web sitelerinden kontrol edildi. Birkaç satırda \"özellik listelerine bakın\" yazıyor; güncel durumu dışarıdan doğrulayamadım ve tahmin etmektense bunu söylemeyi tercih ederim."
+    },
+    "fit": {
+      "heading": "Hangisi size uyar",
+      "body": "Kendi videonuzu analiz eden, klip kesip etiketleyen, oyun çizen ve bunları takıma gösteren bir antrenörseniz bu araç bunu karşılar ve hiçbir şeye mal olmaz. Bir yönetim paneliyle, yönetilen lisanslar altında farklı cihazlarda etiketleme yapması gereken birkaç antrenörlü bir kulüp veya akademi yönetiyorsanız Inbound Studio'nun sattığı şey budur ve parasını ödemek mantıklı bir karardır. Önce ücretsiz olanı deneyin. Yalnızca yönetim katmanının çözdüğü bir duvara çarparsanız tam olarak ne satın aldığınızı bilirsiniz."
+    },
+    "faq": [
+      {
+        "q": "Basketball Video Analyzer gerçekten ücretsiz mi?",
+        "a": "Evet. AGPL lisansıyla ücretsiz ve açık kaynaktır; abonelik ve kişi başı ücret yok. Inbound Studio aylık 14,99 €'dan başlar."
+      },
+      {
+        "q": "Bunu kullanırsam Inbound Studio'ya ihtiyacım var mı?",
+        "a": "Temel iş için yok. İkisi de kendi yerel videonuzdan klip keser ve etiketler. Inbound Studio bu ücretsiz aracın sahip olmadığı kulüp odaklı bir yönetim (yönetim paneli, çoklu cihaz desteği, takım lisansları) ekler. O katmana ihtiyacınız varsa parasını ödemeye değer; yoksa bu araç analiz döngüsünü ücretsiz karşılar."
+      },
+      {
+        "q": "Maç videom bir yere yükleniyor mu?",
+        "a": "Hayır. İki araç da bilgisayarınızda çalışır ve videoyu yerelde tutar. Basketball Video Analyzer'da hesap ve bulut yok."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta. Bir şeye para ödemeden önce ihtiyacınızı karşılayıp karşılamadığını görmek için indirmeye değer."
+    }
+  },
+  "vsKinovea": {
+    "meta": {
+      "title": "Basketball Video Analyzer ve Kinovea",
+      "fullTitle": "Basketball Video Analyzer ve Kinovea | İki Ücretsiz Araç, İki Ayrı İş",
+      "description": "Kinovea ve Basketball Video Analyzer ücretsiz ve açık kaynak. Kinovea Windows'ta hareket ölçer; bu program Windows, Mac ve Linux'ta maç videosu keser."
+    },
+    "schema": {
+      "breadcrumb": "Kinovea karşılaştırması"
+    },
+    "h1": "Basketball Video Analyzer ve Kinovea",
+    "intro": "İkisi de ücretsiz, ikisi de açık kaynak ve antrenörler ücretsiz video analizi aradığında ikisini de bulur. Farklı sorulara cevap verirler. Kinovea tek bir hareketi yakından incelemek içindir: bir sıçrayarak şut, bir savunma kayması, bir iniş. Bu uygulama ise bir maçın tamamını baştan sona işleyip sonunda ne olduğuna göre sıralanmış kliplerle çıkmak içindir.",
+    "about": {
+      "heading": "Kinovea nedir",
+      "body": [
+        "Kinovea, GPL v2 lisanslı ücretsiz, açık kaynak bir programdır. Kendi tanımı, videolardaki hareketi kaydetmek, yavaşlatmak, karşılaştırmak, açıklama eklemek, izlemek ve ölçmek için bir araç takımıdır. İki videoyu yan yana oynatıp ortak bir anda eşitleyebilir, açıları, mesafeleri ve süreleri elle veya yarı otomatik takiple ölçebilir, kareye çizgi, ok ve şekil çizebilir ve ölçümleri CSV olarak dışa aktarabilirsiniz. Güncel sürüm 2025.2. Windows 7 ile 11 arasında çalışır ve indirme sayfası, Parallels üzerinden bile Apple Silicon Mac'lerde çalışmadığını söyler.",
+        "Kinovea'nın özellik listesinde klipleri kategorilere etiketlemek veya bir maçı dosyalara kesmek geçmez. Atış formunu düzelten bir şut antrenörü ikisini de aramaz: o işin ihtiyacı yan yana karşılaştırma ve bir açı aracıdır."
+      ]
+    },
+    "ours": {
+      "heading": "Bu araç nedir",
+      "body": [
+        "Basketball Video Analyzer tek bir tekrar etrafında değil, maç etrafında kurulmuştur. Videoyu yükleyin, her oyunun başlangıcını ve bitişini işaretlemek için Z ve M'ye basın, kategoriler ve oyuncularla etiketleyin ve klipleri her kategoriye bir klasör olacak şekilde video dosyaları olarak dışa aktarın. Her klip sahada bir yer taşıyabilir; böylece İstatistik, her klibi oynatmak için tıklayabileceğiniz bir saha haritası çizer. Duraklatılmış videoya çizebilir ve çizimi dışa aktarılan klibe bastırabilirsiniz. Windows, macOS ve Linux'ta çalışır ve AGPL lisansıyla açık kaynaktır."
+      ]
+    },
+    "shot": {
+      "alt": "Yan panel ve alt panel gizlenmiş uygulama: video, başlangıç işaretli ilerleme çubuğu, 1:25:39'un 36:20'sini gösteren oynatma satırı ve Başlangıç İşaretle (Z) ile Bitiş İşaretle (M) düğmeleri arasında Başlangıç 36:02 ve Süre 0:18 yazan işaret satırı.",
+      "caption": "Z bir oyunun başlangıcını, M bitişini işaretler; böylece maç, siz izlerken bir klip listesine dönüşür."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Kinovea",
+      "rows": [
+        {
+          "label": "Fiyat",
+          "us": "Ücretsiz",
+          "them": "Ücretsiz"
+        },
+        {
+          "label": "Lisans",
+          "us": "AGPL",
+          "them": "GPL v2"
+        },
+        {
+          "label": "Platformlar",
+          "us": "Windows, macOS, Linux",
+          "them": "Windows"
+        },
+        {
+          "label": "Maçı etiketli kliplere kesme",
+          "us": "Evet",
+          "them": "Özellik listesinde yok"
+        },
+        {
+          "label": "Videoya çizim",
+          "us": "Evet",
+          "them": "Evet"
+        },
+        {
+          "label": "Açı ve mesafe ölçümü",
+          "us": "Hayır",
+          "them": "Evet"
+        },
+        {
+          "label": "Yan yana karşılaştırma",
+          "us": "Hayır",
+          "them": "Evet"
+        },
+        {
+          "label": "Şut haritası ve klip istatistikleri",
+          "us": "Evet, bir noktaya tıklamak klibi oynatır",
+          "them": "Hayır"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Kinovea bilgileri {site} sitesindeki {features} ve {download} sayfasından alındı, 16 Kasım 2026'da kontrol edildi.",
+      "site": "kinovea.org",
+      "features": "özellik listesi",
+      "download": "indirme"
+    },
+    "fit": {
+      "heading": "Hangisi size uyar",
+      "body": "Teknik çalıştırıyorsanız ve bir hareketi yavaşlatıp ölçmek, geçen ayınkiyle karşılaştırmak istiyorsanız Kinovea'yı kullanın. Maç analiz ediyor ve rakip izliyorsanız, pazartesiye kadar bir pick and roll klip klasörü istiyorsanız bunu kullanın. İkisi de ücretsiz, bu yüzden birçok antrenör ikisini birden tutar."
+    },
+    "faq": [
+      {
+        "q": "Kinovea basketbol video analizi için iyi mi?",
+        "a": "Kinovea tek bir hareketi incelemek için yapılmıştır: ağır çekim, yan yana karşılaştırma, açı ve mesafe ölçümü. Özellik listesinde bir maçı kliplere etiketlemek geçmez. Maçların tamamını analiz etmek için Basketball Video Analyzer klipleri kategoriye ve oyuncuya göre keser ve etiketler."
+      },
+      {
+        "q": "Kinovea Mac'te çalışır mı?",
+        "a": "Kinovea'nın indirme sayfası Windows 7 ile 11'i listeler ve Parallels üzerinden bile Apple Silicon Mac'lerde çalışmadığını söyler (16 Kasım 2026'da kontrol edildi). Basketball Video Analyzer Windows, macOS ve Linux'ta çalışır."
+      },
+      {
+        "q": "İkisi de ücretsiz mi?",
+        "a": "Evet. Kinovea GPL v2 lisansıyla, Basketball Video Analyzer AGPL lisansıyla ücretsiz ve açık kaynaktır."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta."
+    }
+  },
+  "vsHoopsalytics": {
+    "meta": {
+      "title": "Basketball Video Analyzer ve Hoopsalytics",
+      "fullTitle": "Basketball Video Analyzer ve Hoopsalytics | Yerel ve Ücretsiz mi, Bulut mu",
+      "description": "Hoopsalytics maçlarınızı yükler, analistlerine etiketletir, her istatistiği videoya bağlar. Basketball Video Analyzer ücretsiz, video sizde kalır."
+    },
+    "schema": {
+      "breadcrumb": "Hoopsalytics karşılaştırması"
+    },
+    "h1": "Basketball Video Analyzer ve Hoopsalytics",
+    "intro": "Hoopsalytics bir basketbol istatistik hizmetidir: maçı yüklersiniz, analistleri işler ve her istatistik arkasındaki klibi açar. Bu uygulama ise etiketlemeyi kendiniz yaptığınız ve videonun bilgisayarınızdan hiç çıkmadığı ücretsiz bir masaüstü aracıdır. Soru, işin sizin yerinize yapılmasını isteyip istemediğiniz ve oyuncularınızın telefonlarından izlemesinin gerekip gerekmediği.",
+    "about": {
+      "heading": "Hoopsalytics nedir",
+      "body": [
+        "Hoopsalytics her istatistiği oyunun videosuna bağlar ve şut konumu verileri etkileşimli şut haritalarını besler. Fiyat teklifi isterken maçlarınızı analistlerinin işlemesi (önerdikleri seçenek) veya işleme ve etiketlemeyi kendiniz yapmak arasında seçim yaparsınız. Maçlar, depolama sınırı olmadan Vimeo üzerinden barındırılan bulutlarına yüklenir; oyuncular, veliler ve teknik ekip erişim alıp telefon, tablet veya bilgisayardan izleyebilir. Maçları kaydedip yükleyen ücretsiz bir iPhone ve iPad uygulaması vardır.",
+        "Hoopsalytics fiyatlarını yayımlamaz. Bir form doldurursunuz ve e-postayla teklif alırsınız. Başlamak ücretsizdir, kredi kartı gerekmez ve satın alımlarda 30 gün para iade garantisi sunar."
+      ]
+    },
+    "ours": {
+      "heading": "Bu araç nedir",
+      "body": [
+        "Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Bir maç dosyası yüklersiniz, her oyunu klavyeyle işaretlersiniz ve kategoriye, oyuncuya ve periyoda göre etiketlersiniz. Her klip sahada bir yer taşıyabilir, bu da onu İstatistik'teki saha haritasına koyar; İstatistik ayrıca klipleri kategoriye, periyoda ve oyuncuya göre sayar. Klipler sıradan video dosyaları, klip listesi CSV, JSON veya Sportscode XML olarak dışa aktarılır. Hiçbir şey yüklenmez, bu yüzden hesap ve ödenecek depolama yoktur. Paylaşım platformu da yoktur: dosyaları zaten gönderdiğiniz şekilde gönderirsiniz."
+      ]
+    },
+    "shot": {
+      "alt": "Tablo görünümünde videonun yanındaki klip kütüphanesi: on klip, her birinin kategorisi, süresi ve Tut, Gözden geçir veya Çıkar durumu; üstte Klipleri Dışa Aktar, Klipler Klasörünü Aç ve Projeyi paylaş.",
+      "caption": "Klipler sıradan video dosyaları olarak çıkar, her kategoriye bir klasör, onları göndermek için ne kullanıyorsanız ona hazır."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Hoopsalytics",
+      "rows": [
+        {
+          "label": "Fiyat",
+          "us": "Ücretsiz",
+          "them": "E-postayla teklif; başlamak ücretsiz"
+        },
+        {
+          "label": "Video nerede durur",
+          "us": "Bilgisayarınızda",
+          "them": "Bulutlarına yüklenir"
+        },
+        {
+          "label": "Maçı kim etiketler",
+          "us": "Siz",
+          "them": "Analistleri veya siz"
+        },
+        {
+          "label": "Şut haritası",
+          "us": "Evet, bir noktaya tıklamak klibi oynatır",
+          "them": "Evet"
+        },
+        {
+          "label": "Videoya bağlı kutu skor istatistikleri",
+          "us": "Hayır, yalnızca klip sayıları",
+          "them": "Evet"
+        },
+        {
+          "label": "Oyuncular telefonlarından izler",
+          "us": "Hayır",
+          "them": "Evet"
+        },
+        {
+          "label": "Videoya çizim",
+          "us": "Evet",
+          "them": "Kontrol edilen sayfalarda yok"
+        },
+        {
+          "label": "Açık kaynak",
+          "us": "Evet (AGPL)",
+          "them": "Hayır"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Hoopsalytics bilgileri {home}, {pricing} ve {faq} kaynaklarından alındı, 16 Kasım 2026'da kontrol edildi.",
+      "home": "ana sayfa",
+      "pricing": "fiyat sayfası",
+      "faq": "SSS"
+    },
+    "fit": {
+      "heading": "Hangisi size uyar",
+      "body": "Akşamlarınızı etiketlemeye harcamadan eksiksiz istatistik istiyorsanız ve oyuncularınızla aileleri her yerden izleyebilmeliyse Hoopsalytics'ten teklif isteyin. Önemsediğiniz oyunları kendiniz etiketlemeyi, videoyu kendi bilgisayarınızda tutmayı ve hiçbir şey ödememeyi tercih ediyorsanız bu araç bunu yapar."
+    },
+    "faq": [
+      {
+        "q": "Hoopsalytics ne kadar?",
+        "a": "Hoopsalytics fiyat yayımlamıyor; fiyat sayfası bilgilerinizi isteyip e-postayla teklif gönderiyor. Başlamak ücretsiz ve 30 gün para iade garantisi sunuyor (16 Kasım 2026'da kontrol edildi). Basketball Video Analyzer ücretsiz."
+      },
+      {
+        "q": "Maç videom yükleniyor mu?",
+        "a": "Hoopsalytics'te evet: oyuncular ve teknik ekip izleyebilsin diye maçlar yüklenir ve internette barındırılır. Basketball Video Analyzer'da hayır: video ve klipler bilgisayarınızda kalır."
+      },
+      {
+        "q": "Maçları kim etiketler?",
+        "a": "Hoopsalytics maçlarınızı analistlerinin işlemesini teklif eder, isterseniz kendiniz de etiketleyebilirsiniz. Basketball Video Analyzer'da oyunları klavye kısayollarıyla kendiniz etiketlersiniz."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta."
+    }
+  },
+  "vsOnce": {
+    "meta": {
+      "title": "Basketball Video Analyzer ve Once Sport Analyser",
+      "fullTitle": "Basketball Video Analyzer ve Once Sport Analyser | Ücretsiz mi, Aylık 12-72 € mu",
+      "description": "Once Sport Analyser, canlı etiketleme ve oyuncu takibi sunan ücretli bir masaüstü aracı. Basketball Video Analyzer maç sonrası analiz için ücretsiz."
+    },
+    "schema": {
+      "breadcrumb": "Once Sport Analyser karşılaştırması"
+    },
+    "h1": "Basketball Video Analyzer ve Once Sport Analyser",
+    "intro": "Bu ikisi yapı olarak birbirine yakın. İkisi de masaüstü uygulaması, ikisi de oyunları klavye kısayollarıyla etiketler ve ikisi de videoya çizer. Once Sport Analyser maç sırasında canlı etiketleme ve otomatik oyuncu takibi ekler ve aylık abonelik ister. Bu ise ücretsizdir ve analizi son düdükten sonra yapar.",
+    "about": {
+      "heading": "Once Sport Analyser nedir",
+      "body": [
+        "Once Sport Analyser, telestratör, taktik tahtası ve otomatik kamera da satan Once'ın Windows ve macOS için masaüstü uygulamasıdır. Basketbol sayfası otomatik saha takibi ve basketbol etiketleme panellerini anlatır. Bir yayından veya yakalama kartlı bir kameradan aksiyonları canlı etiketleyebilir, kısayol tuşlarıyla etiketleyebilir ve Once'ın yapay zekâ ile anahtar kare (AI keyframing) olarak tanımladığı otomatik oyuncu takibini kullanabilirsiniz.",
+        "Analyser üç planla gelir: aylık 12 € ile Basic, 36 € ile Pro ve 72 € ile Elite. Fiyat sayfası Coach Board Pro eklentisini varsayılan olarak işaretli getirir, bu da fiyatları 14 €, 38 € ve 74 € gösterir. Yıllık ödemek daha ucuzdur ve istediğiniz zaman iptal edebilirsiniz. Elite planının kredi kartı gerektirmeyen 14 günlük ücretsiz denemesi vardır."
+      ]
+    },
+    "ours": {
+      "heading": "Bu araç nedir",
+      "body": [
+        "Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Kaydedilmiş bir maçı yüklersiniz, oyunları Z ve M ile işaretlersiniz ve onları kendi kategori ağacınıza, oyuncuya ve periyoda göre etiketlersiniz. Duraklatılmış videoya ok ve şekil çizip bunları dışa aktarılan klibe bastırabilir, her şutun geldiği yeri saha haritasında işaretleyebilir ve filtrelenmiş bir seti takım toplantısı için sunum modunda art arda oynatabilirsiniz. Canlı etiketleme ve otomatik takip yoktur."
+      ]
+    },
+    "shot": {
+      "alt": "Ayarlar penceresindeki kategori listesi. Mavi Savunma'nın altında girintili Adam Adama, Pres ve Alan Savunması; sonra mürdüm rengi Hücum'un altında Hızlı Hücum, İzolasyon, Pick & Roll ve Post Up; sonra yeşil Ribaund'un altında Savunma Ribaundu ve Hücum Ribaundu.",
+      "caption": "Kendi kategori ağacınız, şablon olarak kaydedilir ve maçtan maça yeniden kullanılır."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Once Sport Analyser",
+      "rows": [
+        {
+          "label": "Fiyat",
+          "us": "Ücretsiz",
+          "them": "Aylık 12 € ile 72 € arası"
+        },
+        {
+          "label": "Platformlar",
+          "us": "Windows, macOS, Linux",
+          "them": "Windows, macOS"
+        },
+        {
+          "label": "Klavyeyle etiketleme",
+          "us": "Evet",
+          "them": "Evet"
+        },
+        {
+          "label": "Videoya çizim",
+          "us": "Evet",
+          "them": "Evet"
+        },
+        {
+          "label": "Maç sırasında canlı etiketleme",
+          "us": "Hayır",
+          "them": "Evet"
+        },
+        {
+          "label": "Otomatik oyuncu takibi",
+          "us": "Hayır",
+          "them": "Evet"
+        },
+        {
+          "label": "Şut haritası",
+          "us": "Evet, bir noktaya tıklamak klibi oynatır",
+          "them": "Kontrol edilen sayfalarda yok"
+        },
+        {
+          "label": "Açık kaynak",
+          "us": "Evet (AGPL)",
+          "them": "Hayır"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Once bilgileri {pricing}, {basketball}, {analyser} ve {trial} kaynaklarından alındı, 16 Kasım 2026'da kontrol edildi. Fiyatlar orada gösterilen aylık euro fiyatlarıdır.",
+      "pricing": "fiyat sayfası",
+      "basketball": "basketbol sayfası",
+      "analyser": "Analyser sayfası",
+      "trial": "ücretsiz deneme sayfası"
+    },
+    "fit": {
+      "heading": "Hangisi size uyar",
+      "body": "Maç sırasında yedek kulübesinden etiketleme yapan bir analistiniz varsa veya takibin sizin için çizilmesini istiyorsanız Once bunun için yapılmış ve denemek hiçbir şeye mal olmaz. Kaydedilmiş maçı sonradan analiz ediyor ve abonelik olmadan klip, çizim ve şut haritası istiyorsanız bununla başlayın."
+    },
+    "faq": [
+      {
+        "q": "Once Sport Analyser ne kadar?",
+        "a": "Once, Analyser Basic'i aylık 12 €, Pro'yu 36 € ve Elite'i 72 € olarak listeliyor; Coach Board Pro eklentisiyle 14 €, 38 € ve 74 €, 14 günlük ücretsiz denemeyle (16 Kasım 2026'da once.de'de kontrol edildi). Basketball Video Analyzer ücretsiz."
+      },
+      {
+        "q": "Basketball Video Analyzer maç sırasında canlı etiketleme yapabilir mi?",
+        "a": "Hayır. Kaydedilmiş maç dosyalarıyla çalışır. Once Sport Analyser bir yayından veya yakalama kartlı bir kameradan canlı etiketleme yapabilir."
+      },
+      {
+        "q": "İkisi de Mac'te çalışır mı?",
+        "a": "Evet. Once Sport Analyser Windows ve macOS için var. Basketball Video Analyzer Windows, macOS ve Linux'ta çalışır."
+      }
+    ],
+    "cta": {
+      "heading": "Ücretsiz deneyin",
+      "body": "Ücretsiz ve açık kaynak; Windows, macOS ve Linux'ta."
+    }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Gizlilik",
+      "description": "Bu site ve Basketball Video Analyzer uygulaması ne toplar: sitede çerezsiz ziyaret sayımı, uygulamada geri bildirim göndermedikçe hiçbir şey."
+    },
+    "h1": "Gizlilik",
+    "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 16 Kasım 2026.",
+    "site": {
+      "heading": "Bu web sitesinde",
+      "body": "Ziyaretleri iki araç sayar ve hiçbiri tarayıcınızda bir şey saklamaz.",
+      "vercel": "{name} sayfayı, yönlendiren siteyi, ülkenizi, tarayıcınızı ve cihaz türünüzü kaydeder. Bir ziyareti, 24 saat sonra atılan bir istek özetiyle (hash) tanır. {link}.",
+      "vercelName": "Vercel Web Analytics",
+      "vercelLink": "Vercel'in açıklaması",
+      "google": "{name} depolama kapalıyken çalışır (onay modu, tüm türler reddedilmiş), bu yüzden çerez koymaz ve bir ziyareti diğerinden ayırt edemez. Google yine de her isteği IP adresi ve tarayıcı bilgileriyle alır ve bunlardan sayfa görüntülemelerini ve indirme düğmesine tıklamaları sayar.",
+      "googleName": "Google Analytics",
+      "hosting": "Site Cloudflare arkasında Vercel'de barındırılır; ikisi de hizmeti çalıştırmak ve korumak için olağan sunucu kayıtlarını (IP adresi, saat, sayfa) tutar."
+    },
+    "app": {
+      "heading": "Uygulamada",
+      "body": "Uygulamada hesap ve takip yok. Videolarınız, klipleriniz ve projeleriniz bilgisayarınızdaki klasörlerde kalır. İnternete yalnızca güncelleme kontrol ederken, bir YouTube veya Vimeo videosu içe aktardığınızda ve geri bildirim gönderdiğinizde bağlanır.",
+      "feedback": "Geri bildirim, uygulamanın GitHub deposunda başlığınız ve mesajınızla birlikte uygulama sürümünü ve işletim sistemini içeren herkese açık bir konuya dönüşür. İçine herkese açık paylaşmayacağınız hiçbir şey yazmayın."
+    },
+    "questions": {
+      "heading": "Sorular",
+      "body": "{link} üzerinde bir konu açın.",
+      "link": "GitHub"
+    }
+  },
+  "notFound": {
+    "title": "Sayfa Bulunamadı",
+    "label": "Sayfa bulunamadı",
+    "body": "Bu sayfa yok. Belki ana siteyi arıyordunuz?",
+    "home": "Ana sayfaya dön",
+    "report": "Bunun bir hata olduğunu düşünüyorsanız {link}.",
+    "reportLink": "GitHub'da bildirin"
+  }
+}

@@ -1,17 +1,30 @@
 ---
-import { guides } from '../../data/guides';
 import lockup from '@/assets/brand/lockup-paper.svg';
+import { t, split, guideLinks, langLinks } from '@/i18n';
+import { path, htmlLang, type Lang, type RouteId } from '@/i18n/routes';
 
-const guideLinks = guides.filter((g) => g.group !== 'compare');
+interface Props {
+  lang: Lang;
+  route: RouteId;
+}
+
+const { lang, route } = Astro.props;
+const f = t(lang).footer;
+const guides = guideLinks(lang);
+const howTo = guides.filter((g) => g.group !== 'compare');
 const compareLinks = guides.filter((g) => g.group === 'compare');
+const languages = langLinks(lang, route);
+const current = route === 'notFound' ? 'true' : 'page';
+const [madeBefore, madeAfter] = split(f.madeBy, 'name');
+const [ghBefore, ghAfter] = split(f.onGithub, 'name');
 const ext = { target: '_blank', rel: 'noopener noreferrer' };
 const project = [
-  { label: 'Privacy', href: '/privacy/' },
-  { label: 'GitHub', href: 'https://github.com/kauredo/basketball-video-analyzer', ...ext },
-  { label: 'Issues', href: 'https://github.com/kauredo/basketball-video-analyzer/issues', ...ext },
-  { label: 'Releases', href: 'https://github.com/kauredo/basketball-video-analyzer/releases', ...ext },
-  { label: 'Donate', href: 'https://ko-fi.com/kauredo', ...ext },
-  { label: 'Contact', href: 'mailto:contact@basketballvideoanalyzer.com' },
+  { label: f.privacy, href: path('privacy', lang) },
+  { label: f.github, href: 'https://github.com/kauredo/basketball-video-analyzer', ...ext },
+  { label: f.issues, href: 'https://github.com/kauredo/basketball-video-analyzer/issues', ...ext },
+  { label: f.releases, href: 'https://github.com/kauredo/basketball-video-analyzer/releases', ...ext },
+  { label: f.donate, href: 'https://ko-fi.com/kauredo', ...ext },
+  { label: f.contact, href: 'mailto:contact@basketballvideoanalyzer.com' },
 ];
 ---
 
@@ -21,33 +34,47 @@ const project = [
       <div class="col-span-2 lg:col-span-1 flex flex-col gap-4">
         <img src={lockup.src} width="211" height="52" alt="Basketball Video Analyzer" class="h-[3.25rem] w-auto self-start" />
         <p class="text-[0.8125rem] leading-relaxed">
-          Made by <a href="https://vascokf.com?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link" {...ext}>Vasco Kaufmann</a><br />
-          (<a href="https://github.com/kauredo" {...ext}>kauredo</a> on GitHub)
+          {madeBefore}<a href="https://vascokf.com?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link" {...ext}>Vasco Kaufmann</a>{madeAfter}<br />
+          {ghBefore}<a href="https://github.com/kauredo" {...ext}>kauredo</a>{ghAfter}
         </p>
       </div>
-      <nav aria-label="Guides">
-        <h2>Guides</h2>
+      <nav aria-label={f.guides}>
+        <h2>{f.guides}</h2>
         <ul>
-          {guideLinks.map((g) => <li><a href={g.href}>{g.label}</a></li>)}
+          {howTo.map((g) => <li><a href={g.href}>{g.label}</a></li>)}
         </ul>
       </nav>
-      <nav aria-label="Compared with">
-        <h2>Compared with</h2>
+      <nav aria-label={f.compared}>
+        <h2>{f.compared}</h2>
         <ul>
           {compareLinks.map((g) => <li><a href={g.href}>{g.label}</a></li>)}
         </ul>
       </nav>
       <div class="col-span-2 lg:col-span-1">
-        <h2>Project</h2>
+        <h2>{f.project}</h2>
         <ul class="proj">
           <li class="wide">
             <a href="https://basketballstatsapp.com?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link" {...ext}>Basketball Stats App</a>
-            <span>(my stat-keeping app)</span>
+            <span>{f.statsApp}</span>
+          </li>
+          <li class="wide">
+            <a href={`https://hallstream.com/${lang === 'en' ? '' : lang + '/'}?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link`} hreflang={htmlLang[lang]} {...ext}>Hallstream</a>
+            <span>{f.hallstream}</span>
           </li>
           {project.map(({ label, ...attrs }) => <li><a {...attrs}>{label}</a></li>)}
         </ul>
       </div>
     </div>
+    <nav aria-label={t(lang).lang.label} class="mt-10 pt-6 border-t border-warm-300">
+      <h2>{t(lang).lang.label}</h2>
+      <ul class="langs">
+        {languages.map((l) => (
+          <li>
+            <a href={l.href} lang={l.hreflang} hreflang={l.hreflang} aria-current={l.current ? current : undefined} class:list={{ 'font-bold text-warm-900': l.current, 'font-[system-ui,sans-serif]': !l.current }}>{l.name}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </div>
 </footer>
 
@@ -71,6 +98,13 @@ const project = [
     text-underline-offset: 3px;
   }
 
+  .langs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 1.25rem;
+  }
+
   /* Touch rows below lg: every link at least 44px tall, ruled. */
   @media (max-width: 1023.98px) {
     .proj {
@@ -80,6 +114,12 @@ const project = [
     }
     .wide {
       grid-column: 1 / -1;
+    }
+    .langs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: stretch;
+      column-gap: 1.25rem;
     }
     li {
       display: flex;

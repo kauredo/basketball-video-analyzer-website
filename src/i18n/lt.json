@@ -1,0 +1,1234 @@
+{
+  "lang": {
+    "name": "Lietuvių",
+    "short": "LT",
+    "label": "Kalba",
+    "menu": "Kalba: {name}"
+  },
+  "meta": {
+    "titleSuffix": "{title} | Basketball Video Analyzer",
+    "description": "Nemokamas krepšinio vaizdo analizės įrankis. Karpykite, tvarkykite ir eksportuokite rungtynių vaizdo įrašus. Sukūrė treneris treneriams.",
+    "imageAlt": "Basketball Video Analyzer logotipas ir pavadinimas virš laiko juostos su rūdžių spalvos žymekliu ir adresas basketballvideoanalyzer.com",
+    "keywords": "krepšinio vaizdo analizė, krepšinio rungtynių analizė, programa krepšinio treneriams, krepšinio klipų tvarkyklė, rungtynių vaizdo įrašų redaktorius, varžovų žvalgyba, nemokama vaizdo analizė, atvirojo kodo sporto programa, krepšinio epizodų kategorijos, krepšinio vaizdo karpymas",
+    "website": "Nemokamas krepšinio vaizdo analizės įrankis, kurį sukūrė treneris treneriams.",
+    "home": "Pradžia"
+  },
+  "nav": {
+    "main": "Pagrindinis",
+    "homeLabel": "Basketball Video Analyzer, pradžia",
+    "guides": "Vadovai",
+    "questions": "Klausimai",
+    "download": "Atsisiųsti",
+    "openMenu": "Atidaryti meniu",
+    "closeMenu": "Uždaryti meniu",
+    "laptop": "Atsisiųsti į kompiuterį"
+  },
+  "footer": {
+    "madeBy": "Sukūrė {name}",
+    "onGithub": "({name} GitHub)",
+    "guides": "Vadovai",
+    "compared": "Palyginimai",
+    "project": "Projektas",
+    "statsApp": "(mano statistikos programa)",
+    "hallstream": "(mano rezultatų grafika klubų transliacijoms)",
+    "privacy": "Privatumas",
+    "github": "GitHub",
+    "issues": "Užklausos",
+    "releases": "Leidimai",
+    "donate": "Paremti",
+    "contact": "Kontaktai"
+  },
+  "guides": {
+    "filmBreakdown": {
+      "label": "Kaip analizuoti rungtynių vaizdo įrašą",
+      "blurb": "Trys peržiūros: įkelkite rungtynes, pažymėkite epizodus, eksportuokite aplankus."
+    },
+    "forCoaches": {
+      "label": "Vaizdo analizė treneriams",
+      "blurb": "Savaitės ritmas, kuris telpa į vieną prisėdimą."
+    },
+    "scouting": {
+      "label": "Varžovų žvalgyba iš vaizdo įrašų",
+      "blurb": "Perskaitykite komandos įpročius iš jos pačios įrašų, per kelias rungtynes."
+    },
+    "freeAlternative": {
+      "label": "Nemokama Hudl alternatyva",
+      "blurb": "Ką daro Hudl, ko nedaro ši programa, ir ką daro ši."
+    },
+    "vsInboundStudio": {
+      "label": "Palyginimas su Inbound Studio",
+      "blurb": "Artimiausias palyginimas. Abi veikia jūsų kompiuteryje, viena kainuoja 14,99 € per mėnesį."
+    },
+    "hudlAlternatives": {
+      "label": "Hudl alternatyvos krepšiniui",
+      "blurb": "Penki įrankiai palyginti, įskaitant darbą rankomis su VLC."
+    },
+    "vsKinovea": {
+      "label": "Palyginimas su Kinovea",
+      "blurb": "Abi nemokamos. Kinovea Windows sistemoje matuoja vieną judesį, o ši programa karpo ir žymi ištisas rungtynes."
+    },
+    "vsHoopsalytics": {
+      "label": "Palyginimas su Hoopsalytics",
+      "blurb": "Hoopsalytics už individualiai nurodomą kainą žymi jūsų įkeltas rungtynes, o ši programa nemokama ir lieka jūsų kompiuteryje."
+    },
+    "vsOnce": {
+      "label": "Palyginimas su Once Sport Analyser",
+      "blurb": "Once siūlo žymėjimą tiesiogiai ir sekimą už 12–72 € per mėnesį, o ši programa nemokamai atlieka analizę po rungtynių."
+    },
+    "shotChart": {
+      "label": "Metimų žemėlapiai iš rungtynių įrašo",
+      "blurb": "Karpydami spustelėkite kiekvieno metimo vietą, tada filtruokite žemėlapį pagal žaidėją, kėlinį ar derinį."
+    }
+  },
+  "related": {
+    "label": "Susiję vadovai",
+    "title": "Daugiau vadovų"
+  },
+  "pageFaq": {
+    "heading": "Klausimai"
+  },
+  "download": {
+    "button": "Atsisiųsti {platform}",
+    "plain": "Atsisiųsti",
+    "appleSilicon": "Apple Silicon (M1 ar naujesnis)",
+    "intel": "Intel Mac? Atsisiųskite Intel versiją",
+    "alsoFor": "Taip pat",
+    "phone": "Programa veikia nešiojamajame ar staliniame kompiuteryje, ne telefone.",
+    "phoneButton": "Gauti kompiuteriui",
+    "free": "Nemokama ir atvirojo kodo",
+    "github": "Žiūrėti GitHub",
+    "fileTypes": {
+      "windows": ".exe",
+      "macos": ".dmg, Apple Silicon arba Intel",
+      "linux": ".deb arba .rpm"
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Nemokama krepšinio vaizdo analizės programa",
+      "fullTitle": "Basketball Video Analyzer | Nemokama vaizdo analizė treneriams",
+      "description": "Nemokama atvirojo kodo krepšinio vaizdo analizė treneriams. Karpykite ir žymėkite klipus klavišais, pieškite ant vaizdo, eksportuokite. Windows, macOS, Linux."
+    },
+    "schema": {
+      "description": "Nemokama atvirojo kodo programa kompiuteriui krepšinio rungtynių vaizdo įrašams karpyti, žymėti ir eksportuoti. Sukūrė treneris treneriams.",
+      "featureList": [
+        "Klipų karpymas klaviatūros klavišais",
+        "Įdėtinės kategorijos ir išsaugoti šablonai",
+        "Žaidėjų žymėjimas ir vietos aikštėje",
+        "Piešimas ant pristabdyto vaizdo, rodomas kartu su klipu",
+        "Pristatymo režimas vaizdo analizės susirinkimams",
+        "Eksportas į MP4 kategorijų aplankus, CSV, JSON arba su Sportscode suderinamą XML",
+        "Klipo juodraštis kiekvienam krepšiui pagal vaizdo įraše rodomą rezultatą (eksperimentinė funkcija)"
+      ]
+    },
+    "h1": "Analizuokite krepšinio rungtynių vaizdo įrašus savo kompiuteryje.",
+    "intro": "Esu krepšinio treneris. Pavargau sukinėti rungtynių įrašus VLC programoje, todėl sukūriau šį nemokamą vaizdo analizės įrankį. Pažymėkite epizodus, sutvarkykite klipus, eksportuokite aplankus. Tiek.",
+    "video": {
+      "label": "Demonstracinis vaizdo įrašas",
+      "heading": "Pažiūrėkite, kaip veikia",
+      "body": "Trumpa viso darbo eigos apžvalga, nuo rungtynių įrašo importo iki sutvarkytų klipų eksporto.",
+      "title": "Basketball Video Analyzer demonstracija"
+    },
+    "hero": {
+      "label": "Basketball Video Analyzer darbo erdvė su įkeltomis rungtynėmis {title}: vaizdas, laiko juosta ir klipo pradžia, pažymėta {markIn}, iki šiol pažymėta {seconds} s, su patarimu paspausti M ten, kur epizodas baigiasi.",
+      "layout": "Išdėstymas",
+      "tag": "Žymėti",
+      "study": "Analizė",
+      "scout": "Žvalgyba",
+      "selectProject": "Pasirinkti projektą",
+      "stats": "Statistika",
+      "settings": "Nustatymai",
+      "markIn": "Žymėti pradžią (Z)",
+      "markInAt": "Pradžia:",
+      "duration": "Trukmė:",
+      "hint": "Paspauskite {key} ten, kur epizodas baigiasi.",
+      "markOut": "Žymėti pabaigą (M)",
+      "clear": "Išvalyti žymas (Esc)",
+      "captionWide": "Vaizdo langas, laiko juosta ir žymėjimo valdikliai. Z pažymi klipo pradžią, M pabaigą.",
+      "captionNarrow": "Vaizdas ir žymėjimo valdikliai. Z pažymi klipo pradžią, M pabaigą."
+    },
+    "features": {
+      "heading": "Ką ji daro",
+      "main": [
+        {
+          "h": "Žymėkite klaviatūra",
+          "p": "Paspauskite Z ten, kur epizodas prasideda, ir M ten, kur baigiasi. Tarpas paleidžia ir pristabdo, rodyklės peršoka penkias sekundes, o Shift su rodykle pereina per vieną kadrą."
+        },
+        {
+          "h": "Kategorijos kategorijose",
+          "p": "Aš viršuje laikau Puolimą, o po juo Pick & Roll ir Izoliaciją. Susikurkite savo medį arba išsaugokite jį kaip šabloną kitam sezonui."
+        },
+        {
+          "h": "Aplankas kiekvienai kategorijai",
+          "p": "Eksportas kiekvienai kategorijai sukuria po aplanką su MP4 failais, paruoštą trenerių bendram diskui ar USB atmintukui."
+        },
+        {
+          "h": "Pieškite ant kadro",
+          "p": "Sustabdykite kadrą ir nupieškite užtvarą ar artėjimą prie metiko. Piešinys išeina kartu su eksportuotu klipu."
+        }
+      ],
+      "small": [
+        {
+          "h": "Žaidėjai",
+          "p": "Pažymėkite, kas yra kiekviename klipe, ir filtruokite sąrašą iki vieno žaidėjo."
+        },
+        {
+          "h": "Statistika ir žvalgybos ataskaita",
+          "p": "Suskaičiuoja, ką pažymėjote, pagal kategoriją ir kėlinį, ir išsaugo žvalgybos ataskaitą PDF formatu."
+        },
+        {
+          "h": "Aikštės žemėlapis",
+          "p": "Kiekvienas klipas gali turėti vietą aikštėje, kur tai įvyko. Spustelėkite tašką aikštės žemėlapyje ir tas klipas pasileis."
+        },
+        {
+          "h": "11 kalbų",
+          "p": "Anglų, portugalų, ispanų, prancūzų, vokiečių, italų, graikų, turkų ir dar trys."
+        },
+        {
+          "h": "Išdėstymo šablonai",
+          "p": "Išdėstymo šablonai viršutinėje juostoje paruošia ekraną klipams karpyti, peržiūrėti arba varžovui žvalgyti."
+        },
+        {
+          "h": "Nuskaityti rezultatą",
+          "p": "Jei transliacijoje rezultatas įkomponuotas į vaizdą, programa jį nuskaito ir paruošia klipo juodraštį kiekvienam krepšiui, su kėliniu ir rungtynių laiku. Kol kas eksperimentinė funkcija."
+        },
+        {
+          "h": "Bendrinkite su trenerių štabu",
+          "p": "„Bendrinti projektą“ perduoda visą projektą kitam treneriui kaip vieną aplanką. Kai jis grįžta, prieš priimdami matote, ką kolega pakeitė."
+        }
+      ],
+      "clip": "Klipas",
+      "qtr": "Kėl.",
+      "in": "Pradžia",
+      "length": "Trukmė",
+      "inLength": "Pradžia · Trukmė",
+      "onScreen": "Ekrane žemiau",
+      "count": "Klipų: {count}",
+      "libraryAlt": "Programos klipų biblioteka šalia rungtynių vaizdo įrašo: dešimt klipų iš rungtynių SIMECQ – Lobos lentelėje su kiekvieno kategorija, trukme ir būsena Palikti, Peržiūrėti ar Atmesti, po mygtukais Pristatyti, Atidaryti klipų aplanką ir Bendrinti projektą.",
+      "libraryCaption": "Tie patys dešimt klipų programos klipų bibliotekoje, šalia rungtynių, iš kurių jie paimti. Išfiltruokite ir spauskite „Pristatyti“."
+    },
+    "demo": {
+      "clips": [
+        {
+          "title": "Horns į ankstyvą užtvarą",
+          "category": [
+            "Puolimas",
+            "Pick & Roll"
+          ]
+        },
+        {
+          "title": "Silpnosios pusės įsikirtimas po dvigubos užtvaros",
+          "category": [
+            "Puolimas",
+            "Izoliacija"
+          ]
+        },
+        {
+          "title": "2-3 zona, prasiveržimas į trumpąjį kampą",
+          "category": [
+            "Gynyba",
+            "Zoninė gynyba"
+          ]
+        },
+        {
+          "title": "Greitas puolimas, ankstyvas bėgimas prie krepšio",
+          "category": [
+            "Greitas puolimas"
+          ]
+        },
+        {
+          "title": "Neatsiremta, Nr. 21 veržiasi atkovoti",
+          "category": [
+            "Atkovoti kamuoliai",
+            "Atkovotas kamuolys puolime"
+          ]
+        },
+        {
+          "title": "Spaudimo per visą aikštę įveikimas",
+          "category": [
+            "Gynyba",
+            "Spaudimas"
+          ]
+        },
+        {
+          "title": "Užsirėmimas po krepšiu, kairėje",
+          "category": [
+            "Puolimas",
+            "Žaidimas po krepšiu"
+          ]
+        },
+        {
+          "title": "Praradimas po perdavimo per aikštę",
+          "category": [
+            "Kamuolio praradimai"
+          ]
+        },
+        {
+          "title": "Po pertraukėlės: floppy tritaškiui iš kampo",
+          "category": [
+            "Specialūs deriniai"
+          ]
+        },
+        {
+          "title": "Asmeninė gynyba, keičiamės visur",
+          "category": [
+            "Gynyba",
+            "Asmeninė gynyba"
+          ]
+        }
+      ]
+    },
+    "present": {
+      "heading": "Rodykite juos komandai",
+      "body": "Išfiltruokite norimus klipus ir spauskite „Pristatyti“. Jie rodomi vienas po kito per visą ekraną, po vaizdu matyti klipo pavadinimas ir numeris, todėl žinote, kiek liko. Nereikia dešimt minučių prieš treniruotę tempti failų į atskirą grotuvą.",
+      "label": "Pristatymo režimas vaizdo analizės salės ekrane: klipas rodomas juodame fone, po vaizdu Klipas {n} iš {total}, {title}, jo kategorija ir valdikliai",
+      "clipOf": "Klipas {n} iš {total}",
+      "auto": "Automatiškai pereiti prie kito klipo",
+      "on": "Įjungta"
+    },
+    "guides": {
+      "heading": "Vadovai treneriams",
+      "compares": "Kaip ji atrodo šalia kitų",
+      "vs": "Basketball Video Analyzer ir {tool}"
+    },
+    "faq": {
+      "heading": "Ko klausia treneriai",
+      "items": [
+        {
+          "q": "Ar tikrai nemokama?",
+          "a": "Taip. Nėra mokamos versijos, bandomojo laikotarpio ar paskyros. Kodas atviras pagal AGPL-3.0 licenciją, todėl bet kas gali jį skaityti GitHub."
+        },
+        {
+          "q": "Ar ji kur nors įkelia mano rungtynių įrašus?",
+          "a": "Ne. Vaizdo įrašai, klipai ir projektai lieka aplankuose jūsų kompiuteryje. Programa jungiasi prie interneto tik norėdama patikrinti atnaujinimus, importuoti YouTube ar Vimeo vaizdo įrašą, kai įklijuojate nuorodą, ir išsiųsti jūsų parašytą atsiliepimą."
+        },
+        {
+          "q": "Ar ji veikia be interneto?",
+          "a": "Taip, išskyrus importą iš YouTube ar Vimeo, atnaujinimų tikrinimą ir atsiliepimų siuntimą. Karpymas, žymėjimas, piešimas ir eksportas vyksta jūsų kompiuteryje."
+        },
+        {
+          "q": "Ar ji veikia Mac ir Windows?",
+          "a": "Taip, ir Linux. Windows 10 ar naujesnei yra .exe diegimo programa. macOS 11 ar naujesnei yra du disko atvaizdai: BasketballVideoAnalyzer.dmg Apple Silicon (M1 ar naujesniems) ir BasketballVideoAnalyzer-x64.dmg Intel Mac kompiuteriams. Linux gauna .deb arba .rpm paketą, x64 arba arm64."
+        },
+        {
+          "q": "Ar galiu eksportuoti į Sportscode, Hudl ar Excel?",
+          "a": "Klipai eksportuojami kaip MP4 failai, po aplanką kiekvienai kategorijai, juos galite įkelti į Hudl, Google Drive ar bet kur kitur. Klipų sąrašas eksportuojamas kaip CSV Excel ar Google Sheets programoms, kaip JSON arba kaip su Sportscode suderinama XML laiko juosta. Tiesioginio įkėlimo į Hudl nėra."
+        },
+        {
+          "q": "Kokius vaizdo failus ji atidaro?",
+          "a": "MP4, MOV, MKV, WebM ir M4V atsidaro tiesiogiai. Kameros failams (.mts ir .m2ts), AVI, WMV, FLV, MPEG ir ProRes programa pasiūlo sukurti MP4 kopiją, kurią gali paleisti, o originalo neliečia."
+        }
+      ],
+      "requirements": "Sistemos reikalavimai",
+      "needs": [
+        {
+          "os": "Windows",
+          "need": "Windows 10 ar naujesnė, 64 bitų"
+        },
+        {
+          "os": "macOS",
+          "need": "macOS 11 ar naujesnė, Apple Silicon arba Intel"
+        },
+        {
+          "os": "Linux",
+          "need": "64 bitų, .deb (Ubuntu 18.04 ar naujesnė) arba .rpm"
+        },
+        {
+          "os": "Atmintis ir diskas",
+          "need": "4 GB RAM (rekomenduojama 8 GB), 2 GB laisvos vietos ir vietos jūsų klipams"
+        }
+      ]
+    },
+    "closing": {
+      "heading": "Nemokama, o kodas viešas.",
+      "sub": "Jūsų įrašai lieka jūsų kompiuteryje.",
+      "body": "Nėra paskyros ir mokamos versijos, o kodas yra GitHub pagal AGPL licenciją. Jei kas nors sugenda ar norite naujos funkcijos, sukurkite ten užklausą."
+    }
+  },
+  "filmBreakdown": {
+    "meta": {
+      "title": "Kaip greitai analizuoti rungtynių įrašą",
+      "fullTitle": "Kaip greitai analizuoti rungtynių įrašą | Basketball Video Analyzer",
+      "description": "Paprasta eiga krepšinio klipams iš rungtynių įrašo karpyti, žymėti ir eksportuoti, su visu klavišų sąrašu. Nemokama ir atvirojo kodo."
+    },
+    "schema": {
+      "headline": "Kaip greitai analizuoti krepšinio rungtynių įrašą",
+      "description": "Paprasta trijų peržiūrų eiga krepšinio klipams iš rungtynių įrašo karpyti, žymėti ir eksportuoti, su visu klavišų sąrašu.",
+      "breadcrumb": "Kaip analizuoti rungtynių įrašą"
+    },
+    "h1": "Kaip greitai analizuoti rungtynių įrašą",
+    "intro": "Anksčiau tai dariau su VLC: prasuki iki epizodo, užsirašai laiką, prasuki iki kito. Galiausiai turi puslapį laiko žymų ir jokio patogaus būdo ką nors parodyti žaidėjui. Štai ką darau dabar. Tai užtrunka maždaug tiek, kiek trunka rungtynės, ir dar kelias minutes.",
+    "pass1": {
+      "heading": "1 peržiūra: įkelkite rungtynes ir sukurkite projektą",
+      "body": "Nutempkite rungtynių failą į programą ir sukurkite jam projektą. Aš laikau vieną projektą vienoms rungtynėms ar vienam varžovui, kad skirtingų vakarų klipai nesusimaišytų. MP4 ir MOV atsidaro iš karto. Kameros failams ir seniems AVI pirmiausia reikia MP4 kopijos, ją programa padaro pati."
+    },
+    "pass2": {
+      "heading": "2 peržiūra: pažymėkite svarbius epizodus",
+      "body": "Peržiūrėkite rungtynes ir pasiimkite epizodus, kuriuos norite išsaugoti. Kiekvienam nustatote pradžios ir pabaigos tašką, tada pažymite. Klavišai skirti tam, kad visa tai darytumėte nenuimdami rankų nuo klaviatūros:",
+      "keys": [
+        {
+          "key": "Tarpas",
+          "text": "leisti / pristabdyti"
+        },
+        {
+          "key": "Z",
+          "text": "pažymėti klipo pradžią"
+        },
+        {
+          "key": "M",
+          "text": "pažymėti pabaigą, atsidaro klipo forma"
+        },
+        {
+          "key": "Shift + ← →",
+          "text": "pereiti kadras po kadro ir patikslinti kraštus"
+        }
+      ],
+      "configurable": "Abu žymėjimo klavišus galima pakeisti nustatymuose.",
+      "tagging": "Žymėkite klipus iškart juos karpydami. Klipas gali turėti kelias žymas, todėl ataka, kuri yra ir pick and roll, ir praleista rotacija, gali patekti į abi. Darykite tai žiūrėdami, o ne grįždami prie rungtynių antrą kartą.",
+      "shot": {
+        "alt": "Programa su rungtynėmis, sustabdytomis ties 36:20 iš 1:25:39, ir pradžios žyma laiko juostoje. Po ja, tarp mygtukų Žymėti pradžią (Z) ir Žymėti pabaigą (M), rodoma Pradžia 36:02 ir Trukmė 0:18 su patarimu „Paspauskite M ten, kur epizodas baigiasi.“",
+        "caption": "Z nustatė pradžią ties 36:02. Žymeklis yra 18 sekundžių toliau, todėl dabar paspaudus M klipas baigtųsi ties 36:20."
+      }
+    },
+    "scoreboard": {
+      "heading": "Jei transliacija rodo rezultatą, leiskite programai rasti krepšius",
+      "body": "Daug klubų transliacijų įkomponuoja rezultato grafiką vaizdo kampe. Mygtukas „Nuskaityti rezultatą“ virš vaizdo du kartus per sekundę peržiūri tą grafiką ir išvardija kiekvieną krepšį su kėliniu, rungtynių laiku, komanda ir 2PT ar 3PT. Vieną kartą nubrėžiate rėmelį aplink kiekvieną rezultatą, taip pat aplink rungtynių laiką ir atakos laiką, jei grafika juos rodo. Tada įrašote kelių kadrų skaičius, ir programa išmoksta tos grafikos skaitmenis.",
+      "body2": "25 minučių vaizdo įrašas nuskaitomas per minutę ar dvi. Funkcija vis dar eksperimentinė, todėl patikrinkite abejotinus juodraščius, nuimkite varneles nuo klaidingai nuskaitytų ir likusius iškirpkite vienu kartu. Jei yra atakos laikas, programa kiekvieną krepšį dar pažymi kaip Greitas puolimas, Pozicinė ataka, Atakos pabaiga arba Antra proga. Ji neveiks su švieslente, kurią filmuoja judanti kamera, nes rėmeliai turi likti vietoje.",
+      "shot": {
+        "alt": "Langas „Nuskaityti rezultatą“, 4 žingsnis iš 4: SIMECQ 78, Lobos 70, rezultatas kiekviename kėlinyje, taškai per ataką ir penkios taškų serijos, tada 62 klipų juodraščių sąrašas su laiku, komanda, metimu ir ataka, virš mygtukų Keisti rėmelius ir Iškirpti klipus (62).",
+        "caption": "Peržiūros žingsnis, čia su išgalvotais duomenimis. Baudos į juodraščius nepatenka, nebent pažymite langelį, o klipai sudedami į komandos, 3PT ir atakos kategorijas."
+      }
+    },
+    "categories": {
+      "heading": "Sukurkite kategorijas taip, kaip kalbate apie žaidimą",
+      "body": "Kategorijos gali būti viena kitoje, todėl kurkite jas taip, kaip jau apibūdinate dalykus treniruotėse. Pradžiai užtenka:",
+      "examples": [
+        "Puolimas → Pick & Roll, Greitas puolimas, Žaidimas po krepšiu, Deriniai po pertraukėlės",
+        "Gynyba → Zona, Keitimai, Artėjimas prie metiko, Atkovoti kamuoliai",
+        "Mokymas → Puikios atakos, Kamuolio praradimai, Pastangų epizodai"
+      ],
+      "body2": "Pradžioje sąrašą laikykite trumpą. Penkios ar šešios kategorijos, kurias naudojate kiekvienose rungtynėse, padės labiau nei gilus medis, kurio lapkritį nebeprižiūrėsite. Sezono eigoje galėsite pervadinti ir perkelti."
+    },
+    "pass3": {
+      "heading": "3 peržiūra: eksportuokite aplankus",
+      "body": "Baigę eksportuokite. Gausite po aplanką kiekvienai kategorijai su klipais viduje, pavadintais taip, kad juos atskirtumėte. Įdėkite juos į bendrą diską, nukopijuokite į atmintuką vaizdo analizės salei arba įkelkite į programą, su kuria pristatote. Tai įprasti vaizdo failai, ir niekas niekur neįkeliama, todėl galite juos duoti žaidėjui, kuris apie šią programą nėra girdėjęs.",
+      "stats": "Jei iš tų pačių rungtynių norite ir skaičių, statistika yra atskiras darbas. {link}, to paties kūrėjo programa, renka ją tiesiogiai nuo suolo telefonu ar planšete.",
+      "statsLink": "Basketball Stats App"
+    },
+    "cta": {
+      "heading": "Išbandykite šią eigą",
+      "body": "Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Jūsų įrašai lieka jūsų kompiuteryje."
+    }
+  },
+  "forCoaches": {
+    "meta": {
+      "title": "Vaizdo analizė krepšinio treneriams",
+      "fullTitle": "Vaizdo analizė krepšinio treneriams | Basketball Video Analyzer",
+      "description": "Kas savaitę analizuokite rungtynių įrašus nemokėdami už platformą: iškirpkite pamokančius epizodus, sugrupuokite pagal temą ir duokite žaidėjams aplanką."
+    },
+    "schema": {
+      "headline": "Vaizdo analizė krepšinio treneriams",
+      "description": "Savaitinė vaizdo analizės eiga krepšinio treneriams: iškirpkite pamokančius epizodus, grupuokite juos pagal temą iš kelių rungtynių ir dalinkitės trumpais aplankais, kuriuos žaidėjai peržiūrės.",
+      "breadcrumb": "Vaizdo analizė treneriams"
+    },
+    "h1": "Vaizdo analizė, kurią žaidėjai tikrai žiūri",
+    "intro": "Visos rungtynės per ilgos, kad kas nors jas iškentėtų antrą kartą. Didžioji vaizdo analizės dalis yra sutrumpinti jas iki dešimties ar penkiolikos atakų, apie kurias verta kalbėti. Štai savaitės ritmas, kuris tai sutalpina į vieną prisėdimą.",
+    "fresh": {
+      "heading": "Karpykite, kol rungtynės dar šviežios",
+      "body": "Kitą dieną po rungtynių atsisėskite prie įrašo ir peržiūrėkite jį vieną kartą. Pažymėkite atakas, kurias norėsite aptarti, pavyzdžiui, gerą artėjimą prie metiko ar rotaciją, kurią reikia pataisyti, ir iškart pažymėkite kiekvieną kategorija. Pamokos dar nekuriate, tik renkate klipus, kurių jai reikės."
+    },
+    "group": {
+      "heading": "Grupuokite klipus pagal pamoką",
+      "body": "Kategorijos leidžia rinkti klipus iš kelių rungtynių iš karto. Aplankas „gynyba grįžtant“ su klipais iš paskutinių trejų rungtynių žaidėjui parodo pasikartojančią problemą geriau nei trijų rungtynių failų peržiūra. Penki tos pačios klaidos pavyzdžiai vienas po kito paprastai patys viską pasako.",
+      "shot": {
+        "alt": "Kategorijų sąrašas nustatymų lange. Asmeninė gynyba, Spaudimas ir Zoninė gynyba įtraukti po mėlyna Gynyba, toliau slyvų spalvos Puolimas su Greitu puolimu, Izoliacija, Pick & Roll ir Žaidimu po krepšiu, tada žali Atkovoti kamuoliai su Atkovotu kamuoliu gynyboje ir Atkovotu kamuoliu puolime.",
+        "caption": "Kiekviena subkategorija paima spalvą iš savo tėvinės kategorijos šeimos: mėlynos ir žalsvai mėlyna po Gynyba, violetinės ir rožinės po Puolimu, žalios po Atkovotais kamuoliais."
+      }
+    },
+    "share": {
+      "heading": "Duokite žaidėjams tai, ką jie atsidarys",
+      "body": "Eksportuokite aplankus ir padėkite juos ten, kur jūsų komanda jau yra: į bendrą diską, grupės pokalbį ar atmintuką vaizdo analizės salei. Keli trumpi, pavadinti klipai lengvai atsidaro ir greitai peržiūrimi, o tai ir yra svarbiausia, kad žaidėjai juos apskritai pažiūrėtų. Klipai yra paprasti vaizdo failai, todėl nieko nereikia diegti ir niekur jungtis."
+    },
+    "assistants": {
+      "heading": "Pasidalinkite darbą su asistentais",
+      "body": "Jei asistentas žvalgo kitą varžovą arba kiekvienas imate po pusę tų pačių rungtynių, klipų bibliotekoje naudokite „Bendrinti projektą“. Tai sukuria vieną aplanką su projektu, visais klipais ir, jei pažymite langelį, rungtynių vaizdo įrašais. Perduokite jį per bendrą diską ar atmintuku, o kolega jį atidarys per „Atidaryti bendrinamą projektą“. Kai aplankas grįžta, programa prieš ką nors pritaikydama išvardija, kas nauja, pakeista ar ištrinta. Jei abu redagavote tą patį klipą, pasirenkate, kurią versiją palikti."
+    },
+    "reels": {
+      "heading": "Laikykite individualius rinkinius žaidėjų tobulėjimui",
+      "body": "Žymėkite klipus ne tik pagal temą, bet ir pagal žaidėją, ir galėsite kiekvienam duoti trumpą tik jo atakų rinkinį: gerus sprendimus ir porą dalykų, kuriuos reikia ištaisyti. Tai ta pati biblioteka, tik kitaip peržiūrima, ir būtent čia vyksta didelė dalis individualaus darbo."
+    },
+    "cta": {
+      "heading": "Nemokama bet kuriai komandai",
+      "body": "Nėra prenumeratos ir mokesčio už vartotoją. Įdiekite į trenerių kompiuterį ir pradėkite karpyti. Windows, macOS ir Linux."
+    }
+  },
+  "scouting": {
+    "meta": {
+      "title": "Varžovų žvalgyba iš rungtynių įrašų",
+      "fullTitle": "Varžovų žvalgyba iš rungtynių įrašų | Basketball Video Analyzer",
+      "description": "Paverskite varžovo rungtynių įrašą žvalgybos ataskaita: iškirpkite jo derinius, pažymėkite įpročius ir eksportuokite aplanką štabui ir žaidėjams."
+    },
+    "schema": {
+      "headline": "Varžovų žvalgyba iš rungtynių įrašų",
+      "description": "Kaip parengti krepšinio žvalgybos ataskaitą iš varžovo rungtynių įrašo: sukurkite kategorijas, iškirpkite įpročius iš kelių rungtynių ir eksportuokite žvalgybos aplanką štabui.",
+      "breadcrumb": "Varžovų žvalgyba iš įrašų"
+    },
+    "h1": "Žvalgykite varžovą iš jo paties įrašų",
+    "intro": "Komandai žvalgybą lengviau suprasti, kai galite ją parodyti. „Jie daug žaidžia horns“ reiškia daugiau, kai žaidėjai pamato penkias tokias atakas. Visa tai galite sudėlioti tiesiai iš varžovo rungtynių įrašo.",
+    "categories": {
+      "heading": "Pirmiausia sukurkite kategorijas",
+      "body": "Prieš žiūrėdami paverskite klausimus, į kuriuos reikia atsakymų, kategorijomis: mėgstamiausi jų deriniai, deriniai po pertraukėlės, įvaržymai iš už linijos, kaip jie įveikia spaudimą, ką daro paskutiniam kėlinio metimui. Kai jos sukurtos, įrašo peržiūra daugiausia yra kiekvienos atakos įmetimas į tinkamą kategoriją."
+    },
+    "tendencies": {
+      "heading": "Iškirpkite jų įpročius",
+      "body": "Daug naudingo slypi tame, ką jie kartoja. Pažymėkite rezultatyviausio žaidėjo mėgstamą judesį, į kurią pusę varosi konkretus gynėjas, ką jie atakuoja po keitimų, kada veržiasi atkovoti kamuolio puolime ir kada grįžta. Vienas klipas daug neparodo, bet pažymėję dešimt to paties įpročio atakų turite konkretų pagrindą planui.",
+      "shot": {
+        "alt": "Klipų biblioteka šalia vaizdo, kurioje išvardyti 10 klipų iš rungtynių SIMECQ – Lobos su kiekvieno kategorija, pavyzdžiui, Gynyba › Spaudimas, Puolimas › Žaidimas po krepšiu, Greitas puolimas ir Kamuolio praradimai, bei trukme ir būsena.",
+        "caption": "Dešimt klipų iš vienų rungtynių, kiekvienas savo kategorijoje. Iškirpkite dar dvejas rungtynes į tas pačias kategorijas ir pamatysite, kurie deriniai yra įprotis."
+      }
+    },
+    "games": {
+      "heading": "Imkite iš kelių rungtynių",
+      "body": "Vienos rungtynės gali suklaidinti. Komanda įsibėgėja arba derinys suveikia kartą ir daugiau jo nebepamatote. Jei galite gauti dvejas ar trejas jų rungtynes, iškirpkite visas į tas pačias kategorijas. Verta ruoštis tiems įpročiams, kurie matyti kiekvienose rungtynėse.",
+      "stats": "Vaizdo įrašas rodo, kaip jie žaidžia. Skaičiai rodo, kaip dažnai. Jei renkate savo rungtynių statistiką, {link}, to paties kūrėjo programa, nuo suolo fiksuoja rungtynių protokolą ir metimų žemėlapius, o jos metimų žemėlapis greitai patikrina, ką rodo klipai.",
+      "statsLink": "Basketball Stats App"
+    },
+    "export": {
+      "heading": "Eksportuokite žvalgybos aplanką štabui",
+      "body": "Eksportuokite kategorijas kaip aplankus ir turėsite žvalgybos paketą, kuriuo galite dalintis: „Horns“, „Jų spaudimas“, „Deriniai po pertraukėlės“, paruošti aptarti su štabu ar parodyti žaidėjams dieną prieš rungtynes. Jis puikiai papildo rašytinę ataskaitą, nes klipai patvirtina, ką parašėte. Viskas lieka jūsų kompiuteryje, todėl varžovo įrašų niekur neįkeliate."
+    },
+    "cta": {
+      "heading": "Parenkite kitą žvalgybą",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux. Jokios paskyros ir jokių karpymo apribojimų."
+    }
+  },
+  "shotChart": {
+    "meta": {
+      "title": "Metimų žemėlapiai iš rungtynių įrašo",
+      "fullTitle": "Kaip sudaryti krepšinio metimų žemėlapį iš įrašo | Nemokamai",
+      "description": "Sudarykite metimų žemėlapį iš savo rungtynių įrašo: karpydami pažymėkite kiekvieno metimo vietą aikštės pusėje ir filtruokite pagal žaidėją, kėlinį ar derinį."
+    },
+    "schema": {
+      "breadcrumb": "Metimų žemėlapiai iš rungtynių įrašo"
+    },
+    "h1": "Metimų žemėlapiai iš rungtynių įrašo",
+    "intro": "Metimų žemėlapis atsako į klausimus, į kuriuos neatsako rungtynių protokolas. Iš kur meta rezultatyviausias jų žaidėjas, kai rezultatas lygus? Ar jūsų komanda ketvirtajame kėlinyje nustoja atakuoti baudos aikštelę? Jei jau karpote rungtynių įrašą į klipus, žemėlapiui tereikia kelių papildomų spustelėjimų kiekvienam metimui.",
+    "mark": {
+      "heading": "Pažymėkite vietą karpydami",
+      "body": "Basketball Video Analyzer programoje epizodo pradžią ir pabaigą pažymite klavišais Z ir M, tada išsaugote su kategorijomis ir žaidėjais. Toje pačioje formoje yra nebūtina metimo vieta: aikštės pusė, kurioje spustelėjate, iš kur buvo mesta. Greičiausia tai daryti, kol epizodas dar ekrane. Grįžti per visas rungtynes ir vėliau dėlioti metimus užtrunka daug ilgiau.",
+      "body2": "Žymėkite metimus taip, kaip vėliau norėsite juos skaityti. Daugeliui žvalgybos klausimų užtenka kategorijos derinio tipui (pick and roll, žaidimas po krepšiu, greitas puolimas) ir metiko kaip žaidėjo."
+    },
+    "read": {
+      "heading": "Skaitykite žemėlapį",
+      "body": "Atidarykite Statistiką ir perjunkite į skirtuką Aikštės žemėlapis. Tai ir yra metimų žemėlapis. Kiekvienas klipas su vieta yra taškas aikštėje, nuspalvintas pagal pirmąją kategoriją, o užvedus pelę ant taško matyti klipo pavadinimas. Trys filtrai jį susiaurina: žaidėjas, kėlinys ir kategorija. Vienas žaidėjas ketvirtajame kėlinyje arba tik pick and roll yra vienas pakeitimas išskleidžiamajame sąraše. Klipai be vietos suskaičiuojami po žemėlapiu, kad žinotumėte, ko jame nėra.",
+      "body2": "Spustelėkite tašką ir jo klipas ratu pasileis tiesiai Statistikos lange. Galite sulėtinti iki pusės greičio, pereiti prie ankstesnio ar kito tos pačios kategorijos klipo arba atidaryti jį pagrindiniame vaizde ir pamatyti, kas vyko aplink."
+    },
+    "games": {
+      "heading": "Per kelias rungtynes",
+      "body": "Vienų rungtynių žemėlapis yra saujelė taškų. Varžovui sudarykite dvejų ar trejų jo rungtynių žemėlapį su tomis pačiomis kategorijomis, ir metimų užteks pamatyti, iš kur jie mėgsta mesti. {link} paaiškina, kaip sukurti kategorijas, kurias galite naudoti rungtynes po rungtynių.",
+      "scoutingLink": "Žvalgybos vadovas"
+    },
+    "faq": [
+      {
+        "q": "Kaip sudaryti metimų žemėlapį iš rungtynių vaizdo įrašo?",
+        "a": "Basketball Video Analyzer programoje iškirpkite kiekvieną metimą kaip klipą ir klipo formoje aikštės pusėje spustelėkite, iš kur buvo mesta. Tada Statistikos skirtukas Aikštės žemėlapis kiekvieną klipą su vieta nupiešia kaip tašką, nuspalvintą pagal kategoriją."
+      },
+      {
+        "q": "Ar galiu filtruoti metimų žemėlapį pagal žaidėją ar kėlinį?",
+        "a": "Taip. Metimų žemėlapis turi žaidėjo, kėlinio ir kategorijos filtrus."
+      },
+      {
+        "q": "Ar galiu pažiūrėti klipą, slypintį už taško?",
+        "a": "Taip. Spustelėkite tašką aikštės žemėlapyje ir tas klipas ratu pasileis Statistikos lange. Mygtukai „Ankstesnis“ ir „Kitas“ pereina per kitus tos kategorijos klipus, o „Atidaryti pagrindiniame vaizde“ nukelia įrašą iki jo."
+      },
+      {
+        "q": "Ar tai nemokama?",
+        "a": "Taip. Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux ir niekur neįkelia jūsų įrašų."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux. Jūsų įrašai lieka jūsų kompiuteryje."
+    }
+  },
+  "freeAlternative": {
+    "meta": {
+      "title": "Nemokama krepšinio vaizdo analizės programa",
+      "fullTitle": "Nemokama krepšinio vaizdo analizė | Sąžininga Hudl alternatyva",
+      "description": "Nemokama atvirojo kodo krepšinio vaizdo analizės programa. Karpykite, žymėkite ir eksportuokite klipus. Sąžiningas palyginimas su Hudl, Premiere ir VLC."
+    },
+    "schema": {
+      "breadcrumb": "Krepšinio vaizdo analizės programa"
+    },
+    "heading": "Nemokama krepšinio vaizdo analizės programa",
+    "intro": "Tai nėra Hudl pakaitalas, ir apsimetinėti nesiruošiu. Hudl yra visa platforma. Tačiau daug trenerių už ją moka ir naudoja tik klipams iš savo rungtynių įrašų karpyti ir dalintis. Jei daugiausia tai ir darote, ši programa tai padaro nemokamai.",
+    "notHudl": {
+      "heading": "Ką daro Hudl, ko nedaro ši programa",
+      "body": "Verta aiškiai žinoti, ko atsisakytumėte. Hudl saugo jūsų vaizdo įrašus debesyje, įrašo rungtynes tiesiogiai, susieja protokolo statistiką su įrašu, turi dalijimosi platformą su žaidėjų paskyromis ir žinutėmis ir aptarnauja visą sporto skyrių. Tai tikros funkcijos. Jei jų reikia, mokėkite už jas. Šis įrankis nė vienos iš jų nesiekia daryti."
+    },
+    "does": {
+      "heading": "Ką daro ši programa",
+      "body": "Ji atlieka analizės ciklą ir mažai ką daugiau. Įkeliate savo rungtynių failą, klaviatūros klavišais žymite klipus, priskiriate juos kategorijoms ir eksportuojate aplankus. Ji veikia jūsų kompiuteryje, įrašai jo niekada nepalieka, paskyros nėra, o programa nemokama ir atvirojo kodo."
+    },
+    "shot": {
+      "alt": "Langas „Pasirinkti projektą“ su trimis naujausiais projektais, kiekvienas su mp4 failo pavadinimu, trenerio įrašyta pastaba ir sukūrimo bei paskutinio atidarymo datomis.",
+      "caption": "Trys projektai, trys mp4 failai, visi viename kompiuteryje. Pašalinus programą, vaizdo failai lieka ten, kur juos padėjote."
+    },
+    "compare": {
+      "head": [
+        "Šis įrankis",
+        "Hudl",
+        "Premiere / VLC"
+      ],
+      "rows": [
+        [
+          "Kaina",
+          "Nemokamai",
+          "Mokama prenumerata",
+          "Mokama / nemokama"
+        ],
+        [
+          "Klipų karpymas ir žymėjimas kategorijomis",
+          "Taip",
+          "Taip",
+          "Rankomis"
+        ],
+        [
+          "Sutvarkytų aplankų eksportas",
+          "Taip",
+          "Taip",
+          "Rankomis"
+        ],
+        [
+          "Saugojimas debesyje ir dalijimosi platforma",
+          "Ne",
+          "Taip",
+          "Ne"
+        ],
+        [
+          "Tiesioginis įrašymas ir susieta statistika",
+          "Ne",
+          "Taip",
+          "Ne"
+        ],
+        [
+          "Veikia be interneto, įrašai lieka vietoje",
+          "Taip",
+          "Ne",
+          "Taip"
+        ]
+      ]
+    },
+    "byHand": {
+      "heading": "Palyginti su darbu rankomis",
+      "body": "Dauguma trenerių, kurie naudotų šią programą, nesirenka tarp jos ir Premiere. Jie renkasi tarp jos ir viso darbo rankomis VLC programoje, prasukant iki kiekvieno epizodo ir pervadinant failus. Taip išanalizuoti rungtynes galima. Tik prarandate žymėjimą ir eksportą pagal kategorijas, o didžioji laiko dalis atitenka failų tvarkymui. Būtent šią dalį programa ir turi nuimti nuo jūsų pečių."
+    },
+    "freeOptions": {
+      "heading": "Nemokamos galimybės greta",
+      "body": "Jei biudžetas nulinis, štai tikrieji pasirinkimai. Kinovea yra geriausias nemokamas įrankis vienam judesiui atidžiai išnagrinėti, o nemokamo LongoMatch plano užtenka jų žymėjimui išbandyti su vienomis rungtynėmis. Ištisoms rungtynėms kas savaitę analizuoti skirta būtent ši programa.",
+      "head": [
+        "Įrankis",
+        "Kaina",
+        "Veikia",
+        "Geriausiai tinka"
+      ],
+      "rows": [
+        [
+          "Basketball Video Analyzer",
+          "Nemokamai, be apribojimų",
+          "Windows, macOS (Apple Silicon ir Intel), Linux",
+          "Rungtynių įrašų karpymui ir žymėjimui"
+        ],
+        [
+          "Kinovea",
+          "Nemokamai, be apribojimų",
+          "Windows",
+          "Lėtam vaizdui, palyginimui greta, technikos matavimui"
+        ],
+        [
+          "LongoMatch Basic",
+          "Nemokamai: 1 projektas, 50 įvykių projekte",
+          "Windows, macOS",
+          "Žymėjimui mygtukų skydeliu; mokami planai nuo 50 € per metus"
+        ],
+        [
+          "VLC rankomis",
+          "Nemokamai",
+          "Visur",
+          "Žiūrėjimui ir apkarpymui, be žymėjimo"
+        ]
+      ],
+      "checked": "Patikrinta kinovea.org ir longomatch.com 2026 m. lapkričio 16 d."
+    },
+    "faq": [
+      {
+        "q": "Ar Basketball Video Analyzer tikrai nemokama?",
+        "a": "Taip. Ji nemokama ir atvirojo kodo, be prenumeratos, be mokesčio už vartotoją ir be mokamos versijos. Atsisiunčiate ir naudojate."
+      },
+      {
+        "q": "Ar ji pakeičia Hudl?",
+        "a": "Ne. Hudl yra visa platforma su saugojimu debesyje, tiesioginiu įrašymu, susieta statistika ir komandos valdymu. Šis įrankis atlieka tik analizės ciklą: karpo, žymi ir eksportuoja klipus iš jūsų rungtynių failo. Jei Hudl naudojate tik tam, ši programa tą dalį gali pakeisti nemokamai."
+      },
+      {
+        "q": "Ar mano rungtynių įrašai kur nors įkeliami?",
+        "a": "Ne. Programa veikia jūsų kompiuteryje, o vaizdo failai jo niekada nepalieka. Nėra paskyros ir nėra debesies."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux. Verta atsisiųsti ir pažiūrėti, ar ji atitinka jūsų poreikius."
+    }
+  },
+  "hudlAlternatives": {
+    "meta": {
+      "title": "Hudl alternatyvos krepšiniui",
+      "fullTitle": "Hudl alternatyvos krepšinio treneriams | Nemokamos ir mokamos",
+      "description": "Sąžininga Hudl alternatyvų apžvalga krepšinio vaizdo analizei, nuo nemokamų atvirojo kodo įrankių iki mokamų analizės paketų, ir kam kuri tinka."
+    },
+    "schema": {
+      "breadcrumb": "Hudl alternatyvos"
+    },
+    "heading": "Hudl alternatyvos krepšiniui",
+    "intro": "Hudl yra visa platforma, ir daugeliui komandų tai tinkamas pasirinkimas. Tačiau daug trenerių už ją moka ir naudoja tik klipams iš savo įrašų karpyti ir dalintis. Jei tai jūs arba biudžeto nėra, štai įrankiai, kuriuos verta žinoti, ir kam kuris tinka.",
+    "bva": {
+      "heading": "Basketball Video Analyzer",
+      "body": "Pirmiausia atvirai: tai įrankis, apie kurį sukurta ši svetainė, todėl reklamą vertinkite atsižvelgdami į tai. Ji nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux ir atlieka analizės ciklą: įkeliate rungtynių failą, klaviatūros klavišais žymite klipus, priskiriate juos kategorijoms ir žaidėjams, piešiate ant vaizdo ir eksportuojate sutvarkytus aplankus. Ji taip pat sudaro metimų žemėlapius ir rodo pagrindinę statistiką. Įrašai niekada nepalieka jūsų kompiuterio. Ji nesaugo vaizdo įrašų debesyje, neįrašo rungtynių tiesiogiai ir neturi komandos dalijimosi platformos. Daugiau apie tai, kaip ji atrodo šalia Hudl, rasite apžvalgoje {link}.",
+      "link": "nemokama Hudl alternatyva"
+    },
+    "shot": {
+      "alt": "Klipų biblioteka šalia vaizdo lentelės rodinyje su dešimčia klipų, kiekvieno kategorija, trukme ir būsena Palikti, Peržiūrėti ar Atmesti, po mygtukais Eksportuoti klipus, Atidaryti klipų aplanką ir Bendrinti projektą.",
+      "caption": "Klipai eksportuojami kaip įprasti vaizdo failai įprastuose aplankuose, po aplanką kiekvienai kategorijai."
+    },
+    "kinovea": {
+      "heading": "Kinovea",
+      "body": "Nemokama ir atvirojo kodo, tik Windows. Kinovea yra bendras sporto vaizdo įrankis judesiui nagrinėti: peržiūra kadras po kadro, piešimas, kampų ir atstumų matavimas. Ji neturi krepšiniui skirto žymėjimo ar klipų tvarkymo, todėl labiau tinka technikai ir biomechanikai nei atakų analizei."
+    },
+    "longomatch": {
+      "heading": "LongoMatch",
+      "body": "Bendras sporto žymėjimo įrankis, kilęs iš atvirojo kodo. Įvykiams per rungtynes ar po jų žymėti naudoja pritaikomą mygtukų skydelį, kuris tinka ir krepšiniui. Nemokamas Basic planas leidžia vieną projektą su 50 įvykių, o mokami planai prasideda nuo 50 € per metus (patikrinta longomatch.com 2026 m. lapkričio 16 d.). Veikia Windows ir macOS."
+    },
+    "nacsport": {
+      "heading": "Nacsport",
+      "body": "Mokamas profesionalus sportinės veiklos analizės paketas, naudojamas daugelyje sporto šakų. Jis išsamus ir gerai vertinamas, su pakopiniais planais rimtiems analitikams. Jei analizė yra tikra jūsų darbo dalis ir norite brandaus mokamo įrankio be visos Hudl platformos, tai dažnas pasirinkimas. Kainos pakopinės, dabartines žiūrėkite jų svetainėje."
+    },
+    "vlc": {
+      "heading": "Darbas rankomis su VLC",
+      "body": "Nemokama, ir būtent su tuo dauguma trenerių iš tikrųjų lygina. VLC programoje galite prasukti rungtynes, užsirašyti laiko žymas ir rankomis apkarpyti klipus. Tai veikia. Tik prarandate žymėjimą, eksportą pagal kategorijas ir didžiąją vakaro dalį failams tvarkyti. Būtent tą failų dėliojimą specializuotas įrankis nuima nuo jūsų pečių."
+    },
+    "table": {
+      "head": [
+        "Įrankis",
+        "Kaina",
+        "Krepšinio žymėjimas",
+        "Platforma"
+      ],
+      "rows": [
+        [
+          "Basketball Video Analyzer",
+          "Nemokamai",
+          "Taip",
+          "Win, macOS, Linux"
+        ],
+        [
+          "Kinovea",
+          "Nemokamai",
+          "Ne (judesio analizė)",
+          "Windows"
+        ],
+        [
+          "LongoMatch",
+          "Nemokamas Basic planas; mokami nuo 50 €/m.",
+          "Taip (bendras)",
+          "Windows, macOS"
+        ],
+        [
+          "Nacsport",
+          "Mokama, pakopinė",
+          "Taip (bendras)",
+          "Windows"
+        ],
+        [
+          "VLC (rankomis)",
+          "Nemokamai",
+          "Ne",
+          "Win, macOS, Linux"
+        ]
+      ],
+      "note": "Kinovea ir LongoMatch duomenys patikrinti jų svetainėse 2026 m. lapkričio 16 d., Nacsport 2026 m. liepą. Mokamų įrankių kainos ir palaikomos platformos keičiasi, todėl prieš apsispręsdami pasitikrinkite dabartinę padėtį kiekvieno įrankio svetainėje."
+    },
+    "cost": {
+      "heading": "Kiek Hudl kainuoja krepšiniui",
+      "body": "Hudl skelbia JAV klubų krepšinio kainas už komandą per metus: Bronze kainuoja 400 $, Silver 1 000 $, o Gold 1 600 $. Planai daugiausia skiriasi vaizdo saugykla (50, 100 ir 200 valandų), o Hudl Assist, kai Hudl pažymi rungtynes už jus, yra papildoma paslauga visuose trijuose. Viso klubo paketo kaina neskelbiama. Mokyklų komandos perka ne už komandą, o už programą, nuo 1 500 $ per metus už Silver+ iki 4 000 $ už Platinum+, ir tai apima visas sporto šakas.",
+      "source": "Kainos JAV doleriais iš Hudl {club} ir {highSchool} puslapių, patikrinta 2026 m. lapkričio 16 d. Klubų už JAV ribų kainos ten neskelbiamos.",
+      "clubLink": "klubų krepšinio kainų",
+      "highSchoolLink": "mokyklų kainų"
+    },
+    "stillHudl": {
+      "heading": "Kada Hudl vis dar tinkamiausias",
+      "body": "Nė vienas iš šių įrankių nepakeis Hudl, jei jums reikia platformos: saugojimo debesyje, kad visa komanda galėtų žiūrėti iš bet kur, tiesioginio įrašymo, susietos statistikos, matomumo verbuotojams ir įrašų mainų visoje lygoje. Komandos, kurios tuo remiasi, turėtų mokėti už Hudl. Aukščiau išvardyti įrankiai skirti treneriams, kuriems iš tikrųjų reikia karpyti, žymėti ir dalintis klipais iš savo įrašų."
+    },
+    "faq": [
+      {
+        "q": "Ar yra nemokama Hudl alternatyva krepšiniui?",
+        "a": "Taip. Basketball Video Analyzer yra nemokama ir atvirojo kodo ir atlieka analizės ciklą: karpo, žymi, leidžia piešti ir eksportuoja klipus iš jūsų rungtynių įrašų. Kinovea ir VLC taip pat nemokamos, tačiau nė viena neturi krepšiniui skirto žymėjimo."
+      },
+      {
+        "q": "Kiek Hudl kainuoja krepšiniui?",
+        "a": "JAV klubų krepšiniui Hudl nurodo Bronze už 400 $, Silver už 1 000 $ ir Gold už 1 600 $ už komandą per metus (patikrinta hudl.com 2026 m. lapkričio 16 d.). Mokyklų komandos moka už programą, nuo 1 500 $ iki 4 000 $ per metus. Basketball Video Analyzer nemokama."
+      },
+      {
+        "q": "Ar šie įrankiai gali visiškai pakeisti Hudl?",
+        "a": "Ne visą platformą. Hudl prideda saugojimą debesyje, tiesioginį įrašymą, susietą statistiką, verbavimą ir įrašų mainus lygoje. Čia aprašytos alternatyvos pakeičia tą dalį, kai karpote, žymite ir dalinatės klipais iš savo įrašų, o daugeliui trenerių Hudl tam ir tereikia."
+      },
+      {
+        "q": "Kokia geriausia nemokama galimybė krepšinio vaizdo analizei?",
+        "a": "Krepšiniui skirtam karpymui ir žymėjimui: Basketball Video Analyzer. Bendram judesio nagrinėjimui: Kinovea. Darbui rankomis be diegimo: VLC."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamą",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux. Greitai atsisiųskite ir pažiūrėkite, ar ji tinka jūsų analizės eigai."
+    }
+  },
+  "vsInboundStudio": {
+    "meta": {
+      "title": "Basketball Video Analyzer ir Inbound Studio",
+      "fullTitle": "Basketball Video Analyzer ir Inbound Studio | Nemokama ar mokama analizė",
+      "description": "Basketball Video Analyzer, nemokamas atvirojo kodo įrankis, palygintas su mokama Inbound Studio programa: ką perkate su prenumerata ir kam kuri tinka."
+    },
+    "schema": {
+      "breadcrumb": "ir Inbound Studio"
+    },
+    "heading": "Basketball Video Analyzer ir Inbound Studio",
+    "intro": "Šie du įrankiai panašesni nei dauguma šioje svetainėje lyginamų. Abu veikia jūsų kompiuteryje, abu laiko įrašus vietoje ir abu skirti krepšinio rungtynių įrašams karpyti ir žymėti. Inbound Studio yra mokamas produktas, o šis nemokamas ir atvirojo kodo. Todėl sąžiningas klausimas yra, ką perkate su prenumerata ir ar jums to reikia.",
+    "inbound": {
+      "heading": "Kas yra Inbound Studio",
+      "body": "Inbound Studio yra profesionali krepšinio analizės programa Mac ir Windows kompiuteriams, kainuojanti nuo 14,99 € per mėnesį. Ji veikia jūsų kompiuteryje su vietine duomenų baze be interneto, o jos idėja yra suteikti elitinius žvalgybos įrankius paprastiems klubams. Darbas sukasi apie pritaikomą žymėjimo mygtukų skydelį, kelias rungtynes viename projekte ir greitą klipų karpymą. Klubams ir akademijoms ji prideda administravimo skydelį, kelių įrenginių palaikymą ir komandinių licencijų paketus. Jei vadovaujate klubui ir jums reikia, kad keli treneriai žymėtų skirtinguose įrenginiuose su viena licencija, tas valdymo sluoksnis yra tikras dalykas, už kurį mokėtumėte, ir jis vertas pinigų."
+    },
+    "thisTool": {
+      "heading": "Kas yra šis įrankis",
+      "body": "Basketball Video Analyzer nemokamai atlieka tą patį pagrindinį ciklą: įkeliate rungtynių failą, klaviatūros klavišais žymite klipus, priskiriate juos kategorijoms ir žaidėjams ir eksportuojate sutvarkytus aplankus. Be to, ji leidžia piešti ant vaizdo (rodyklės, figūros ir tekstas, kuriuos galite įkomponuoti į eksportuojamus klipus), rodo klipus per visą ekraną pristatymo režimu, žymi metimus aikštėje, rodo statistikos skydelį ir veikia 11 kalbų. Ji veikia Windows, macOS ir Linux, įrašai niekada nepalieka jūsų kompiuterio, o pirminis kodas viešas pagal AGPL licenciją."
+    },
+    "shot": {
+      "alt": "Programa su paslėptais šoniniu ir apatiniu skydeliais: lieka vaizdas, laiko juosta su pradžios žyma, valdymo eilutė, rodanti 36:20 iš 1:25:39, ir žymėjimo eilutė, rodanti Pradžia 36:02 ir Trukmė 0:18 tarp mygtukų Žymėti pradžią (Z) ir Žymėti pabaigą (M).",
+      "caption": "Galite paslėpti abu skydelius ir karpyti tik šiame vaizde. Už 14,99 per mėnesį perkate administravimo skydelį ir kelių įrenginių licencijas, o ne šį ekraną."
+    },
+    "table": {
+      "head": [
+        "Basketball Video Analyzer",
+        "Inbound Studio"
+      ],
+      "rows": [
+        [
+          "Kaina",
+          "Nemokamai",
+          "Nuo 14,99 € per mėn."
+        ],
+        [
+          "Klipų karpymas ir žymėjimas kategorijomis",
+          "Taip",
+          "Taip"
+        ],
+        [
+          "Veikia jūsų kompiuteryje, įrašai lieka vietoje",
+          "Taip",
+          "Taip"
+        ],
+        [
+          "Platformos",
+          "Windows, macOS, Linux",
+          "Windows, macOS"
+        ],
+        [
+          "Piešimas ant vaizdo (telestracija)",
+          "Taip",
+          "Žr. jų funkcijų sąrašą"
+        ],
+        [
+          "Metimų žemėlapis ir statistika",
+          "Taip",
+          "Žr. jų funkcijų sąrašą"
+        ],
+        [
+          "Klubo administravimo skydelis ir keli įrenginiai",
+          "Ne",
+          "Taip"
+        ],
+        [
+          "Atvirasis kodas",
+          "Taip (AGPL)",
+          "Ne"
+        ]
+      ],
+      "note": "Inbound Studio kainos ir funkcijos patikrintos jų svetainėje 2026 m. liepą. Keliose eilutėse parašyta „žr. jų funkcijų sąrašą“, nes iš išorės negalėjau patvirtinti dabartinės padėties, o tai pasakyti geriau nei spėlioti."
+    },
+    "fit": {
+      "heading": "Kuris tinka jums",
+      "body": "Jei esate treneris, kuris pats analizuoja savo įrašus, karpo ir žymi klipus, braižo derinius ir juos rodo, šis įrankis tai padaro ir nieko nekainuoja. Jei vadovaujate klubui ar akademijai, kur keli treneriai turi žymėti skirtinguose įrenginiuose su valdomomis licencijomis ir administravimo skydeliu, būtent tai parduoda Inbound Studio, ir mokėti už tai yra protingas sprendimas. Pirmiausia išbandykite nemokamą. Jei atsitrenksite į sieną, kurią įveikia tik valdymo sluoksnis, tiksliai žinosite, ką perkate."
+    },
+    "faq": [
+      {
+        "q": "Ar Basketball Video Analyzer tikrai nemokama?",
+        "a": "Taip. Ji nemokama ir atvirojo kodo pagal AGPL licenciją, be prenumeratos ir be mokesčio už vartotoją. Inbound Studio kainuoja nuo 14,99 € per mėnesį."
+      },
+      {
+        "q": "Ar man reikia Inbound Studio, jei naudoju šią programą?",
+        "a": "Pagrindiniam darbui ne. Abi karpo ir žymi klipus iš jūsų vietinių įrašų. Inbound Studio prideda klubams skirtą valdymą (administravimo skydelį, kelių įrenginių palaikymą, komandines licencijas), kurio šis nemokamas įrankis neturi. Jei to sluoksnio reikia, už jį verta mokėti, jei ne, ši programa analizės ciklą atlieka nemokamai."
+      },
+      {
+        "q": "Ar mano rungtynių įrašai kur nors įkeliami?",
+        "a": "Ne. Abu įrankiai veikia jūsų kompiuteryje ir laiko įrašus vietoje. Basketball Video Analyzer neturi nei paskyros, nei debesies."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux. Verta atsisiųsti ir pažiūrėti, ar ji atitinka jūsų poreikius, prieš už ką nors mokant."
+    }
+  },
+  "vsKinovea": {
+    "meta": {
+      "title": "Basketball Video Analyzer ir Kinovea",
+      "fullTitle": "Basketball Video Analyzer ir Kinovea | Du nemokami įrankiai, du darbai",
+      "description": "Abi nemokamos ir atvirojo kodo. Kinovea Windows sistemoje matuoja judesį, o Basketball Video Analyzer karpo ir žymi rungtynių įrašus Windows, Mac ir Linux."
+    },
+    "schema": {
+      "breadcrumb": "ir Kinovea"
+    },
+    "h1": "Basketball Video Analyzer ir Kinovea",
+    "intro": "Abi nemokamos, abi atvirojo kodo, ir treneriai randa abi, ieškodami nemokamos vaizdo analizės. Jos atsako į skirtingus klausimus. Kinovea skirta atidžiai pažiūrėti į vieną judesį: metimą iš šuolio, gynybinį žingsnį, nusileidimą. Ši programa skirta peržiūrėti visas rungtynes ir baigti su klipais, surūšiuotais pagal tai, kas įvyko.",
+    "about": {
+      "heading": "Kas yra Kinovea",
+      "body": [
+        "Kinovea yra nemokama atvirojo kodo programa pagal GPL v2 licenciją. Pagal jos pačios aprašymą, tai įrankių rinkinys judesiui vaizdo įrašuose fiksuoti, sulėtinti, palyginti, anotuoti, sekti ir matuoti. Galite paleisti du vaizdo įrašus greta ir sinchronizuoti juos pagal bendrą momentą, matuoti kampus, atstumus ir laiką rankomis ar pusiau automatiniu sekimu, piešti linijas, rodykles ir figūras ant kadro ir eksportuoti matavimus kaip CSV. Dabartinė versija yra 2025.2. Ji veikia Windows 7–11, o jos atsisiuntimo puslapyje parašyta, kad ji neveikia Apple Silicon Mac kompiuteriuose, net per Parallels.",
+        "Kinovea funkcijų sąraše neminimas nei klipų žymėjimas kategorijomis, nei rungtynių karpymas į failus. Metimo treneris, taisantis paleidimo tašką, nepasiges nei vieno: tam darbui reikia palyginimo greta ir kampo matavimo įrankio."
+      ]
+    },
+    "ours": {
+      "heading": "Kas yra šis įrankis",
+      "body": [
+        "Basketball Video Analyzer sukurta rungtynėms, o ne vienam pakartojimui. Įkelkite įrašą, spauskite Z ir M kiekvieno epizodo pradžiai ir pabaigai pažymėti, priskirkite kategorijas ir žaidėjus ir eksportuokite klipus kaip vaizdo failus, po aplanką kiekvienai kategorijai. Kiekvienas klipas gali turėti vietą aikštėje, todėl Statistika nupiešia aikštės žemėlapį, kuriame spustelėję paleidžiate klipą, o ant pristabdyto vaizdo galite piešti, ir piešinys bus įkomponuotas į eksportuotą klipą. Ji veikia Windows, macOS ir Linux ir yra atvirojo kodo pagal AGPL licenciją."
+      ]
+    },
+    "shot": {
+      "alt": "Programa su paslėptais šoniniu ir apatiniu skydeliais: lieka vaizdas, laiko juosta su pradžios žyma, valdymo eilutė, rodanti 36:20 iš 1:25:39, ir žymėjimo eilutė, rodanti Pradžia 36:02 ir Trukmė 0:18 tarp mygtukų Žymėti pradžią (Z) ir Žymėti pabaigą (M).",
+      "caption": "Z pažymi epizodo pradžią, M pabaigą, todėl žiūrint rungtynės virsta klipų sąrašu."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Kinovea",
+      "rows": [
+        {
+          "label": "Kaina",
+          "us": "Nemokamai",
+          "them": "Nemokamai"
+        },
+        {
+          "label": "Licencija",
+          "us": "AGPL",
+          "them": "GPL v2"
+        },
+        {
+          "label": "Platformos",
+          "us": "Windows, macOS, Linux",
+          "them": "Windows"
+        },
+        {
+          "label": "Rungtynių karpymas į pažymėtus klipus",
+          "us": "Taip",
+          "them": "Funkcijų sąraše nėra"
+        },
+        {
+          "label": "Piešimas ant vaizdo",
+          "us": "Taip",
+          "them": "Taip"
+        },
+        {
+          "label": "Kampų ir atstumų matavimas",
+          "us": "Ne",
+          "them": "Taip"
+        },
+        {
+          "label": "Palyginimas greta",
+          "us": "Ne",
+          "them": "Taip"
+        },
+        {
+          "label": "Metimų žemėlapis ir klipų statistika",
+          "us": "Taip, spustelėjus tašką paleidžiamas klipas",
+          "them": "Ne"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Kinovea duomenys iš {site}, jos {features} ir {download}, patikrinta 2026 m. lapkričio 16 d.",
+      "site": "kinovea.org",
+      "features": "funkcijų sąrašo",
+      "download": "atsisiuntimo puslapio"
+    },
+    "fit": {
+      "heading": "Kuri tinka jums",
+      "body": "Jei treniruojate techniką ir norite judesį sulėtinti, išmatuoti ir palyginti su praėjusio mėnesio, naudokite Kinovea. Jei analizuojate rungtynes ir žvalgote varžovus ir iki pirmadienio norite aplanko su pick and roll klipais, naudokite šią. Abi nieko nekainuoja, todėl daug trenerių laiko abi."
+    },
+    "faq": [
+      {
+        "q": "Ar Kinovea tinka krepšinio rungtynių analizei?",
+        "a": "Kinovea sukurta vienam judesiui nagrinėti: lėtas vaizdas, palyginimas greta, kampų ir atstumų matavimas. Jos funkcijų sąraše neminimas rungtynių žymėjimas į klipus. Ištisoms rungtynėms analizuoti Basketball Video Analyzer karpo ir žymi klipus pagal kategoriją ir žaidėją."
+      },
+      {
+        "q": "Ar Kinovea veikia Mac kompiuteryje?",
+        "a": "Kinovea atsisiuntimo puslapyje nurodyta Windows 7–11 ir parašyta, kad ji neveikia Apple Silicon Mac kompiuteriuose, net per Parallels (patikrinta 2026 m. lapkričio 16 d.). Basketball Video Analyzer veikia Windows, macOS ir Linux."
+      },
+      {
+        "q": "Ar abi nemokamos?",
+        "a": "Taip. Kinovea nemokama ir atvirojo kodo pagal GPL v2. Basketball Video Analyzer nemokama ir atvirojo kodo pagal AGPL."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux."
+    }
+  },
+  "vsHoopsalytics": {
+    "meta": {
+      "title": "Basketball Video Analyzer ir Hoopsalytics",
+      "fullTitle": "Basketball Video Analyzer ir Hoopsalytics | Nemokama ar debesis",
+      "description": "Hoopsalytics įkelia jūsų rungtynes, jas pažymi analitikai, o statistika susieta su vaizdu. Basketball Video Analyzer nemokama, įrašai lieka jūsų kompiuteryje."
+    },
+    "schema": {
+      "breadcrumb": "ir Hoopsalytics"
+    },
+    "h1": "Basketball Video Analyzer ir Hoopsalytics",
+    "intro": "Hoopsalytics yra krepšinio statistikos paslauga: įkeliate rungtynes, jos analitikai jas užfiksuoja, o kiekvienas statistinis rodiklis atidaro už jo slypintį klipą. Ši programa yra nemokamas įrankis kompiuteriui, kuriame žymite patys, o įrašai niekada nepalieka jūsų kompiuterio. Klausimas, ar norite, kad darbą padarytų už jus, ir ar jūsų žaidėjams reikia žiūrėti telefonuose.",
+    "about": {
+      "heading": "Kas yra Hoopsalytics",
+      "body": [
+        "Hoopsalytics kiekvieną statistinį rodiklį susieja su epizodo vaizdo įrašu, o metimų vietų duomenys papildo interaktyvius metimų žemėlapius. Prašydami kainos pasiūlymo renkatės, ar rungtynes užfiksuos jos analitikai (tai ji rekomenduoja), ar fiksuosite ir žymėsite patys. Rungtynės įkeliamos į jos debesį, talpinamos per Vimeo, be saugyklos ribų, o žaidėjai, tėvai ir štabas gali gauti prieigą ir žiūrėti telefone, planšetėje ar kompiuteryje. Ji turi nemokamą iPhone ir iPad programėlę, kuri įrašo ir įkelia rungtynes.",
+        "Hoopsalytics neskelbia kainų. Užpildote formą ir el. paštu gaunate pasiūlymą. Pradėti galima nemokamai be kredito kortelės, o pirkiniams taikoma 30 dienų pinigų grąžinimo garantija."
+      ]
+    },
+    "ours": {
+      "heading": "Kas yra šis įrankis",
+      "body": [
+        "Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Įkeliate rungtynių failą, klaviatūra pažymite kiekvieną epizodą ir priskiriate jį kategorijai, žaidėjui ir kėliniui. Kiekvienas klipas gali turėti vietą aikštėje, kuri jį padeda į aikštės žemėlapį Statistikoje, o Statistika taip pat skaičiuoja klipus pagal kategoriją, kėlinį ir žaidėją. Klipai eksportuojami kaip įprasti vaizdo failai, klipų sąrašas kaip CSV, JSON arba Sportscode XML. Niekas neįkeliama, todėl nėra paskyros ir saugyklos, už kurią reikėtų mokėti. Taip pat nėra dalijimosi platformos: failus siunčiate taip, kaip jau siunčiate."
+      ]
+    },
+    "shot": {
+      "alt": "Klipų biblioteka šalia vaizdo lentelės rodinyje su dešimčia klipų, kiekvieno kategorija, trukme ir būsena Palikti, Peržiūrėti ar Atmesti, po mygtukais Eksportuoti klipus, Atidaryti klipų aplanką ir Bendrinti projektą.",
+      "caption": "Klipai išeina kaip įprasti vaizdo failai, po aplanką kiekvienai kategorijai, paruošti siųsti kuo tik naudojatės."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Hoopsalytics",
+      "rows": [
+        {
+          "label": "Kaina",
+          "us": "Nemokamai",
+          "them": "Pasiūlymas el. paštu; pradėti nemokamai"
+        },
+        {
+          "label": "Kur laikomi įrašai",
+          "us": "Jūsų kompiuteryje",
+          "them": "Įkeliami į jos debesį"
+        },
+        {
+          "label": "Kas žymi rungtynes",
+          "us": "Jūs",
+          "them": "Jos analitikai arba jūs"
+        },
+        {
+          "label": "Metimų žemėlapis",
+          "us": "Taip, spustelėjus tašką paleidžiamas klipas",
+          "them": "Taip"
+        },
+        {
+          "label": "Protokolo statistika, susieta su vaizdu",
+          "us": "Ne, tik klipų skaičiai",
+          "them": "Taip"
+        },
+        {
+          "label": "Žaidėjai žiūri telefonuose",
+          "us": "Ne",
+          "them": "Taip"
+        },
+        {
+          "label": "Piešimas ant vaizdo",
+          "us": "Taip",
+          "them": "Patikrintuose puslapiuose nėra"
+        },
+        {
+          "label": "Atvirasis kodas",
+          "us": "Taip (AGPL)",
+          "them": "Ne"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Hoopsalytics duomenys iš jos {home}, {pricing} ir {faq}, patikrinta 2026 m. lapkričio 16 d.",
+      "home": "pagrindinio puslapio",
+      "pricing": "kainų puslapio",
+      "faq": "DUK"
+    },
+    "fit": {
+      "heading": "Kuri tinka jums",
+      "body": "Jei norite pilnos statistikos neleisdami vakarų žymėjimui, o jūsų žaidėjai ir jų šeimos turi žiūrėti iš bet kur, paprašykite Hoopsalytics pasiūlymo. Jei geriau patys pažymėtumėte jums svarbius epizodus, laikytumėte įrašus savo kompiuteryje ir nieko nemokėtumėte, tai daro šis įrankis."
+    },
+    "faq": [
+      {
+        "q": "Kiek kainuoja Hoopsalytics?",
+        "a": "Hoopsalytics neskelbia kainų; jos kainų puslapis prašo jūsų duomenų ir pasiūlymą atsiunčia el. paštu. Pradėti galima nemokamai, taikoma 30 dienų pinigų grąžinimo garantija (patikrinta 2026 m. lapkričio 16 d.). Basketball Video Analyzer nemokama."
+      },
+      {
+        "q": "Ar mano rungtynių įrašai įkeliami?",
+        "a": "Su Hoopsalytics taip: rungtynės įkeliamos ir talpinamos internete, kad žaidėjai ir štabas galėtų jas žiūrėti. Su Basketball Video Analyzer ne: įrašai ir klipai lieka jūsų kompiuteryje."
+      },
+      {
+        "q": "Kas žymi rungtynes?",
+        "a": "Hoopsalytics siūlo, kad jūsų rungtynes užfiksuotų jos analitikai, arba galite jas žymėti patys. Basketball Video Analyzer programoje epizodus žymite patys klaviatūros klavišais."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux."
+    }
+  },
+  "vsOnce": {
+    "meta": {
+      "title": "Basketball Video Analyzer ir Once Sport Analyser",
+      "fullTitle": "Basketball Video Analyzer ir Once Sport Analyser | Nemokamai ar 12–72 €",
+      "description": "Once Sport Analyser yra mokama programa su žymėjimu tiesiogiai ir žaidėjų sekimu. Basketball Video Analyzer nemokama ir skirta analizei po rungtynių."
+    },
+    "schema": {
+      "breadcrumb": "ir Once Sport Analyser"
+    },
+    "h1": "Basketball Video Analyzer ir Once Sport Analyser",
+    "intro": "Šios dvi programos panašios savo forma. Abi yra programos kompiuteriui, abi žymi epizodus klaviatūros klavišais ir abi leidžia piešti ant vaizdo. Once Sport Analyser prideda žymėjimą tiesiogiai per rungtynes ir automatinį žaidėjų sekimą ir ima mėnesinę prenumeratą. Ši programa nemokama ir atlieka analizę po finalinio švilpuko.",
+    "about": {
+      "heading": "Kas yra Once Sport Analyser",
+      "body": [
+        "Once Sport Analyser yra programa Windows ir macOS kompiuteriams iš Once, kuri taip pat parduoda telestratorių, taktikos lentą ir automatinę kamerą. Jos krepšinio puslapyje aprašytas automatinis aikštės sekimas ir krepšinio žymėjimo skydeliai. Veiksmus galite žymėti tiesiogiai iš transliacijos ar kameros su vaizdo įvesties plokšte, žymėti spartiaisiais klavišais ir naudoti automatinį žaidėjų sekimą, kurį Once vadina DI raktiniais kadrais.",
+        "Analyser turi tris planus: Basic už 12 € per mėnesį, Pro už 36 € ir Elite už 72 €. Kainų puslapyje pagal numatymą pažymėtas papildinys Coach Board Pro, todėl kainos rodomos 14 €, 38 € ir 74 €. Mokėti už metus pigiau, o atšaukti galima bet kada. Elite planą galima nemokamai išbandyti 14 dienų be kredito kortelės."
+      ]
+    },
+    "ours": {
+      "heading": "Kas yra šis įrankis",
+      "body": [
+        "Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Įkeliate įrašytas rungtynes, pažymite epizodus klavišais Z ir M ir priskiriate juos savo kategorijų medžiui, žaidėjui ir kėliniui. Galite piešti rodykles ir figūras ant pristabdyto vaizdo ir įkomponuoti jas į eksportuotą klipą, aikštės žemėlapyje pažymėti, iš kur buvo kiekvienas metimas, ir pristatymo režimu komandos susirinkime rodyti išfiltruotus klipus vieną po kito. Žymėjimo tiesiogiai ir automatinio sekimo nėra."
+      ]
+    },
+    "shot": {
+      "alt": "Kategorijų sąrašas nustatymų lange. Asmeninė gynyba, Spaudimas ir Zoninė gynyba įtraukti po mėlyna Gynyba, toliau slyvų spalvos Puolimas su Greitu puolimu, Izoliacija, Pick & Roll ir Žaidimu po krepšiu, tada žali Atkovoti kamuoliai su Atkovotu kamuoliu gynyboje ir Atkovotu kamuoliu puolime.",
+      "caption": "Jūsų pačių kategorijų medis, išsaugotas kaip šablonas ir naudojamas rungtynes po rungtynių."
+    },
+    "table": {
+      "us": "Basketball Video Analyzer",
+      "them": "Once Sport Analyser",
+      "rows": [
+        {
+          "label": "Kaina",
+          "us": "Nemokamai",
+          "them": "12–72 € per mėnesį"
+        },
+        {
+          "label": "Platformos",
+          "us": "Windows, macOS, Linux",
+          "them": "Windows, macOS"
+        },
+        {
+          "label": "Žymėjimas klaviatūra",
+          "us": "Taip",
+          "them": "Taip"
+        },
+        {
+          "label": "Piešimas ant vaizdo",
+          "us": "Taip",
+          "them": "Taip"
+        },
+        {
+          "label": "Žymėjimas tiesiogiai per rungtynes",
+          "us": "Ne",
+          "them": "Taip"
+        },
+        {
+          "label": "Automatinis žaidėjų sekimas",
+          "us": "Ne",
+          "them": "Taip"
+        },
+        {
+          "label": "Metimų žemėlapis",
+          "us": "Taip, spustelėjus tašką paleidžiamas klipas",
+          "them": "Patikrintuose puslapiuose nėra"
+        },
+        {
+          "label": "Atvirasis kodas",
+          "us": "Taip (AGPL)",
+          "them": "Ne"
+        }
+      ]
+    },
+    "sources": {
+      "text": "Once duomenys iš jos {pricing}, {basketball}, {analyser} ir {trial}, patikrinta 2026 m. lapkričio 16 d. Kainos yra ten rodomos mėnesio kainos eurais.",
+      "pricing": "kainų puslapio",
+      "basketball": "krepšinio puslapio",
+      "analyser": "Analyser puslapio",
+      "trial": "nemokamo bandymo puslapio"
+    },
+    "fit": {
+      "heading": "Kuri tinka jums",
+      "body": "Jei per rungtynes analitikas žymi nuo suolo arba norite, kad sekimas būtų nupieštas už jus, Once sukurta būtent tam, o bandomasis laikotarpis nieko nekainuoja. Jei įrašytas rungtynes analizuojate po to ir norite klipų, piešinių ir metimų žemėlapio be prenumeratos, pradėkite nuo šios."
+    },
+    "faq": [
+      {
+        "q": "Kiek kainuoja Once Sport Analyser?",
+        "a": "Once nurodo Analyser Basic už 12 € per mėnesį, Pro už 36 € ir Elite už 72 €, arba 14 €, 38 € ir 74 € su papildiniu Coach Board Pro, su 14 dienų nemokamu bandymu (patikrinta once.de 2026 m. lapkričio 16 d.). Basketball Video Analyzer nemokama."
+      },
+      {
+        "q": "Ar Basketball Video Analyzer gali žymėti tiesiogiai per rungtynes?",
+        "a": "Ne. Ji dirba su įrašytais rungtynių failais. Once Sport Analyser gali žymėti tiesiogiai iš transliacijos ar kameros su vaizdo įvesties plokšte."
+      },
+      {
+        "q": "Ar abi veikia Mac kompiuteryje?",
+        "a": "Taip. Once Sport Analyser yra Windows ir macOS. Basketball Video Analyzer veikia Windows, macOS ir Linux."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite nemokamai",
+      "body": "Nemokama ir atvirojo kodo, Windows, macOS ir Linux."
+    }
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privatumas",
+      "description": "Ką renka ši svetainė ir Basketball Video Analyzer programa: svetainėje apsilankymų skaičius be slapukų, o programa nieko, nebent siunčiate atsiliepimą."
+    },
+    "h1": "Privatumas",
+    "intro": "Ši svetainė nenaudoja slapukų ir nieko nesaugo jūsų naršyklėje. Atnaujinta 2026 m. lapkričio 16 d.",
+    "site": {
+      "heading": "Šioje svetainėje",
+      "body": "Apsilankymus skaičiuoja du įrankiai, ir nė vienas nieko nesaugo jūsų naršyklėje.",
+      "vercel": "{name} fiksuoja puslapį, iš kurios svetainės atėjote, jūsų šalį, naršyklės ir įrenginio tipą. Apsilankymą jis atpažįsta pagal užklausos maišos reikšmę, kuri ištrinama po 24 valandų. {link}.",
+      "vercelName": "Vercel Web Analytics",
+      "vercelLink": "Vercel informacija",
+      "google": "{name} veikia su išjungta saugykla (sutikimo režimas, visi tipai atmesti), todėl nenaudoja slapukų ir negali atskirti vieno apsilankymo nuo kito. Google vis tiek gauna kiekvieną užklausą su IP adresu ir naršyklės duomenimis ir pagal juos skaičiuoja puslapių peržiūras bei atsisiuntimo mygtuko paspaudimus.",
+      "googleName": "Google Analytics",
+      "hosting": "Svetainė talpinama Vercel už Cloudflare, kurios saugo įprastus serverio žurnalus (IP adresą, laiką, puslapį), kad paslauga veiktų ir būtų apsaugota."
+    },
+    "app": {
+      "heading": "Programoje",
+      "body": "Programa neturi paskyros ir jokio sekimo. Jūsų vaizdo įrašai, klipai ir projektai lieka aplankuose jūsų kompiuteryje. Prie interneto ji jungiasi tik tikrindama atnaujinimus, kai importuojate YouTube ar Vimeo vaizdo įrašą ir kai siunčiate atsiliepimą.",
+      "feedback": "Atsiliepimas tampa viešu įrašu programos GitHub saugykloje su jūsų pavadinimu ir žinute bei programos versija ir operacine sistema. Nerašykite ten nieko, ko neskelbtumėte viešai."
+    },
+    "questions": {
+      "heading": "Klausimai",
+      "body": "Sukurkite užklausą {link}.",
+      "link": "GitHub"
+    }
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "label": "Puslapis nerastas",
+    "body": "Šio puslapio nėra. Gal ieškote pagrindinės svetainės?",
+    "home": "Grįžti į pradžią",
+    "report": "Jei manote, kad tai klaida, {link}.",
+    "reportLink": "praneškite GitHub"
+  }
+}

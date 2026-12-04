@@ -1,0 +1,9 @@
+---
+import FilmBreakdown from '@/views/FilmBreakdown.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<FilmBreakdown lang={lang} />
