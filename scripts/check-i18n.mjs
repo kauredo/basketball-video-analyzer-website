@@ -29,6 +29,10 @@ for (const file of walk(dist)) {
 
   const lang = html.match(/<html[^>]*\slang="([^"]+)"/)?.[1];
   if (lang !== htmlLang[code]) fail(`html lang is ${lang}, expected ${htmlLang[code]}`);
+  if (/<meta name="robots" content="noindex/.test(html)) {
+    if (/<link rel="(canonical|alternate)"/.test(html)) fail("a noindex page has a canonical or hreflang link");
+    continue;
+  }
 
   const canonicals = html.match(/<link rel="canonical"[^>]*>/g) ?? [];
   if (canonicals.length !== 1) fail(`${canonicals.length} canonical links`);
