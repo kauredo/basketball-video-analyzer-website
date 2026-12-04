@@ -2,816 +2,816 @@
   "lang": {
     "name": "Srpski",
     "short": "SR",
-    "label": "Language",
-    "menu": "Language: {name}"
+    "label": "Jezik",
+    "menu": "Jezik: {name}"
   },
   "meta": {
     "titleSuffix": "{title} | Basketball Video Analyzer",
-    "description": "Free basketball video analysis tool. Cut, organize, and export game footage. Built by a coach, for coaches.",
-    "imageAlt": "The Basketball Video Analyzer logo and name over a timeline with a rust playhead, and the address basketballvideoanalyzer.com",
-    "keywords": "basketball video analysis, basketball film breakdown, basketball coaching software, basketball clip organizer, game film editor, basketball scouting tool, free video analysis, open source sports software, basketball play categorizer, basketball video cutter",
-    "website": "Free basketball video analysis tool built by a coach, for coaches.",
-    "home": "Home"
+    "description": "Besplatan alat za video analizu košarke. Isecite, organizujte i izvezite snimke utakmica. Napravio ga je trener, za trenere.",
+    "imageAlt": "Logo i naziv Basketball Video Analyzer preko vremenske linije sa rđastom glavom za reprodukciju, i adresa basketballvideoanalyzer.com",
+    "keywords": "video analiza košarke, analiza snimka utakmice, softver za košarkaške trenere, organizacija košarkaških klipova, editor snimaka utakmica, košarkaški skauting alat, besplatna video analiza, sportski softver otvorenog koda, kategorizacija košarkaških akcija, sečenje košarkaških snimaka",
+    "website": "Besplatan alat za video analizu košarke koji je napravio trener, za trenere.",
+    "home": "Početna"
   },
   "nav": {
-    "main": "Main",
-    "homeLabel": "Basketball Video Analyzer, home",
-    "guides": "Guides",
-    "questions": "Questions",
-    "download": "Download",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "laptop": "Download for your laptop"
+    "main": "Glavni meni",
+    "homeLabel": "Basketball Video Analyzer, početna",
+    "guides": "Vodiči",
+    "questions": "Pitanja",
+    "download": "Preuzmi",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni",
+    "laptop": "Preuzmite za svoj laptop"
   },
   "footer": {
-    "madeBy": "Made by {name}",
-    "onGithub": "({name} on GitHub)",
-    "guides": "Guides",
-    "compared": "Compared with",
-    "project": "Project",
-    "statsApp": "(my stat-keeping app)",
-    "hallstream": "(my scoreboard overlay for club streams)",
-    "privacy": "Privacy",
+    "madeBy": "Napravio {name}",
+    "onGithub": "({name} na GitHubu)",
+    "guides": "Vodiči",
+    "compared": "U poređenju sa",
+    "project": "Projekat",
+    "statsApp": "(moja aplikacija za statistiku)",
+    "hallstream": "(moja grafika rezultata za klupske prenose)",
+    "privacy": "Privatnost",
     "github": "GitHub",
-    "issues": "Issues",
-    "releases": "Releases",
-    "donate": "Donate",
-    "contact": "Contact"
+    "issues": "Prijave problema",
+    "releases": "Izdanja",
+    "donate": "Donirajte",
+    "contact": "Kontakt"
   },
   "guides": {
     "filmBreakdown": {
-      "label": "How to break down game film",
-      "blurb": "Three passes through a game: load it, mark the plays, export the folders."
+      "label": "Kako analizirati snimak utakmice",
+      "blurb": "Tri prolaza kroz utakmicu: učitajte je, označite akcije, izvezite fascikle."
     },
     "forCoaches": {
-      "label": "Film review for coaches",
-      "blurb": "A weekly rhythm that fits in one sitting."
+      "label": "Analiza snimaka za trenere",
+      "blurb": "Nedeljni ritam koji staje u jedno sedenje."
     },
     "scouting": {
-      "label": "Scouting opponents from film",
-      "blurb": "Read a team's tendencies off their own tape, across more than one game."
+      "label": "Skauting protivnika sa snimka",
+      "blurb": "Pročitajte navike ekipe sa njenih snimaka, kroz više od jedne utakmice."
     },
     "freeAlternative": {
-      "label": "A free alternative to Hudl",
-      "blurb": "What Hudl does that this doesn't, and what this does."
+      "label": "Besplatna alternativa za Hudl",
+      "blurb": "Šta Hudl radi, a ovo ne, i šta radi ovo."
     },
     "vsInboundStudio": {
-      "label": "Compared with Inbound Studio",
-      "blurb": "The closest comparison here. Both run locally; one is €14.99 a month."
+      "label": "U poređenju sa Inbound Studio",
+      "blurb": "Ovde najbliže poređenje. Oba rade lokalno; jedan košta 14,99 € mesečno."
     },
     "hudlAlternatives": {
-      "label": "Hudl alternatives for basketball",
-      "blurb": "Five tools compared, including doing it by hand in VLC."
+      "label": "Alternative za Hudl u košarci",
+      "blurb": "Pet alata u poređenju, uključujući ručni rad u VLC-u."
     },
     "vsKinovea": {
-      "label": "Compared with Kinovea",
-      "blurb": "Both free. Kinovea measures one movement on Windows; this cuts and tags whole games."
+      "label": "U poređenju sa Kinovea",
+      "blurb": "Oba su besplatna. Kinovea meri jedan pokret na Windowsu; ovo seče i označava cele utakmice."
     },
     "vsHoopsalytics": {
-      "label": "Compared with Hoopsalytics",
-      "blurb": "Hoopsalytics tags your uploaded games for a quoted price; this is free and stays on your computer."
+      "label": "U poređenju sa Hoopsalytics",
+      "blurb": "Hoopsalytics označava vaše otpremljene utakmice po ceni na upit; ovo je besplatno i ostaje na vašem računaru."
     },
     "vsOnce": {
-      "label": "Compared with Once Sport Analyser",
-      "blurb": "Once adds live tagging and tracking for €12 to €72 a month; this does the after-game breakdown free."
+      "label": "U poređenju sa Once Sport Analyser",
+      "blurb": "Once dodaje označavanje uživo i praćenje za 12 € do 72 € mesečno; ovo besplatno radi analizu posle utakmice."
     },
     "shotChart": {
-      "label": "Shot charts from game film",
-      "blurb": "Click each shot's spot as you clip it, then filter the chart by player, quarter or play."
+      "label": "Mapa šuteva sa snimka utakmice",
+      "blurb": "Kliknite mesto svakog šuta dok ga isecate, pa filtrirajte mapu po igraču, četvrtini ili akciji."
     }
   },
   "related": {
-    "label": "Related guides",
-    "title": "More guides"
+    "label": "Povezani vodiči",
+    "title": "Još vodiča"
   },
   "pageFaq": {
-    "heading": "Questions"
+    "heading": "Pitanja"
   },
   "download": {
-    "button": "Download for {platform}",
-    "plain": "Download",
-    "appleSilicon": "Apple Silicon (M1 or newer)",
-    "intel": "Intel Mac? Download the Intel build",
-    "alsoFor": "Also for",
-    "phone": "It runs on a laptop or desktop, not on a phone.",
-    "phoneButton": "Get it for your laptop",
-    "free": "Free & open source",
-    "github": "View on GitHub",
+    "button": "Preuzmi za {platform}",
+    "plain": "Preuzmi",
+    "appleSilicon": "Apple Silicon (M1 ili noviji)",
+    "intel": "Intel Mac? Preuzmite Intel verziju",
+    "alsoFor": "Takođe za",
+    "phone": "Radi na laptopu ili stonom računaru, ne na telefonu.",
+    "phoneButton": "Nabavite za laptop",
+    "free": "Besplatno i otvorenog koda",
+    "github": "Pogledaj na GitHubu",
     "fileTypes": {
       "windows": ".exe",
-      "macos": ".dmg, Apple Silicon or Intel",
-      "linux": ".deb or .rpm"
+      "macos": ".dmg, Apple Silicon ili Intel",
+      "linux": ".deb ili .rpm"
     }
   },
   "home": {
     "meta": {
-      "title": "Free Basketball Video Analysis Tool",
-      "fullTitle": "Basketball Video Analyzer | Free Video Analysis Software for Coaches",
-      "description": "Free, open-source basketball video analysis for coaches. Cut and tag clips with keyboard shortcuts, draw on the film, and export them. Windows, macOS and Linux."
+      "title": "Besplatan alat za video analizu košarke",
+      "fullTitle": "Basketball Video Analyzer | Besplatna video analiza za trenere",
+      "description": "Besplatna video analiza košarke otvorenog koda za trenere. Isecite i označite klipove prečicama, crtajte po snimku i izvezite ih. Windows, macOS i Linux."
     },
     "schema": {
-      "description": "A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.",
+      "description": "Besplatna desktop aplikacija otvorenog koda za sečenje, označavanje i izvoz snimaka košarkaških utakmica. Napravio ju je trener, za trenere.",
       "featureList": [
-        "Cut clips with keyboard shortcuts",
-        "Hierarchical categories and saved presets",
-        "Player tagging and court positions",
-        "Drawing on paused video, replayed with the clip",
-        "Present mode for film sessions",
-        "Export to MP4 category folders, CSV, JSON or Sportscode-compatible XML",
-        "Draft a clip for every basket from the score graphic in the video (experimental)"
+        "Sečenje klipova prečicama na tastaturi",
+        "Hijerarhijske kategorije i sačuvani šabloni",
+        "Označavanje igrača i pozicija na terenu",
+        "Crtanje po pauziranom snimku, koje se reprodukuje uz klip",
+        "Režim prezentacije za analizu sa ekipom",
+        "Izvoz u MP4 fascikle po kategorijama, CSV, JSON ili XML kompatibilan sa Sportscode",
+        "Predlog klipa za svaki koš na osnovu grafike rezultata u snimku (eksperimentalno)"
       ]
     },
-    "h1": "Break down basketball game film on your own laptop.",
-    "intro": "I'm a basketball coach. I got tired of scrubbing through game tapes in VLC, so I built this free video analysis tool. Mark plays, organize clips, export folders. That's it.",
+    "h1": "Analizirajte snimke košarkaških utakmica na svom laptopu.",
+    "intro": "Ja sam košarkaški trener. Dosadilo mi je da premotavam snimke utakmica u VLC-u, pa sam napravio ovaj besplatni alat za video analizu. Označite akcije, organizujte klipove, izvezite fascikle. To je sve.",
     "video": {
-      "label": "Demo video",
-      "heading": "See it in action",
-      "body": "Watch a quick walkthrough of the full workflow, from importing game tape to exporting organized clips.",
-      "title": "Basketball Video Analyzer Demo"
+      "label": "Demo snimak",
+      "heading": "Pogledajte kako radi",
+      "body": "Pogledajte kratak prikaz celog postupka, od uvoza snimka utakmice do izvoza organizovanih klipova.",
+      "title": "Basketball Video Analyzer demo"
     },
     "hero": {
-      "label": "The Basketball Video Analyzer workspace with the {title} game loaded: the video, the scrub bar, and a clip start marked at {markIn}, {seconds} seconds marked so far, with the hint to press M where the play ends.",
-      "layout": "Layout",
-      "tag": "Tag",
-      "study": "Study",
-      "scout": "Scout",
-      "selectProject": "Select Project",
-      "stats": "Stats",
-      "settings": "Settings",
-      "markIn": "Mark In (Z)",
-      "markInAt": "Mark In:",
-      "duration": "Duration:",
-      "hint": "Press {key} where the play ends.",
-      "markOut": "Mark Out (M)",
-      "clear": "Clear Marks (Esc)",
-      "captionWide": "The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.",
-      "captionNarrow": "The video and the marking controls. Z marks the start of a clip, M marks the end."
+      "label": "Radni prostor Basketball Video Analyzer sa učitanom utakmicom {title}: snimak, traka za premotavanje i početak klipa označen na {markIn}, do sada označeno {seconds} sekundi, sa savetom da pritisnete M gde se akcija završava.",
+      "layout": "Raspored",
+      "tag": "Označi",
+      "study": "Analiza",
+      "scout": "Skaut",
+      "selectProject": "Izaberi projekat",
+      "stats": "Statistika",
+      "settings": "Podešavanja",
+      "markIn": "Početna tačka (Z)",
+      "markInAt": "Početna tačka:",
+      "duration": "Trajanje:",
+      "hint": "Pritisnite {key} tamo gde se akcija završava.",
+      "markOut": "Završna tačka (M)",
+      "clear": "Obriši tačke (Esc)",
+      "captionWide": "Okno sa snimkom, traka za premotavanje i kontrole za označavanje. Z označava početak klipa, M kraj.",
+      "captionNarrow": "Snimak i kontrole za označavanje. Z označava početak klipa, M kraj."
     },
     "features": {
-      "heading": "What it does",
+      "heading": "Šta radi",
       "main": [
         {
-          "h": "Mark with the keyboard",
-          "p": "Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame."
+          "h": "Označavajte tastaturom",
+          "p": "Pritisnite Z gde akcija počinje i M gde se završava. Razmak pušta i pauzira, strelice preskaču pet sekundi, a Shift sa strelicom pomera za jedan kadar."
         },
         {
-          "h": "Categories inside categories",
-          "p": "I keep Offense on top with Pick & Roll and Isolation under it. Build your own tree, or save it as a preset for next season."
+          "h": "Kategorije u kategorijama",
+          "p": "Ja držim Napad na vrhu, a ispod njega Pik i rol i Izolaciju. Napravite svoje stablo ili ga sačuvajte kao šablon za sledeću sezonu."
         },
         {
-          "h": "A folder per category",
-          "p": "Export writes one folder of MP4s per category, ready for the staff drive or a USB stick."
+          "h": "Fascikla za svaku kategoriju",
+          "p": "Izvoz pravi po jednu fasciklu MP4 snimaka za svaku kategoriju, spremnu za zajednički disk stručnog štaba ili USB fleš."
         },
         {
-          "h": "Draw on the frame",
-          "p": "Pause on a frame and draw the screen or the closeout. The drawing goes out with the exported clip."
+          "h": "Crtajte po kadru",
+          "p": "Pauzirajte na kadru i nacrtajte blok ili izlazak na šutera. Crtež ide uz izvezeni klip."
         }
       ],
       "small": [
         {
-          "h": "Players",
-          "p": "Tag who is in each clip and filter the list down to one player."
+          "h": "Igrači",
+          "p": "Označite ko je u kom klipu i suzite listu na jednog igrača."
         },
         {
-          "h": "Stats and a scouting report",
-          "p": "Counts what you tagged, by category and by quarter, and saves a scouting report as a PDF."
+          "h": "Statistika i skauting izveštaj",
+          "p": "Broji ono što ste označili, po kategoriji i po četvrtini, i čuva skauting izveštaj kao PDF."
         },
         {
-          "h": "Court map",
-          "p": "Each clip can carry the spot on the court where it happened. Click a dot on the court map and that clip plays."
+          "h": "Mapa terena",
+          "p": "Svaki klip može da nosi mesto na terenu gde se akcija desila. Kliknite tačku na mapi terena i taj klip se pušta."
         },
         {
-          "h": "11 languages",
-          "p": "English, Portuguese, Spanish, French, German, Italian, Greek, Turkish and three more."
+          "h": "11 jezika",
+          "p": "Engleski, portugalski, španski, francuski, nemački, italijanski, grčki, turski i još tri."
         },
         {
-          "h": "Layout presets",
-          "p": "Layout presets in the header set the screen up for cutting clips, reviewing them, or scouting an opponent."
+          "h": "Šabloni rasporeda",
+          "p": "Šabloni rasporeda u zaglavlju podešavaju ekran za sečenje klipova, njihov pregled ili skauting protivnika."
         },
         {
-          "h": "Read the scoreboard",
-          "p": "If the stream burns the score into the video, the app reads it and drafts a clip for every basket, with the quarter and game clock. Still experimental."
+          "h": "Čitanje rezultata",
+          "p": "Ako prenos ima rezultat utisnut u snimak, aplikacija ga čita i predlaže klip za svaki koš, sa četvrtinom i satom utakmice. Još je eksperimentalno."
         },
         {
-          "h": "Share with your staff",
-          "p": "Share project hands the whole project to another coach as one folder. When it comes back, you see what they changed before you keep it."
+          "h": "Delite sa stručnim štabom",
+          "p": "Podeli projekat predaje ceo projekat drugom treneru kao jednu fasciklu. Kada se vrati, vidite šta je promenio pre nego što to zadržite."
         }
       ],
-      "clip": "Clip",
-      "qtr": "Qtr",
-      "in": "In",
-      "length": "Length",
-      "inLength": "In · Length",
-      "onScreen": "On screen below",
-      "count": "{count} clips",
-      "libraryAlt": "The app's clip library beside the game video, listing the ten clips from SIMECQ vs Lobos in a table with each one's category, length and Keep, Review or Discard status, under Present, Open Clips Folder and Share project.",
-      "libraryCaption": "The same ten clips in the app's clip library, beside the game they came from. Filter them, then hit Present."
+      "clip": "Klip",
+      "qtr": "Čet.",
+      "in": "Početak",
+      "length": "Trajanje",
+      "inLength": "Početak · Trajanje",
+      "onScreen": "Na ekranu ispod",
+      "count": "Klipova: {count}",
+      "libraryAlt": "Biblioteka klipova u aplikaciji pored snimka utakmice, sa deset klipova iz utakmice SIMECQ vs Lobos u tabeli, svaki sa kategorijom, trajanjem i statusom Zadrži, Pregled ili Odbaci, ispod dugmadi Prezentuj, Otvori fasciklu klipova i Podeli projekat.",
+      "libraryCaption": "Istih deset klipova u biblioteci klipova, pored utakmice iz koje potiču. Filtrirajte ih, pa pritisnite Prezentuj."
     },
     "demo": {
       "clips": [
         {
-          "title": "Horns into early drag",
+          "title": "Horns u rani drag",
           "category": [
-            "Offense",
-            "Pick & Roll"
+            "Napad",
+            "Pik i rol"
           ]
         },
         {
-          "title": "Weak-side cut off the stagger",
+          "title": "Usecanje sa slabe strane posle dvostrukog bloka",
           "category": [
-            "Offense",
-            "Isolation"
+            "Napad",
+            "Izolacija"
           ]
         },
         {
-          "title": "2-3 zone, short corner leak",
+          "title": "Zona 2-3, prodor u kratki ugao",
           "category": [
-            "Defense",
-            "Zone Defense"
+            "Odbrana",
+            "Zonska odbrana"
           ]
         },
         {
-          "title": "Transition, early rim run",
+          "title": "Tranzicija, rano trčanje ka obruču",
           "category": [
-            "Transition"
+            "Tranzicija"
           ]
         },
         {
-          "title": "Box-out miss, #21 crashes",
+          "title": "Promašeno blokiranje, #21 ulazi u skok",
           "category": [
-            "Rebounding",
-            "Offensive Rebound"
+            "Skokovi",
+            "Skok u napadu"
           ]
         },
         {
-          "title": "Full-court press break",
+          "title": "Probijanje presinga po celom terenu",
           "category": [
-            "Defense",
-            "Press"
+            "Odbrana",
+            "Presing"
           ]
         },
         {
-          "title": "Post seal, left block",
+          "title": "Zatvaranje u postu, levi blok",
           "category": [
-            "Offense",
-            "Post Up"
+            "Napad",
+            "Igra leđima"
           ]
         },
         {
-          "title": "Turnover on the skip pass",
+          "title": "Izgubljena lopta na dugom pasu preko",
           "category": [
-            "Turnovers"
+            "Izgubljene lopte"
           ]
         },
         {
-          "title": "ATO: floppy for the corner three",
+          "title": "Posle tajm-auta: floppy za trojku iz ugla",
           "category": [
-            "Special Plays"
+            "Specijalne akcije"
           ]
         },
         {
-          "title": "Man-to-Man, switch everything",
+          "title": "Čovek na čoveka, preuzimanje na svemu",
           "category": [
-            "Defense",
-            "Man-to-Man"
+            "Odbrana",
+            "Čovek na čoveka"
           ]
         }
       ]
     },
     "present": {
-      "heading": "Play them back in front of the team",
-      "body": "Filter to the clips you want and hit Present. They run back to back, full screen, with the clip title and count under the picture so you know how many are left. No dragging files into a separate player ten minutes before practice.",
-      "label": "Present mode on a film room screen: the clip plays on black, with Clip {n} of {total}, {title}, its category and the playback controls under the picture",
-      "clipOf": "Clip {n} of {total}",
-      "auto": "Auto-advance to next clip",
-      "on": "On"
+      "heading": "Pustite ih pred ekipom",
+      "body": "Filtrirajte klipove koje želite i pritisnite Prezentuj. Puštaju se jedan za drugim, preko celog ekrana, sa naslovom klipa i brojem ispod slike, pa znate koliko je ostalo. Nema prevlačenja datoteka u poseban plejer deset minuta pre treninga.",
+      "label": "Režim prezentacije na ekranu za analizu: klip se pušta na crnoj pozadini, sa natpisom Klip {n} od {total}, {title}, njegovom kategorijom i kontrolama reprodukcije ispod slike",
+      "clipOf": "Klip {n} od {total}",
+      "auto": "Automatski pređi na sledeći klip",
+      "on": "Uključeno"
     },
     "guides": {
-      "heading": "Coaching guides",
-      "compares": "How it compares",
-      "vs": "Basketball Video Analyzer vs {tool}"
+      "heading": "Vodiči za trenere",
+      "compares": "Poređenje sa drugima",
+      "vs": "Basketball Video Analyzer ili {tool}"
     },
     "faq": {
-      "heading": "Questions coaches ask",
+      "heading": "Pitanja koja treneri postavljaju",
       "items": [
         {
-          "q": "Is it really free?",
-          "a": "Yes. There is no paid tier, no trial and no account. The code is open source under the AGPL-3.0 licence, so anyone can read it on GitHub."
+          "q": "Da li je zaista besplatan?",
+          "a": "Da. Nema plaćene verzije, probnog perioda ni naloga. Kod je otvoren pod licencom AGPL-3.0, pa svako može da ga pročita na GitHubu."
         },
         {
-          "q": "Does it upload my game film anywhere?",
-          "a": "No. Videos, clips and projects stay in folders on your own computer. The app goes online only to check for updates, to import a YouTube or Vimeo video when you paste a link, and to send feedback when you write some."
+          "q": "Da li negde otprema moje snimke utakmica?",
+          "a": "Ne. Snimci, klipovi i projekti ostaju u fasciklama na vašem računaru. Aplikacija ide na internet samo da proveri ažuriranja, da uveze YouTube ili Vimeo snimak kada nalepite link, i da pošalje povratnu informaciju kada je napišete."
         },
         {
-          "q": "Does it work offline?",
-          "a": "Yes, apart from YouTube or Vimeo import, update checks and sending feedback. Cutting, tagging, drawing and exporting all run on your machine."
+          "q": "Da li radi bez interneta?",
+          "a": "Da, osim uvoza sa YouTubea ili Vimea, provere ažuriranja i slanja povratnih informacija. Sečenje, označavanje, crtanje i izvoz rade na vašem računaru."
         },
         {
-          "q": "Does it run on Mac and Windows?",
-          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64."
+          "q": "Da li radi na Macu i Windowsu?",
+          "a": "Da, i na Linuxu. Windows 10 ili noviji dobija .exe instalaciju. Na macOS 11 ili novijem postoje dve slike diska: BasketballVideoAnalyzer.dmg za Apple Silicon (M1 ili noviji) i BasketballVideoAnalyzer-x64.dmg za Intel Mac računare. Linux dobija .deb ili .rpm paket, za x64 ili arm64."
         },
         {
-          "q": "Can I export to Sportscode, Hudl or Excel?",
-          "a": "Clips export as MP4 files, one folder per category, which you can upload to Hudl, Google Drive or anywhere else. The clip list exports as CSV for Excel or Google Sheets, as JSON, or as a Sportscode-compatible timeline XML. There is no direct upload to Hudl."
+          "q": "Mogu li da izvezem u Sportscode, Hudl ili Excel?",
+          "a": "Klipovi se izvoze kao MP4 datoteke, po jedna fascikla za svaku kategoriju, koje možete da otpremite na Hudl, Google Drive ili bilo gde drugde. Lista klipova se izvozi kao CSV za Excel ili Google Sheets, kao JSON, ili kao XML vremenska linija kompatibilna sa Sportscode. Direktnog otpremanja na Hudl nema."
         },
         {
-          "q": "Which video files does it open?",
-          "a": "MP4, MOV, MKV, WebM and M4V open as they are. For camera files (.mts and .m2ts), AVI, WMV, FLV, MPEG and ProRes, the app offers to make an MP4 copy it can play, and leaves the original file alone."
+          "q": "Koje video datoteke otvara?",
+          "a": "MP4, MOV, MKV, WebM i M4V se otvaraju takvi kakvi jesu. Za datoteke sa kamere (.mts i .m2ts), AVI, WMV, FLV, MPEG i ProRes, aplikacija nudi da napravi MP4 kopiju koju može da pusti, a originalnu datoteku ne dira."
         }
       ],
-      "requirements": "System requirements",
+      "requirements": "Sistemski zahtevi",
       "needs": [
         {
           "os": "Windows",
-          "need": "Windows 10 or later, 64-bit"
+          "need": "Windows 10 ili noviji, 64-bitni"
         },
         {
           "os": "macOS",
-          "need": "macOS 11 or later, on Apple Silicon or Intel"
+          "need": "macOS 11 ili noviji, na Apple Silicon ili Intel"
         },
         {
           "os": "Linux",
-          "need": "64-bit, .deb (Ubuntu 18.04 or later) or .rpm"
+          "need": "64-bitni, .deb (Ubuntu 18.04 ili noviji) ili .rpm"
         },
         {
-          "os": "Memory and disk",
-          "need": "4 GB of RAM (8 GB recommended), 2 GB free plus room for your clips"
+          "os": "Memorija i disk",
+          "need": "4 GB RAM-a (preporučeno 8 GB), 2 GB slobodno plus prostor za vaše klipove"
         }
       ]
     },
     "closing": {
-      "heading": "Free, and the code is public.",
-      "sub": "Your film stays on your computer.",
-      "body": "There is no account and no paid version, and the code is on GitHub under the AGPL. If something breaks or you want a feature, open an issue there."
+      "heading": "Besplatno, a kod je javan.",
+      "sub": "Vaši snimci ostaju na vašem računaru.",
+      "body": "Nema naloga ni plaćene verzije, a kod je na GitHubu pod licencom AGPL. Ako se nešto pokvari ili želite neku funkciju, otvorite issue tamo."
     }
   },
   "filmBreakdown": {
     "meta": {
-      "title": "How to Break Down Game Film Fast",
-      "fullTitle": "How to Break Down Basketball Game Film Fast | Basketball Video Analyzer",
-      "description": "A simple workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut list. Free and open source."
+      "title": "Kako brzo analizirati snimak utakmice",
+      "fullTitle": "Kako brzo analizirati snimak utakmice | Basketball Video Analyzer",
+      "description": "Jednostavan postupak za sečenje, označavanje i izvoz košarkaških klipova sa snimka utakmice, sa svim prečicama na tastaturi. Besplatno i otvorenog koda."
     },
     "schema": {
-      "headline": "How to break down basketball game film fast",
-      "description": "A simple three-pass workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut reference.",
-      "breadcrumb": "How to break down game film"
+      "headline": "Kako brzo analizirati snimak košarkaške utakmice",
+      "description": "Jednostavan postupak u tri prolaza za sečenje, označavanje i izvoz košarkaških klipova sa snimka utakmice, sa kompletnim spiskom prečica na tastaturi.",
+      "breadcrumb": "Kako analizirati snimak utakmice"
     },
-    "h1": "How to break down game film fast",
-    "intro": "I used to do this in VLC: scrub to a play, write down the timestamp, scrub to the next one. By the end you have a page of timestamps and no good way to show any of it to a player. This is what I do now. It takes about the length of the game plus a few minutes.",
+    "h1": "Kako brzo analizirati snimak utakmice",
+    "intro": "Ranije sam ovo radio u VLC-u: premotam do akcije, zapišem vreme, premotam do sledeće. Na kraju imate stranicu vremena i nijedan dobar način da bilo šta od toga pokažete igraču. Ovako to radim sada. Traje otprilike koliko i utakmica, plus nekoliko minuta.",
     "pass1": {
-      "heading": "Pass 1: load the game, set up a project",
-      "body": "Drag the game file in and make a project for it. I keep one project per game or opponent so clips from different nights don't pile up together. MP4 and MOV open straight away. Camera files and old AVIs need an MP4 copy first, and the app makes it for you."
+      "heading": "Prvi prolaz: učitajte utakmicu, napravite projekat",
+      "body": "Prevucite datoteku utakmice i napravite projekat za nju. Ja držim jedan projekat po utakmici ili protivniku, da se klipovi sa različitih večeri ne bi gomilali zajedno. MP4 i MOV se odmah otvaraju. Datotekama sa kamere i starim AVI datotekama prvo treba MP4 kopija, a aplikacija je pravi umesto vas."
     },
     "pass2": {
-      "heading": "Pass 2: mark the plays that matter",
-      "body": "Watch the game through and grab the plays you want to keep. For each one you set an in-point and an out-point, then tag it. The shortcuts are there so you can do all of it without taking your hands off the keyboard:",
+      "heading": "Drugi prolaz: označite akcije koje su važne",
+      "body": "Pogledajte utakmicu do kraja i izdvojite akcije koje želite da zadržite. Za svaku postavite početnu i završnu tačku, pa je označite. Prečice postoje da biste sve to radili bez skidanja ruku sa tastature:",
       "keys": [
         {
-          "key": "Space",
-          "text": "play / pause"
+          "key": "Razmak",
+          "text": "pusti / pauziraj"
         },
         {
           "key": "Z",
-          "text": "mark the start of the clip"
+          "text": "označi početak klipa"
         },
         {
           "key": "M",
-          "text": "mark the end, which opens the clip form"
+          "text": "označi kraj, što otvara formular klipa"
         },
         {
           "key": "Shift + ← →",
-          "text": "step frame by frame to trim the edges"
+          "text": "kadar po kadar, da doterate ivice"
         }
       ],
-      "configurable": "Both mark keys are configurable in Settings.",
-      "tagging": "Tag clips as you cut them. A clip can have more than one tag, so a possession that's both a pick-and-roll and a missed rotation can go under both. Do it while you're watching rather than going back over the game a second time.",
+      "configurable": "Oba tastera za označavanje mogu da se promene u Podešavanjima.",
+      "tagging": "Označavajte klipove dok ih sečete. Klip može da ima više oznaka, pa napad koji je i pik i rol i propuštena rotacija može da ide pod obe. Radite to dok gledate, umesto da se drugi put vraćate kroz utakmicu.",
       "shot": {
-        "alt": "The app with a game paused at 36:20 of 1:25:39 and an In marker on the scrub bar. Below it, between the Mark In (Z) and Mark Out (M) buttons, the readout says Mark In 36:02 and Duration 0:18, with the hint \"Press M where the play ends.\"",
-        "caption": "Z set the start at 36:02. The playhead is 18 seconds on, so pressing M now would end the clip at 36:20."
+        "alt": "Aplikacija sa utakmicom pauziranom na 36:20 od 1:25:39 i oznakom početka na traci za premotavanje. Ispod nje, između dugmadi Početna tačka (Z) i Završna tačka (M), piše Početna tačka 36:02 i Trajanje 0:18, sa savetom „Pritisnite M tamo gde se akcija završava.“",
+        "caption": "Z je postavio početak na 36:02. Glava za reprodukciju je 18 sekundi dalje, pa bi pritisak na M sada završio klip na 36:20."
       }
     },
     "scoreboard": {
-      "heading": "If the stream shows the score, let the app find the baskets",
-      "body": "A lot of club streams burn a score graphic into the corner of the video. The Read the scoreboard button, above the video, scans that graphic twice a second and lists every basket with its quarter, game clock, team, and 2PT or 3PT. You draw a box around each score once, and around the game clock and shot clock if the graphic has them. Then you type the numbers a few frames show, and the app learns that graphic's digits.",
-      "body2": "A 25-minute video takes a minute or two to read. It is still marked experimental, so check the drafts you're unsure of, untick any misreads, and cut the rest in one go. With a shot clock it also tags each basket Transition, Half court, Late clock or Second chance. It won't work on a scoreboard filmed by a moving camera, because the boxes have to stay put.",
+      "heading": "Ako prenos prikazuje rezultat, neka aplikacija pronađe koševe",
+      "body": "Mnogi klupski prenosi utiskuju grafiku rezultata u ugao snimka. Dugme Pročitaj rezultat, iznad snimka, skenira tu grafiku dva puta u sekundi i navodi svaki koš sa četvrtinom, satom utakmice, ekipom i 2PT ili 3PT. Jednom nacrtate okvir oko svakog rezultata, i oko sata utakmice i sata za napad ako ih grafika ima. Zatim upišete brojeve koje prikazuje nekoliko kadrova, i aplikacija nauči cifre te grafike.",
+      "body2": "Snimak od 25 minuta se čita minut-dva. Još je označeno kao eksperimentalno, pa proverite predloge u koje niste sigurni, isključite pogrešno pročitane i isecite ostale odjednom. Sa satom za napad označava i svaki koš kao Tranzicija, Postavljeni napad, Kraj napada ili Druga prilika. Neće raditi na semaforu koji snima kamera u pokretu, jer okviri moraju da stoje na mestu.",
       "shot": {
-        "alt": "The Read the scoreboard window at step 4 of 4: SIMECQ 78, Lobos 70, the score in each quarter, points per possession and five scoring runs, then a list of 62 draft clips with when, team, shot and possession, above the buttons Change the boxes and Cut clips (62).",
-        "caption": "The review step, here on made-up readings. Free throws stay out of the drafts unless you tick the box, and the clips land in team, 3PT and possession categories."
+        "alt": "Prozor Pročitaj rezultat u koraku 4 od 4: SIMECQ 78, Lobos 70, rezultat po četvrtinama, poeni po napadu i pet serija, zatim lista od 62 predložena klipa sa vremenom, ekipom, šutem i napadom, iznad dugmadi Promeni okvire i Iseci klipove (62).",
+        "caption": "Korak pregleda, ovde na izmišljenim očitavanjima. Slobodna bacanja ostaju van predloga ako ne označite polje, a klipovi završavaju u kategorijama za ekipu, 3PT i napad."
       }
     },
     "categories": {
-      "heading": "Set up categories that match how you talk about the game",
-      "body": "Categories nest, so build them out the way you already describe things in practice. This is enough to start:",
+      "heading": "Napravite kategorije koje odgovaraju tome kako govorite o igri",
+      "body": "Kategorije se ugnežđuju, pa ih razvijte onako kako već opisujete stvari na treningu. Ovo je dovoljno za početak:",
       "examples": [
-        "Offense → Pick & Roll, Transition, Post-ups, ATOs",
-        "Defense → Zone, Switching, Closeouts, Rebounding",
-        "Teaching → Great possessions, Turnovers, Effort plays"
+        "Napad → Pik i rol, Tranzicija, Igra leđima, Akcije posle tajm-auta",
+        "Odbrana → Zona, Preuzimanje, Izlasci na šutera, Skokovi",
+        "Učenje → Odlični napadi, Izgubljene lopte, Akcije zalaganja"
       ],
-      "body2": "Keep the list short to begin with. Five or six categories you reach for every game will serve you better than a deep tree you stop maintaining by November. You can rename and move things around as the season goes."
+      "body2": "Na početku neka lista bude kratka. Pet ili šest kategorija koje koristite na svakoj utakmici pomoći će vam više od dubokog stabla koje prestanete da održavate do novembra. Stvari možete da preimenujete i premeštate kako sezona odmiče."
     },
     "pass3": {
-      "heading": "Pass 3: export the folders",
-      "body": "When you're done, export. You get one folder per category with the clips inside, named so you can tell them apart. Put them on a shared drive, copy them to a stick for the film room, or pull them into whatever you present with. They're ordinary video files, and nothing uploads anywhere, so you can hand them to a player who's never heard of this app.",
-      "stats": "If you also want the numbers from the same game, the stats are a separate job. {link}, from the same developer, records them live from the bench on a phone or tablet.",
+      "heading": "Treći prolaz: izvezite fascikle",
+      "body": "Kada završite, izvezite. Dobijate po jednu fasciklu za svaku kategoriju sa klipovima unutra, imenovanim tako da ih razlikujete. Stavite ih na zajednički disk, kopirajte na fleš za salu za analizu ili ih ubacite u ono čime prezentujete. To su obične video datoteke i ništa se nikuda ne otprema, pa ih možete dati igraču koji za ovu aplikaciju nikada nije čuo.",
+      "stats": "Ako želite i brojke sa iste utakmice, statistika je poseban posao. {link}, od istog autora, beleži je uživo sa klupe na telefonu ili tabletu.",
       "statsLink": "Basketball Stats App"
     },
     "cta": {
-      "heading": "Try the workflow",
-      "body": "Basketball Video Analyzer is free and open source, on Windows, macOS, and Linux. Your film stays on your computer."
+      "heading": "Probajte ovaj postupak",
+      "body": "Basketball Video Analyzer je besplatan i otvorenog koda, na Windowsu, macOS-u i Linuxu. Vaši snimci ostaju na vašem računaru."
     }
   },
   "forCoaches": {
     "meta": {
-      "title": "Film Review for Basketball Coaches",
-      "fullTitle": "Film Review for Basketball Coaches | Basketball Video Analyzer",
-      "description": "Run weekly film review without paying for a platform: clip the teaching moments, group them by theme, and hand players a folder they'll actually watch."
+      "title": "Analiza snimaka za košarkaške trenere",
+      "fullTitle": "Analiza snimaka za košarkaške trenere | Basketball Video Analyzer",
+      "description": "Nedeljna analiza snimaka bez plaćanja platforme: isecite trenutke za učenje, grupišite ih po temi i dajte igračima fasciklu koju će zaista pogledati."
     },
     "schema": {
-      "headline": "Film review for basketball coaches",
-      "description": "A weekly film-review workflow for basketball coaches: clip the teaching moments, group them by theme across games, and share short folders players will watch.",
-      "breadcrumb": "Film review for coaches"
+      "headline": "Analiza snimaka za košarkaške trenere",
+      "description": "Nedeljna analiza snimaka za košarkaške trenere: isecite trenutke za učenje, grupišite ih po temi kroz više utakmica i delite kratke fascikle.",
+      "breadcrumb": "Analiza snimaka za trenere"
     },
-    "h1": "Film review that players actually watch",
-    "intro": "A full game is too long for anyone to sit through a second time. Most of film review is cutting it down to the ten or fifteen possessions worth talking about. Here's a weekly rhythm that keeps that to one sitting.",
+    "h1": "Analiza snimaka koju igrači zaista gledaju",
+    "intro": "Cela utakmica je predugačka da bi je iko odgledao drugi put. Veći deo analize snimaka je skraćivanje na deset ili petnaest napada o kojima vredi pričati. Evo nedeljnog ritma koji to drži na jednom sedenju.",
     "fresh": {
-      "heading": "Clip while the game is fresh",
-      "body": "Sit down with the tape the day after the game and make one pass through it. Mark the possessions you'll want to bring up, like a good closeout or a rotation you want to fix, and tag each one as you go. You're not building the lesson yet, just collecting the clips you'll use for it."
+      "heading": "Isecajte dok je utakmica sveža",
+      "body": "Sedite uz snimak dan posle utakmice i prođite kroz njega jednom. Označite napade koje ćete želeti da pomenete, kao dobar izlazak na šutera ili rotaciju koju želite da ispravite, i označite svaki usput. Lekciju još ne pravite, samo skupljate klipove koje ćete za nju koristiti."
     },
     "group": {
-      "heading": "Group clips by the lesson",
-      "body": "Categories let you pull from more than one game at a time. A \"transition defense\" folder with clips from your last three games shows a player the recurring problem better than sitting through three game files would. Five examples of the same mistake, back to back, usually makes the point on its own.",
+      "heading": "Grupišite klipove po lekciji",
+      "body": "Kategorije vam omogućavaju da uzimate iz više utakmica odjednom. Fascikla „odbrana u tranziciji“ sa klipovima iz poslednje tri utakmice pokazuje igraču problem koji se ponavlja bolje nego tri cela snimka. Pet primera iste greške, jedan za drugim, obično samo kaže sve.",
       "shot": {
-        "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-        "caption": "Each sub-category takes a color from its parent's family: blues and a teal under Defense, purples and pinks under Offense, greens under Rebounding."
+        "alt": "Lista kategorija u prozoru Podešavanja. Čovek na čoveka, Presing i Zonska odbrana uvučeni ispod Odbrane plavom bojom, zatim Napad u boji šljive sa Kontranapadom, Izolacijom, Pik i rolom i Igrom leđima, pa Skokovi zelenom sa Skokom u odbrani i Skokom u napadu.",
+        "caption": "Svaka potkategorija uzima boju iz porodice svog roditelja: plave i tirkizna pod Odbranom, ljubičaste i roze pod Napadom, zelene pod Skokovima."
       }
     },
     "share": {
-      "heading": "Hand it to players in a form they'll open",
-      "body": "Export the folders and drop them wherever your team already is, like a shared drive, a group chat, or a stick for the film room. A handful of short, labeled clips is easy to open and quick to watch, which is most of what gets players to look at them at all. The clips are plain video, so there's nothing for them to install and no login to deal with."
+      "heading": "Dajte igračima nešto što će otvoriti",
+      "body": "Izvezite fascikle i ostavite ih tamo gde je vaša ekipa već prisutna, na zajedničkom disku, u grupnom četu ili na flešu za salu za analizu. Nekoliko kratkih klipova sa nazivima lako se otvara i brzo gleda, a to je najveći deo onoga što igrače uopšte navede da ih pogledaju. Klipovi su obični video snimci, pa nema šta da se instalira i nema prijave."
     },
     "assistants": {
-      "heading": "Split the work with your assistants",
-      "body": "If an assistant scouts the next opponent, or you each take a half of the same game, use Share project in the clip library. It writes one folder with the project, every clip and, if you tick the box, the game videos. Pass it over on a shared drive or a stick, and they open it with Open shared project. When the folder comes back, the app lists what's new, changed or deleted before anything is applied. Where you both edited the same clip, you pick which version to keep."
+      "heading": "Podelite posao sa pomoćnicima",
+      "body": "Ako pomoćnik skautira sledećeg protivnika, ili svako od vas uzme po poluvreme iste utakmice, koristite Podeli projekat u biblioteci klipova. On pravi jednu fasciklu sa projektom, svim klipovima i, ako označite polje, snimcima utakmice. Predajte je preko zajedničkog diska ili fleša, a oni je otvaraju sa Otvori deljeni projekat. Kada se fascikla vrati, aplikacija pokazuje šta je novo, izmenjeno ili obrisano pre nego što se bilo šta primeni. Gde ste oboje menjali isti klip, birate koju verziju zadržavate."
     },
     "reels": {
-      "heading": "Keep individual reels for development",
-      "body": "Tag clips by player as well as by theme, and you can give each kid a short reel of just their own possessions, the good reads and the couple of things to clean up. It's the same library viewed a different way, and it's where a lot of the individual development work happens."
+      "heading": "Pravite pojedinačne snimke za razvoj igrača",
+      "body": "Označavajte klipove po igraču, a ne samo po temi, i svakom detetu možete dati kratak snimak samo njegovih napada, dobrih čitanja i par stvari za ispravku. To je ista biblioteka gledana na drugi način, i tu se odvija veliki deo individualnog rada na razvoju."
     },
     "cta": {
-      "heading": "Free for any program",
-      "body": "There's no subscription and no per-seat pricing. Put it on the staff laptop and start clipping. Windows, macOS, and Linux."
+      "heading": "Besplatno za svaki klub",
+      "body": "Nema pretplate ni cene po korisniku. Instalirajte ga na laptop stručnog štaba i počnite da isecate. Windows, macOS i Linux."
     }
   },
   "scouting": {
     "meta": {
-      "title": "Scouting Opponents From Game Film",
-      "fullTitle": "Scouting Opponents From Game Film | Basketball Video Analyzer",
-      "description": "Turn an opponent's game tape into a scouting report: clip their sets, tag tendencies, and export a folder your staff and players can study before tip-off."
+      "title": "Skauting protivnika sa snimka utakmice",
+      "fullTitle": "Skauting protivnika sa snimka | Basketball Video Analyzer",
+      "description": "Pretvorite snimak protivnika u skauting izveštaj: isecite njihove akcije, označite navike i izvezite fasciklu koju štab i igrači mogu da prouče pre utakmice."
     },
     "schema": {
-      "headline": "Scouting opponents from game film",
-      "description": "How to build a basketball scouting report from an opponent's game tape: set up categories, clip tendencies across multiple games, and export a scout folder for your staff.",
-      "breadcrumb": "Scouting opponents from film"
+      "headline": "Skauting protivnika sa snimka utakmice",
+      "description": "Kako napraviti košarkaški skauting izveštaj sa snimka protivnika: napravite kategorije, isecite navike kroz više utakmica i izvezite skauting fasciklu za stručni štab.",
+      "breadcrumb": "Skauting protivnika sa snimka"
     },
-    "h1": "Scout an opponent from their own film",
-    "intro": "A scout is easier for a team to take in when you can show it. \"They run a lot of horns\" means more once they've watched five possessions of it. You can put that together straight from an opponent's game tape.",
+    "h1": "Skautirajte protivnika sa njegovog snimka",
+    "intro": "Ekipa lakše usvaja skauting kada ga možete pokazati. „Igraju mnogo horns“ znači više kada su odgledali pet takvih napada. To možete da sastavite direktno sa snimka protivnika.",
     "categories": {
-      "heading": "Set up the categories first",
-      "body": "Before you watch, turn the questions you need answered into categories: their go-to sets, after-timeout plays, out-of-bounds plays, how they break a press, what they do on the last shot of a quarter. Once those exist, watching the tape is mostly dropping each possession into the right one."
+      "heading": "Prvo napravite kategorije",
+      "body": "Pre gledanja, pretvorite pitanja na koja vam treba odgovor u kategorije: njihove omiljene akcije, akcije posle tajm-auta, ubacivanja iz auta, kako probijaju presing, šta rade u poslednjem napadu četvrtine. Kada one postoje, gledanje snimka je uglavnom raspoređivanje svakog napada u pravu kategoriju."
     },
     "tendencies": {
-      "heading": "Clip their tendencies",
-      "body": "A lot of what's useful is in the things they repeat. Tag their best scorer's go-to move, which way a particular guard drives, who they go after in switches, when they crash the offensive glass and when they get back. A single clip doesn't show much, but once you've tagged ten possessions of the same tendency you have something concrete to plan around.",
+      "heading": "Isecite njihove navike",
+      "body": "Mnogo toga korisnog je u onome što ponavljaju. Označite omiljeni potez njihovog najboljeg strelca, na koju stranu određeni bek prodire, koga napadaju posle preuzimanja, kada idu u napadački skok, a kada se vraćaju. Jedan klip ne pokazuje mnogo, ali kada označite deset napada sa istom navikom, imate nešto konkretno za plan.",
       "shot": {
-        "alt": "The clip library beside the video, listing the 10 clips from SIMECQ vs Lobos with each one's category, such as Defense › Press, Offense › Post Up, Transition and Turnovers, plus its length and status.",
-        "caption": "Ten clips from one game, each filed under a category. Clip two more games into the same categories and you'll see which plays are a habit."
+        "alt": "Biblioteka klipova pored snimka, sa 10 klipova iz utakmice SIMECQ vs Lobos, svaki sa kategorijom, kao što su Odbrana › Presing, Napad › Igra leđima, Tranzicija i Izgubljene lopte, uz trajanje i status.",
+        "caption": "Deset klipova iz jedne utakmice, svaki u nekoj kategoriji. Isecite još dve utakmice u iste kategorije i videćete koje akcije su navika."
       }
     },
     "games": {
-      "heading": "Pull from more than one game",
-      "body": "One game can be misleading. A team gets hot, or a set works once and you never see it again. If you can get two or three of their games, clip all of them into the same categories. The tendencies that show up across every game are the ones worth preparing for.",
-      "stats": "Film shows how they play. Numbers show how often. If you keep stats on your games, {link}, from the same developer, tracks box scores and shot charts from the bench, and its shot chart is a quick check on what the clips suggest.",
+      "heading": "Uzimajte iz više od jedne utakmice",
+      "body": "Jedna utakmica može da zavara. Ekipa se zagreje, ili akcija uspe jednom i više je nikada ne vidite. Ako možete da nabavite dve ili tri njihove utakmice, isecite ih sve u iste kategorije. Navike koje se pojavljuju na svakoj utakmici su one za koje vredi da se pripremite.",
+      "stats": "Snimak pokazuje kako igraju. Brojke pokazuju koliko često. Ako vodite statistiku svojih utakmica, {link}, od istog autora, beleži zapisnik i mapu šuteva sa klupe, a njegova mapa šuteva je brza provera onoga što klipovi nagoveštavaju.",
       "statsLink": "Basketball Stats App"
     },
     "export": {
-      "heading": "Export a scout folder for the staff",
-      "body": "Export the categories as folders and you have a scouting package you can share: \"Horns\", \"Their press\", \"ATOs\", ready to walk through with the staff or show players the day before. It pairs with a written report, since the clips back up what you wrote. Everything stays on your machine, so you're not uploading an opponent's film anywhere."
+      "heading": "Izvezite skauting fasciklu za štab",
+      "body": "Izvezite kategorije kao fascikle i imate skauting paket koji možete da podelite: „Horns“, „Njihov presing“, „Posle tajm-auta“, spremno da ga prođete sa štabom ili pokažete igračima dan ranije. Ide uz pisani izveštaj, jer klipovi potkrepljuju ono što ste napisali. Sve ostaje na vašem računaru, pa nigde ne otpremate snimak protivnika."
     },
     "cta": {
-      "heading": "Build your next scout",
-      "body": "Free and open source, on Windows, macOS, and Linux. No account, and no limit on how much you clip."
+      "heading": "Napravite sledeći skauting",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu. Bez naloga i bez ograničenja koliko isecate."
     }
   },
   "shotChart": {
     "meta": {
-      "title": "Shot Charts From Game Film",
-      "fullTitle": "How to Make a Basketball Shot Chart From Game Film | Free",
-      "description": "Make a shot chart from your own game video: mark each shot's spot on a half court as you clip it, then filter the chart by player, quarter or play type. Free."
+      "title": "Mapa šuteva sa snimka utakmice",
+      "fullTitle": "Kako napraviti košarkašku mapu šuteva sa snimka | Besplatno",
+      "description": "Napravite mapu šuteva sa svog snimka utakmice: označite mesto svakog šuta na polovini terena dok ga isecate, pa filtrirajte po igraču, četvrtini ili akciji."
     },
     "schema": {
-      "breadcrumb": "Shot charts from game film"
+      "breadcrumb": "Mapa šuteva sa snimka utakmice"
     },
-    "h1": "Shot charts from game film",
-    "intro": "A shot chart answers questions a box score can't. Where does their best scorer shoot from when the game is close? Does your team stop attacking the paint in the fourth quarter? If you already cut your game film into clips, the chart is a few extra clicks per shot.",
+    "h1": "Mapa šuteva sa snimka utakmice",
+    "intro": "Mapa šuteva odgovara na pitanja na koja zapisnik ne može. Odakle šutira njihov najbolji strelac kada je utakmica neizvesna? Da li vaša ekipa prestaje da napada reket u četvrtoj četvrtini? Ako već sečete snimke utakmica na klipove, mapa je samo par klikova više po šutu.",
     "mark": {
-      "heading": "Mark the spot as you clip",
-      "body": "In Basketball Video Analyzer you mark the start and end of a play with Z and M, then save it with its categories and players. The same form has an optional shot location: a half court where you click the spot the shot came from. Doing it while the play is still on screen is the quick way. Going back through a game later to place shots takes much longer.",
-      "body2": "Tag the shots the way you want to read them later. A category for the play type (pick and roll, post up, transition) and the shooter as the player is enough for most scouting questions."
+      "heading": "Označite mesto dok isecate",
+      "body": "U Basketball Video Analyzeru označavate početak i kraj akcije sa Z i M, pa je čuvate sa kategorijama i igračima. Isti formular ima opcionu lokaciju šuta: polovinu terena na kojoj kliknete mesto odakle je šut upućen. Najbrže je to uraditi dok je akcija još na ekranu. Naknadno prolaženje kroz utakmicu radi postavljanja šuteva traje mnogo duže.",
+      "body2": "Označite šuteve onako kako ćete ih kasnije čitati. Kategorija za vrstu akcije (pik i rol, igra leđima, tranzicija) i šuter kao igrač dovoljni su za većinu skauting pitanja."
     },
     "read": {
-      "heading": "Read the chart",
-      "body": "Open Stats and switch to the Court map tab. That is the shot chart. Every clip with a location is a dot on the court, coloured by its first category, and hovering a dot shows the clip's title. Three filters narrow it down: player, quarter and category. One player in the fourth quarter, or only the pick and roll, is one change in a dropdown. Clips without a location are counted under the chart, so you know what it leaves out.",
-      "body2": "Click a dot and its clip plays right there in Stats, on a loop. You can slow it to half speed, step to the previous or next clip in the same category, or open it in the main video to see what happened around it."
+      "heading": "Čitajte mapu",
+      "body": "Otvorite Statistiku i pređite na karticu Mapa terena. To je mapa šuteva. Svaki klip sa lokacijom je tačka na terenu, obojena prema prvoj kategoriji, a kada pređete mišem preko tačke vidite naslov klipa. Tri filtera je sužavaju: igrač, četvrtina i kategorija. Jedan igrač u četvrtoj četvrtini, ili samo pik i rol, je jedna promena u padajućem meniju. Klipovi bez lokacije se broje ispod mape, pa znate šta je izostavljeno.",
+      "body2": "Kliknite tačku i njen klip se pušta odmah tu u Statistici, u petlji. Možete da ga usporite na pola brzine, pređete na prethodni ili sledeći klip u istoj kategoriji, ili ga otvorite u glavnom videu da vidite šta se dešavalo oko njega."
     },
     "games": {
-      "heading": "Across more than one game",
-      "body": "A chart from one game is a handful of dots. For an opponent, chart two or three of their games with the same categories, and there are enough shots to see where they like to shoot from. The {link} covers setting up categories you can reuse from game to game.",
-      "scoutingLink": "scouting guide"
+      "heading": "Kroz više od jedne utakmice",
+      "body": "Mapa iz jedne utakmice je šaka tačaka. Za protivnika, napravite mapu dve ili tri njegove utakmice sa istim kategorijama i biće dovoljno šuteva da vidite odakle voli da šutira. {link} objašnjava kako da napravite kategorije koje možete ponovo da koristite od utakmice do utakmice.",
+      "scoutingLink": "Vodič za skauting"
     },
     "faq": [
       {
-        "q": "How do I make a shot chart from game video?",
-        "a": "In Basketball Video Analyzer, cut each shot as a clip and click where it came from on the half court in the clip form. The Court map tab in Stats then draws every located clip as a dot, coloured by category."
+        "q": "Kako da napravim mapu šuteva sa video snimka utakmice?",
+        "a": "U Basketball Video Analyzeru isecite svaki šut kao klip i u formularu klipa kliknite odakle je upućen na polovini terena. Kartica Mapa terena u Statistici zatim crta svaki klip sa lokacijom kao tačku, obojenu prema kategoriji."
       },
       {
-        "q": "Can I filter a shot chart by player or quarter?",
-        "a": "Yes. The shot chart has player, quarter and category filters."
+        "q": "Mogu li da filtriram mapu šuteva po igraču ili četvrtini?",
+        "a": "Da. Mapa šuteva ima filtere za igrača, četvrtinu i kategoriju."
       },
       {
-        "q": "Can I watch the clip behind a dot?",
-        "a": "Yes. Click a dot on the court map and that clip plays in the Stats window, on a loop. Prev and next step through the other clips in its category, and Open in main video jumps the film to it."
+        "q": "Mogu li da pogledam klip iza tačke?",
+        "a": "Da. Kliknite tačku na mapi terena i taj klip se pušta u prozoru Statistika, u petlji. Prethodni i sledeći prolaze kroz ostale klipove u njegovoj kategoriji, a Otvori u glavnom videu premotava snimak na njega."
       },
       {
-        "q": "Is it free?",
-        "a": "Yes. Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux without uploading your film."
+        "q": "Da li je besplatno?",
+        "a": "Da. Basketball Video Analyzer je besplatan i otvorenog koda, i radi na Windowsu, macOS-u i Linuxu bez otpremanja vaših snimaka."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux. Your film stays on your computer."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu. Vaši snimci ostaju na vašem računaru."
     }
   },
   "freeAlternative": {
     "meta": {
-      "title": "Free Basketball Video Breakdown Software",
-      "fullTitle": "Free Basketball Video Breakdown Software | An Honest Hudl Alternative",
-      "description": "Free, open-source basketball video breakdown software. Cut, tag, and export clips from your own game film. An honest comparison with Hudl, Premiere, and VLC."
+      "title": "Besplatan softver za analizu košarkaških snimaka",
+      "fullTitle": "Besplatna analiza košarkaških snimaka | Iskrena alternativa za Hudl",
+      "description": "Besplatan softver otvorenog koda za analizu košarkaških snimaka. Isecite, označite i izvezite klipove. Iskreno poređenje sa Hudl, Premiere i VLC."
     },
     "schema": {
-      "breadcrumb": "Basketball video breakdown software"
+      "breadcrumb": "Softver za analizu košarkaških snimaka"
     },
-    "heading": "Free basketball video breakdown software",
-    "intro": "This isn't a Hudl replacement, and I won't pretend it is. Hudl is a whole platform. But plenty of coaches pay for that platform and only ever use it to cut clips out of their own film and share them. If that's most of what you do, this covers it for free.",
+    "heading": "Besplatan softver za analizu košarkaških snimaka",
+    "intro": "Ovo nije zamena za Hudl, i neću se pretvarati da jeste. Hudl je cela platforma. Ali mnogi treneri plaćaju tu platformu i koriste je samo da iseku klipove sa svojih snimaka i podele ih. Ako je to najveći deo onoga što radite, ovo to pokriva besplatno.",
     "notHudl": {
-      "heading": "What Hudl does that this doesn't",
-      "body": "It's worth being clear about what you'd be giving up. Hudl hosts your video in the cloud, captures live games, syncs box-score stats to the film, runs a sharing platform with player accounts and messaging, and supports a whole athletic department. Those are real features. If you need them, pay for them. This tool doesn't try to do any of it."
+      "heading": "Šta Hudl radi, a ovo ne",
+      "body": "Vredi biti jasan oko toga čega biste se odrekli. Hudl čuva vaše snimke u oblaku, snima utakmice uživo, sinhronizuje statistiku iz zapisnika sa snimkom, vodi platformu za deljenje sa nalozima igrača i porukama, i podržava ceo sportski klub. To su prave funkcije. Ako vam trebaju, platite ih. Ovaj alat ne pokušava da radi ništa od toga."
     },
     "does": {
-      "heading": "What this does",
-      "body": "It does the breakdown loop and not much else. You load your own game file, mark clips with keyboard shortcuts, tag them into categories, and export the folders. It runs on your computer, the film never leaves it, there's no account, and it's free and open source."
+      "heading": "Šta ovo radi",
+      "body": "Radi krug analize i ne mnogo više. Učitate svoju datoteku utakmice, označite klipove prečicama na tastaturi, rasporedite ih u kategorije i izvezete fascikle. Radi na vašem računaru, snimak ga nikada ne napušta, nema naloga, i besplatan je i otvorenog koda."
     },
     "shot": {
-      "alt": "The Select Project window listing three recent projects, each with its mp4 filename, a note the coach typed, and the dates it was created and last opened.",
-      "caption": "Three projects, three mp4s, all on one laptop. Uninstall the app and the video files are still where you put them."
+      "alt": "Prozor Izaberi projekat sa tri skorašnja projekta, svaki sa imenom mp4 datoteke, beleškom koju je trener upisao i datumima kada je napravljen i poslednji put otvoren.",
+      "caption": "Tri projekta, tri mp4 datoteke, sve na jednom laptopu. Deinstalirajte aplikaciju i video datoteke su i dalje tamo gde ste ih ostavili."
     },
     "compare": {
       "head": [
-        "This tool",
+        "Ovaj alat",
         "Hudl",
         "Premiere / VLC"
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "Paid subscription",
-          "Paid / free"
+          "Cena",
+          "Besplatno",
+          "Plaćena pretplata",
+          "Plaćeno / besplatno"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Sečenje i označavanje klipova po kategorijama",
+          "Da",
+          "Da",
+          "Ručno"
         ],
         [
-          "Export organized folders",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Izvoz organizovanih fascikli",
+          "Da",
+          "Da",
+          "Ručno"
         ],
         [
-          "Cloud hosting & sharing platform",
-          "No",
-          "Yes",
-          "No"
+          "Čuvanje u oblaku i platforma za deljenje",
+          "Ne",
+          "Da",
+          "Ne"
         ],
         [
-          "Live capture & synced stats",
-          "No",
-          "Yes",
-          "No"
+          "Snimanje uživo i sinhronizovana statistika",
+          "Ne",
+          "Da",
+          "Ne"
         ],
         [
-          "Works offline, film stays local",
-          "Yes",
-          "No",
-          "Yes"
+          "Radi bez interneta, snimak ostaje lokalno",
+          "Da",
+          "Ne",
+          "Da"
         ]
       ]
     },
     "byHand": {
-      "heading": "Compared to doing it by hand",
-      "body": "Most coaches who'd use this aren't choosing between it and Premiere. They're choosing between it and doing the whole thing by hand in VLC, scrubbing to each play and renaming files. You can break a game down that way. You just lose the tagging and the category export, and most of your time goes to managing files. That's the part this is meant to take off your plate."
+      "heading": "U poređenju sa ručnim radom",
+      "body": "Većina trenera koji bi ovo koristili ne bira između ovoga i Premierea. Biraju između ovoga i ručnog rada u VLC-u, premotavanja do svake akcije i preimenovanja datoteka. Utakmicu možete analizirati i tako. Samo gubite označavanje i izvoz po kategorijama, a najveći deo vremena odlazi na sređivanje datoteka. Upravo taj deo ovaj alat treba da skine sa vas."
     },
     "freeOptions": {
-      "heading": "The free options side by side",
-      "body": "If the budget is zero, these are the real choices. Kinovea is the best free tool for studying one movement closely, and LongoMatch's free plan is enough to try their tagging on a single game. For breaking down whole games week after week, this is the one built for it.",
+      "heading": "Besplatne opcije jedna pored druge",
+      "body": "Ako je budžet nula, ovo su pravi izbori. Kinovea je najbolji besplatni alat za detaljno proučavanje jednog pokreta, a besplatni LongoMatch plan je dovoljan da probate njihovo označavanje na jednoj utakmici. Za analizu celih utakmica iz nedelje u nedelju, ovaj je napravljen baš za to.",
       "head": [
-        "Tool",
-        "Cost",
-        "Runs on",
-        "Best at"
+        "Alat",
+        "Cena",
+        "Radi na",
+        "Najbolji za"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free, no limits",
-          "Windows, macOS (Apple Silicon and Intel), Linux",
-          "Cutting and tagging game film"
+          "Besplatno, bez ograničenja",
+          "Windows, macOS (Apple Silicon i Intel), Linux",
+          "Sečenje i označavanje snimaka utakmica"
         ],
         [
           "Kinovea",
-          "Free, no limits",
+          "Besplatno, bez ograničenja",
           "Windows",
-          "Slow motion, side-by-side, measuring technique"
+          "Usporeni snimak, poređenje uporedo, merenje tehnike"
         ],
         [
           "LongoMatch Basic",
-          "Free: 1 project, 50 events per project",
+          "Besplatno: 1 projekat, 50 događaja po projektu",
           "Windows, macOS",
-          "Tagging with a button dashboard; paid plans from €50 a year"
+          "Označavanje preko table sa dugmadima; plaćeni planovi od 50 € godišnje"
         ],
         [
-          "VLC by hand",
-          "Free",
-          "Everywhere",
-          "Watching and trimming, no tagging"
+          "VLC ručno",
+          "Besplatno",
+          "Svuda",
+          "Gledanje i skraćivanje, bez označavanja"
         ]
       ],
-      "checked": "Checked on kinovea.org and longomatch.com on 16 November 2026."
+      "checked": "Provereno na kinovea.org i longomatch.com 16. novembra 2026."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source, with no subscription, no per-seat pricing, and no paid tier. You download it and use it."
+        "q": "Da li je Basketball Video Analyzer zaista besplatan?",
+        "a": "Da. Besplatan je i otvorenog koda, bez pretplate, bez cene po korisniku i bez plaćene verzije. Preuzmete ga i koristite."
       },
       {
-        "q": "Does it replace Hudl?",
-        "a": "No. Hudl is a full platform with cloud hosting, live capture, synced stats, and team management. This tool only does the film-breakdown loop: cut, tag, and export clips from your own game file. If that's all you use Hudl for, it can replace that part for free."
+        "q": "Da li zamenjuje Hudl?",
+        "a": "Ne. Hudl je cela platforma sa čuvanjem u oblaku, snimanjem uživo, sinhronizovanom statistikom i upravljanjem ekipom. Ovaj alat radi samo krug analize snimka: sečenje, označavanje i izvoz klipova iz vaše datoteke utakmice. Ako Hudl koristite samo za to, ovo može besplatno da zameni taj deo."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. It runs on your computer and your video files never leave it. There's no account and no cloud."
+        "q": "Da li se moj snimak utakmice negde otprema?",
+        "a": "Ne. Radi na vašem računaru i vaše video datoteke ga nikada ne napuštaju. Nema naloga i nema oblaka."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu. Vredi ga preuzeti da vidite da li pokriva ono što vam treba."
     }
   },
   "hudlAlternatives": {
     "meta": {
-      "title": "Hudl Alternatives for Basketball",
-      "fullTitle": "Hudl Alternatives for Basketball Coaches | Free and Paid Options",
-      "description": "An honest roundup of Hudl alternatives for basketball film breakdown, from free open-source tools to paid analysis suites, and who each one actually fits."
+      "title": "Alternative za Hudl u košarci",
+      "fullTitle": "Alternative za Hudl za košarkaške trenere | Besplatne i plaćene",
+      "description": "Iskren pregled alternativa za Hudl za analizu košarkaških snimaka, od besplatnih alata otvorenog koda do plaćenih paketa, i kome koji zaista odgovara."
     },
     "schema": {
-      "breadcrumb": "Hudl alternatives"
+      "breadcrumb": "Alternative za Hudl"
     },
-    "heading": "Hudl alternatives for basketball",
-    "intro": "Hudl is a full platform, and for a lot of programs it's the right answer. But plenty of coaches pay for it and only ever use it to cut and share clips from their own film. If that's you, or the budget isn't there, here are the tools worth knowing about, and who each one fits.",
+    "heading": "Alternative za Hudl u košarci",
+    "intro": "Hudl je cela platforma, i za mnoge klubove je to pravi odgovor. Ali mnogi treneri ga plaćaju i koriste samo da iseku i podele klipove sa svojih snimaka. Ako je to vaš slučaj, ili budžeta nema, evo alata koje vredi znati, i kome koji odgovara.",
     "bva": {
       "heading": "Basketball Video Analyzer",
-      "body": "Full disclosure first: this is the tool this site is built around, so take the pitch with that in mind. It's free and open source, runs on Windows, macOS, and Linux, and does the film-breakdown loop: load your game file, mark clips with keyboard shortcuts, tag them by category and player, draw on the film, and export organized folders. It also charts shots and shows basic stats. The film never leaves your computer. What it doesn't do is host video in the cloud, capture live games, or run a team-sharing platform. For more on where it stands against Hudl specifically, see the {link} write-up.",
-      "link": "free alternative to Hudl"
+      "body": "Prvo da budem otvoren: ovaj sajt je napravljen oko ovog alata, pa to imajte na umu dok čitate. Besplatan je i otvorenog koda, radi na Windowsu, macOS-u i Linuxu i radi krug analize snimka: učitate datoteku utakmice, označite klipove prečicama na tastaturi, rasporedite ih po kategoriji i igraču, crtate po snimku i izvezete organizovane fascikle. Pravi i mapu šuteva i prikazuje osnovnu statistiku. Snimak nikada ne napušta vaš računar. Ono što ne radi je čuvanje snimaka u oblaku, snimanje utakmica uživo ili platforma za deljenje u ekipi. Za više o tome kako stoji u odnosu na sam Hudl, pogledajte tekst {link}.",
+      "link": "besplatna alternativa za Hudl"
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips export as ordinary video files in ordinary folders, one folder per category."
+      "alt": "Biblioteka klipova pored snimka u prikazu tabele, sa deset klipova, svaki sa kategorijom, trajanjem i statusom Zadrži, Pregled ili Odbaci, ispod dugmadi Izvezi klipove, Otvori fasciklu klipova i Podeli projekat.",
+      "caption": "Klipovi se izvoze kao obične video datoteke u običnim fasciklama, po jedna fascikla za svaku kategoriju."
     },
     "kinovea": {
       "heading": "Kinovea",
-      "body": "Free and open source, Windows only. Kinovea is a general sports video tool built for motion study: frame-by-frame review, drawing, angle and distance measurement. It has no basketball-specific tagging or clip organization, so it fits technique and biomechanics work more than possession-by-possession breakdown."
+      "body": "Besplatan i otvorenog koda, samo za Windows. Kinovea je opšti alat za sportski video napravljen za proučavanje pokreta: pregled kadar po kadar, crtanje, merenje uglova i rastojanja. Nema označavanje specifično za košarku ni organizaciju klipova, pa više odgovara radu na tehnici i biomehanici nego analizi napad po napad."
     },
     "longomatch": {
       "heading": "LongoMatch",
-      "body": "A general sports-tagging tool with open-source roots. It uses a customizable button dashboard for coding events during or after a game, which works for basketball. The free Basic plan allows one project with 50 events, and paid plans start at €50 a year (checked on longomatch.com, 16 November 2026). It runs on Windows and macOS."
+      "body": "Opšti alat za označavanje u sportu sa korenima u otvorenom kodu. Koristi prilagodljivu tablu sa dugmadima za beleženje događaja tokom ili posle utakmice, što radi i za košarku. Besplatni Basic plan dozvoljava jedan projekat sa 50 događaja, a plaćeni planovi počinju od 50 € godišnje (provereno na longomatch.com, 16. novembra 2026). Radi na Windowsu i macOS-u."
     },
     "nacsport": {
       "heading": "Nacsport",
-      "body": "A paid, professional performance-analysis suite used across many sports. It's deep and well-regarded, with tiered plans aimed at serious analysts. If you're doing analysis as a real part of the job and want a mature paid tool short of Hudl's full platform, it's a common pick. Pricing is tiered; check their site for current numbers."
+      "body": "Plaćeni profesionalni paket za analizu performansi koji se koristi u mnogim sportovima. Detaljan je i cenjen, sa stepenovanim planovima namenjenim ozbiljnim analitičarima. Ako je analiza stvarni deo vašeg posla i želite zreo plaćeni alat koji nije cela Hudl platforma, čest je izbor. Cene su stepenovane; aktuelne brojke proverite na njihovom sajtu."
     },
     "vlc": {
-      "heading": "Doing it by hand in VLC",
-      "body": "Free, and the baseline most coaches actually compare against. You can scrub through a game in VLC, note timestamps, and trim clips by hand. It works. You just lose the tagging, the category export, and most of an evening to managing files. That file-shuffling is the part a dedicated tool takes off your plate."
+      "heading": "Ručni rad u VLC-u",
+      "body": "Besplatno, i to je osnova sa kojom se većina trenera zapravo poredi. U VLC-u možete da premotavate utakmicu, beležite vremena i ručno skraćujete klipove. Radi. Samo gubite označavanje, izvoz po kategorijama i veći deo večeri na sređivanje datoteka. To premeštanje datoteka je deo koji namenski alat skida sa vas."
     },
     "table": {
       "head": [
-        "Tool",
-        "Price",
-        "Basketball tagging",
-        "Platform"
+        "Alat",
+        "Cena",
+        "Košarkaško označavanje",
+        "Platforma"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free",
-          "Yes",
+          "Besplatno",
+          "Da",
           "Win, macOS, Linux"
         ],
         [
           "Kinovea",
-          "Free",
-          "No (motion study)",
+          "Besplatno",
+          "Ne (proučavanje pokreta)",
           "Windows"
         ],
         [
           "LongoMatch",
-          "Free Basic plan; paid from €50/yr",
-          "Yes (generic)",
+          "Besplatan Basic plan; plaćeno od 50 €/god.",
+          "Da (opšte)",
           "Windows, macOS"
         ],
         [
           "Nacsport",
-          "Paid, tiered",
-          "Yes (generic)",
+          "Plaćeno, stepenovano",
+          "Da (opšte)",
           "Windows"
         ],
         [
-          "VLC (by hand)",
-          "Free",
-          "No",
+          "VLC (ručno)",
+          "Besplatno",
+          "Ne",
           "Win, macOS, Linux"
         ]
       ],
-      "note": "Kinovea and LongoMatch details checked on their own sites on 16 November 2026; Nacsport in July 2026. Pricing and platform support for the paid tools change, so confirm the current state on each tool's own site before you commit."
+      "note": "Podaci o Kinovei i LongoMatchu provereni su na njihovim sajtovima 16. novembra 2026, a o Nacsportu u julu 2026. Cene i podržane platforme plaćenih alata se menjaju, pa pre odluke proverite aktuelno stanje na sajtu svakog alata."
     },
     "cost": {
-      "heading": "What Hudl costs for basketball",
-      "body": "Hudl publishes its prices for US club basketball, per team, per year: Bronze is $400, Silver $1,000 and Gold $1,600. The plans differ mostly in video storage (50, 100 and 200 hours), and Hudl Assist, where Hudl tags the games for you, is an add-on on all three. A whole-club package has no listed price. High school programs buy per program rather than per team, from $1,500 a year for Silver+ to $4,000 for Platinum+, and that covers every sport.",
-      "source": "Prices in USD from Hudl's {club} and {highSchool} pages, checked 16 November 2026. Prices for clubs outside the US are not listed there.",
-      "clubLink": "club basketball pricing",
-      "highSchoolLink": "high school pricing"
+      "heading": "Koliko Hudl košta za košarku",
+      "body": "Hudl objavljuje cene za klupsku košarku u SAD, po ekipi, godišnje: Bronze je $400, Silver $1,000 i Gold $1,600. Planovi se razlikuju uglavnom po prostoru za snimke (50, 100 i 200 sati), a Hudl Assist, gde Hudl označava utakmice umesto vas, je dodatak na sva tri. Paket za ceo klub nema navedenu cenu. Srednje škole kupuju po programu, a ne po ekipi, od $1,500 godišnje za Silver+ do $4,000 za Platinum+, i to pokriva sve sportove.",
+      "source": "Cene u USD sa Hudlovih stranica {club} i {highSchool}, provereno 16. novembra 2026. Cene za klubove van SAD tamo nisu navedene.",
+      "clubLink": "cene za klupsku košarku",
+      "highSchoolLink": "cene za srednje škole"
     },
     "stillHudl": {
-      "heading": "When Hudl is still the answer",
-      "body": "None of these replace Hudl if what you need is the platform: cloud hosting so your whole team can watch from anywhere, live capture, synced stats, recruiting exposure, and league-wide film exchange. Programs that rely on those should pay for Hudl. The tools above are for coaches whose real need is cutting, tagging, and sharing clips from their own film."
+      "heading": "Kada je Hudl i dalje pravi izbor",
+      "body": "Nijedan od ovih alata ne zamenjuje Hudl ako vam treba platforma: čuvanje u oblaku da cela ekipa gleda odakle god, snimanje uživo, sinhronizovana statistika, vidljivost za skaute koledža i razmena snimaka u ligi. Klubovi koji se na to oslanjaju treba da plate Hudl. Alati iznad su za trenere kojima zapravo treba sečenje, označavanje i deljenje klipova sa sopstvenih snimaka."
     },
     "faq": [
       {
-        "q": "Is there a free alternative to Hudl for basketball?",
-        "a": "Yes. Basketball Video Analyzer is free and open source and does the film-breakdown loop: cut, tag, draw on, and export clips from your own game film. Kinovea and VLC are also free, though neither does basketball-specific tagging."
+        "q": "Postoji li besplatna alternativa za Hudl u košarci?",
+        "a": "Da. Basketball Video Analyzer je besplatan i otvorenog koda i radi krug analize snimka: sečenje, označavanje, crtanje i izvoz klipova sa vašeg snimka utakmice. Kinovea i VLC su takođe besplatni, ali nijedan nema označavanje specifično za košarku."
       },
       {
-        "q": "How much does Hudl cost for basketball?",
-        "a": "For US club basketball, Hudl lists Bronze at $400, Silver at $1,000 and Gold at $1,600, per team, per year (checked on hudl.com on 16 November 2026). High school programs pay per program, from $1,500 to $4,000 a year. Basketball Video Analyzer is free."
+        "q": "Koliko Hudl košta za košarku?",
+        "a": "Za klupsku košarku u SAD, Hudl navodi Bronze za $400, Silver za $1,000 i Gold za $1,600, po ekipi, godišnje (provereno na hudl.com 16. novembra 2026). Srednje škole plaćaju po programu, od $1,500 do $4,000 godišnje. Basketball Video Analyzer je besplatan."
       },
       {
-        "q": "Can these tools replace Hudl completely?",
-        "a": "Not the whole platform. Hudl adds cloud hosting, live capture, synced stats, recruiting, and league film exchange. The alternatives here replace the part where you cut, tag, and share clips from your own film, which for many coaches is all they use Hudl for."
+        "q": "Mogu li ovi alati potpuno da zamene Hudl?",
+        "a": "Ne celu platformu. Hudl dodaje čuvanje u oblaku, snimanje uživo, sinhronizovanu statistiku, regrutovanje i razmenu snimaka u ligi. Ovde navedene alternative zamenjuju deo u kom sečete, označavate i delite klipove sa svojih snimaka, a mnogi treneri Hudl koriste samo za to."
       },
       {
-        "q": "What's the best free option for basketball film breakdown?",
-        "a": "For basketball-specific cutting and tagging, Basketball Video Analyzer. For general motion study, Kinovea. For doing it by hand with no install, VLC."
+        "q": "Koja je najbolja besplatna opcija za analizu košarkaških snimaka?",
+        "a": "Za sečenje i označavanje specifično za košarku, Basketball Video Analyzer. Za opšte proučavanje pokreta, Kinovea. Za ručni rad bez instalacije, VLC."
       }
     ],
     "cta": {
-      "heading": "Try the free one",
-      "body": "Free and open source, on Windows, macOS, and Linux. A quick download to see if it covers your breakdown workflow."
+      "heading": "Probajte besplatni",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu. Brzo preuzimanje da vidite da li pokriva vaš postupak analize."
     }
   },
   "vsInboundStudio": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Inbound Studio",
-      "fullTitle": "Basketball Video Analyzer vs Inbound Studio | Free vs Paid Film Breakdown",
-      "description": "Basketball Video Analyzer, a free open-source desktop tool, compared with Inbound Studio, a paid analysis app: what the subscription buys and who each fits."
+      "title": "Basketball Video Analyzer ili Inbound Studio",
+      "fullTitle": "Basketball Video Analyzer ili Inbound Studio | Besplatno ili plaćeno",
+      "description": "Basketball Video Analyzer, besplatan alat otvorenog koda, u poređenju sa Inbound Studiom, plaćenom aplikacijom: šta pretplata donosi i kome šta odgovara."
     },
     "schema": {
-      "breadcrumb": "vs Inbound Studio"
+      "breadcrumb": "ili Inbound Studio"
     },
-    "heading": "Basketball Video Analyzer vs Inbound Studio",
-    "intro": "These two tools are more alike than most comparisons on this site. Both run on your own computer, both keep your film local, and both are built for cutting and tagging basketball game footage. Inbound Studio is a paid product; this one is free and open source. So the honest question is what the subscription buys you, and whether you need it.",
+    "heading": "Basketball Video Analyzer ili Inbound Studio",
+    "intro": "Ova dva alata su sličnija od većine poređenja na ovom sajtu. Oba rade na vašem računaru, oba čuvaju snimke lokalno i oba su napravljena za sečenje i označavanje snimaka košarkaških utakmica. Inbound Studio je plaćeni proizvod; ovaj je besplatan i otvorenog koda. Zato je iskreno pitanje šta vam pretplata donosi i da li vam to treba.",
     "inbound": {
-      "heading": "What Inbound Studio is",
-      "body": "Inbound Studio is professional-grade basketball analysis software for Mac and Windows, starting at €14.99/month. It runs on your laptop with a local offline database, and its pitch is putting elite scouting tools within reach of ordinary clubs. The workflow centers on a customizable tagging button panel, multiple games per project, and fast clip cutting. For clubs and academies it adds an admin panel, multi-device support, and team license packs. If you run a program and need several coaches tagging across devices under one license, that management layer is a real thing you'd be paying for, and it's worth the money."
+      "heading": "Šta je Inbound Studio",
+      "body": "Inbound Studio je profesionalni softver za košarkašku analizu za Mac i Windows, od 14,99 € mesečno. Radi na vašem laptopu sa lokalnom bazom podataka bez interneta, a obećava da vrhunske skauting alate stavlja na raspolaganje običnim klubovima. Postupak se oslanja na prilagodljivu tablu sa dugmadima za označavanje, više utakmica po projektu i brzo sečenje klipova. Za klubove i akademije dodaje administratorski panel, podršku za više uređaja i timske pakete licenci. Ako vodite klub i treba vam nekoliko trenera koji označavaju na više uređaja pod jednom licencom, taj sloj upravljanja je stvarna stvar koju plaćate, i vredi para."
     },
     "thisTool": {
-      "heading": "What this tool is",
-      "body": "Basketball Video Analyzer does the same core loop for free: load your game file, mark clips with keyboard shortcuts, tag them into categories and by player, and export organized folders. On top of that it draws on the film (arrows, shapes, and text you can burn into exported clips), plays clips back fullscreen in a present mode, charts shots on a court, shows a stats dashboard, and ships in 11 languages. It runs on Windows, macOS, and Linux, the film never leaves your machine, and the source is public under the AGPL."
+      "heading": "Šta je ovaj alat",
+      "body": "Basketball Video Analyzer besplatno radi isti osnovni krug: učitate datoteku utakmice, označite klipove prečicama na tastaturi, rasporedite ih po kategorijama i igračima i izvezete organizovane fascikle. Povrh toga crta po snimku (strelice, oblike i tekst koje možete utisnuti u izvezene klipove), pušta klipove preko celog ekrana u režimu prezentacije, pravi mapu šuteva na terenu, prikazuje tablu sa statistikom i dolazi na 11 jezika. Radi na Windowsu, macOS-u i Linuxu, snimak nikada ne napušta vaš računar, a izvorni kod je javan pod licencom AGPL."
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "You can hide both panels and cut in just this. The 14.99 a month buys the admin panel and the multi-device licenses, not this screen."
+      "alt": "Aplikacija sa sakrivenim bočnim i donjim panelom, tako da ostaju snimak, traka za premotavanje sa oznakom početka, red za reprodukciju sa 36:20 od 1:25:39 i red za označavanje sa Početna tačka 36:02 i Trajanje 0:18 između dugmadi Početna tačka (Z) i Završna tačka (M).",
+      "caption": "Možete da sakrijete oba panela i isecate samo u ovome. Za 14,99 mesečno plaćate administratorski panel i licence za više uređaja, ne ovaj ekran."
     },
     "table": {
       "head": [
@@ -820,415 +820,415 @@
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "From €14.99/month"
+          "Cena",
+          "Besplatno",
+          "Od 14,99 €/mesečno"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes"
+          "Sečenje i označavanje klipova po kategorijama",
+          "Da",
+          "Da"
         ],
         [
-          "Runs on your computer, film stays local",
-          "Yes",
-          "Yes"
+          "Radi na vašem računaru, snimak ostaje lokalno",
+          "Da",
+          "Da"
         ],
         [
-          "Platforms",
+          "Platforme",
           "Windows, macOS, Linux",
           "Windows, macOS"
         ],
         [
-          "Drawing on film (telestration)",
-          "Yes",
-          "Check their feature list"
+          "Crtanje po snimku (telestracija)",
+          "Da",
+          "Proverite njihov spisak funkcija"
         ],
         [
-          "Shot chart & stats",
-          "Yes",
-          "Check their feature list"
+          "Mapa šuteva i statistika",
+          "Da",
+          "Proverite njihov spisak funkcija"
         ],
         [
-          "Club admin panel & multi-device",
-          "No",
-          "Yes"
+          "Klupski administratorski panel i više uređaja",
+          "Ne",
+          "Da"
         ],
         [
-          "Open source",
-          "Yes (AGPL)",
-          "No"
+          "Otvoreni kod",
+          "Da (AGPL)",
+          "Ne"
         ]
       ],
-      "note": "Inbound Studio pricing and features checked July 2026 from their website. A couple of rows say \"check their feature list\" where I couldn't confirm the current state from the outside, and I'd rather say that than guess."
+      "note": "Cene i funkcije Inbound Studija provereni su u julu 2026. na njihovom sajtu. U par redova piše „proverite njihov spisak funkcija“ tamo gde spolja nisam mogao da potvrdim aktuelno stanje, a radije to kažem nego da nagađam."
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you're a coach breaking down your own film, cutting and tagging clips, drawing up plays, and showing them back, this tool covers that and costs nothing. If you're running a club or academy with several coaches who need to tag across devices under managed licenses with an admin panel, that's what Inbound Studio sells, and paying for it is a reasonable call. Try the free one first. If you hit a wall that only the management layer solves, you'll know exactly what you're buying."
+      "heading": "Koji vama odgovara",
+      "body": "Ako ste trener koji analizira svoje snimke, seče i označava klipove, crta akcije i pokazuje ih, ovaj alat to pokriva i ne košta ništa. Ako vodite klub ili akademiju sa nekoliko trenera koji treba da označavaju na više uređaja pod upravljanim licencama sa administratorskim panelom, to prodaje Inbound Studio, i plaćanje je razumna odluka. Prvo probajte besplatni. Ako naiđete na zid koji rešava samo sloj upravljanja, tačno ćete znati šta kupujete."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source under the AGPL, with no subscription and no per-seat pricing. Inbound Studio starts at €14.99/month."
+        "q": "Da li je Basketball Video Analyzer zaista besplatan?",
+        "a": "Da. Besplatan je i otvorenog koda pod licencom AGPL, bez pretplate i bez cene po korisniku. Inbound Studio počinje od 14,99 € mesečno."
       },
       {
-        "q": "Do I need Inbound Studio if I use this?",
-        "a": "Not for the core work. Both cut and tag clips from your own local film. Inbound Studio adds club-oriented management (an admin panel, multi-device support, team licenses) that this free tool doesn't have. If you need that layer, it's worth paying for; if you don't, this covers the breakdown loop for free."
+        "q": "Da li mi treba Inbound Studio ako koristim ovo?",
+        "a": "Ne za osnovni posao. Oba seku i označavaju klipove sa vašeg lokalnog snimka. Inbound Studio dodaje upravljanje namenjeno klubovima (administratorski panel, podršku za više uređaja, timske licence) koje ovaj besplatni alat nema. Ako vam taj sloj treba, vredi ga platiti; ako ne, ovo besplatno pokriva krug analize."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. Both tools run on your computer and keep the film local. There's no account and no cloud with Basketball Video Analyzer."
+        "q": "Da li se moj snimak utakmice negde otprema?",
+        "a": "Ne. Oba alata rade na vašem računaru i čuvaju snimak lokalno. Uz Basketball Video Analyzer nema naloga i nema oblaka."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need before you pay for anything."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu. Vredi ga preuzeti da vidite da li pokriva ono što vam treba pre nego što bilo šta platite."
     }
   },
   "vsKinovea": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Kinovea",
-      "fullTitle": "Basketball Video Analyzer vs Kinovea | Two Free Tools, Two Jobs",
-      "description": "Kinovea and Basketball Video Analyzer are both free and open source. Kinovea measures movement on Windows; this one cuts and tags game film on Windows, Mac and Linux."
+      "title": "Basketball Video Analyzer ili Kinovea",
+      "fullTitle": "Basketball Video Analyzer ili Kinovea | Dva besplatna alata",
+      "description": "Kinovea i Basketball Video Analyzer su besplatni i otvorenog koda. Kinovea meri pokret na Windowsu; ovaj seče i označava snimke na Windowsu, Macu i Linuxu."
     },
     "schema": {
-      "breadcrumb": "vs Kinovea"
+      "breadcrumb": "ili Kinovea"
     },
-    "h1": "Basketball Video Analyzer vs Kinovea",
-    "intro": "Both are free, both are open source, and coaches find both when they search for free video analysis. They answer different questions. Kinovea is for looking closely at one movement: a jump shot, a defensive slide, a landing. This app is for working through a whole game and coming out the other side with clips sorted by what happened.",
+    "h1": "Basketball Video Analyzer ili Kinovea",
+    "intro": "Oba su besplatna, oba su otvorenog koda, i treneri pronađu oba kada traže besplatnu video analizu. Odgovaraju na različita pitanja. Kinovea služi za detaljan pogled na jedan pokret: skok-šut, odbrambeno klizanje, doskok. Ova aplikacija služi za prolazak kroz celu utakmicu, posle kog imate klipove razvrstane po tome šta se desilo.",
     "about": {
-      "heading": "What Kinovea is",
+      "heading": "Šta je Kinovea",
       "body": [
-        "Kinovea is a free, open-source program under the GPL v2 license. Its own description is a set of tools to capture, slow down, compare, annotate, track and measure motion in videos. You can play two videos side by side and sync them on a common moment, measure angles, distances and times by hand or with semi-automatic tracking, draw lines, arrows and shapes on the frame, and export the measurements as CSV. The current version is 2025.2. It runs on Windows 7 to 11, and its download page says it does not run on Apple Silicon Macs, even through Parallels.",
-        "Kinovea's feature list does not mention tagging clips into categories or cutting a game into files. A shooting coach fixing a release point will not miss either: side-by-side comparison and an angle tool are what that job needs."
+        "Kinovea je besplatan program otvorenog koda pod licencom GPL v2. Sama sebe opisuje kao skup alata za snimanje, usporavanje, poređenje, beleženje, praćenje i merenje pokreta u snimcima. Možete da pustite dva snimka jedan pored drugog i sinhronizujete ih na zajednički trenutak, merite uglove, rastojanja i vreme ručno ili poluautomatskim praćenjem, crtate linije, strelice i oblike po kadru, i izvezete merenja kao CSV. Aktuelna verzija je 2025.2. Radi na Windowsu 7 do 11, a na stranici za preuzimanje piše da ne radi na Mac računarima sa Apple Silicon, čak ni preko Parallelsa.",
+        "Spisak funkcija Kinovee ne pominje označavanje klipova u kategorije ni sečenje utakmice na datoteke. Trener šuta koji ispravlja tačku izbačaja neće nedostajati ni jedno ni drugo: poređenje uporedo i alat za uglove su ono što taj posao traži."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Šta je ovaj alat",
       "body": [
-        "Basketball Video Analyzer is built around the game, not the single rep. Load the film, press Z and M to mark the start and end of each play, tag it with categories and players, and export the clips as video files in one folder per category. Each clip can carry a spot on the court, so Stats draws a court map you can click to play each clip, and you can draw on paused video and have the drawing burned into the exported clip. It runs on Windows, macOS and Linux and is open source under the AGPL."
+        "Basketball Video Analyzer je napravljen oko utakmice, a ne jednog ponavljanja. Učitajte snimak, pritisnite Z i M da označite početak i kraj svake akcije, označite je kategorijama i igračima i izvezite klipove kao video datoteke u po jednoj fascikli za svaku kategoriju. Svaki klip može da nosi mesto na terenu, pa Statistika crta mapu terena na kojoj klikom puštate svaki klip, a možete i da crtate po pauziranom snimku i da crtež bude utisnut u izvezeni klip. Radi na Windowsu, macOS-u i Linuxu i otvorenog je koda pod licencom AGPL."
       ]
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "Z marks the start of a play and M the end, so a game turns into a list of clips as you watch it."
+      "alt": "Aplikacija sa sakrivenim bočnim i donjim panelom, tako da ostaju snimak, traka za premotavanje sa oznakom početka, red za reprodukciju sa 36:20 od 1:25:39 i red za označavanje sa Početna tačka 36:02 i Trajanje 0:18 između dugmadi Početna tačka (Z) i Završna tačka (M).",
+      "caption": "Z označava početak akcije, a M kraj, pa se utakmica pretvara u listu klipova dok je gledate."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Kinovea",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Free"
+          "label": "Cena",
+          "us": "Besplatno",
+          "them": "Besplatno"
         },
         {
-          "label": "License",
+          "label": "Licenca",
           "us": "AGPL",
           "them": "GPL v2"
         },
         {
-          "label": "Platforms",
+          "label": "Platforme",
           "us": "Windows, macOS, Linux",
           "them": "Windows"
         },
         {
-          "label": "Cut a game into tagged clips",
-          "us": "Yes",
-          "them": "Not in its feature list"
+          "label": "Sečenje utakmice na označene klipove",
+          "us": "Da",
+          "them": "Nije na spisku funkcija"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Crtanje po snimku",
+          "us": "Da",
+          "them": "Da"
         },
         {
-          "label": "Angle and distance measurement",
-          "us": "No",
-          "them": "Yes"
+          "label": "Merenje uglova i rastojanja",
+          "us": "Ne",
+          "them": "Da"
         },
         {
-          "label": "Side-by-side comparison",
-          "us": "No",
-          "them": "Yes"
+          "label": "Poređenje uporedo",
+          "us": "Ne",
+          "them": "Da"
         },
         {
-          "label": "Shot chart and clip stats",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "No"
+          "label": "Mapa šuteva i statistika klipova",
+          "us": "Da, a klik na tačku pušta klip",
+          "them": "Ne"
         }
       ]
     },
     "sources": {
-      "text": "Kinovea details from {site}, its {features} and its {download}, checked 16 November 2026.",
+      "text": "Podaci o Kinovei sa sajta {site}, njenog dokumenta {features} i stranice {download}, provereno 16. novembra 2026.",
       "site": "kinovea.org",
-      "features": "feature list",
-      "download": "download page"
+      "features": "spisak funkcija",
+      "download": "za preuzimanje"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you coach technique and want to slow a movement down, measure it and compare it with last month's, use Kinovea. If you break down games and scout opponents, and want a folder of pick-and-roll clips by Monday, use this one. They cost nothing, so plenty of coaches keep both."
+      "heading": "Koji vama odgovara",
+      "body": "Ako radite na tehnici i želite da usporite pokret, izmerite ga i uporedite sa prošlomesečnim, koristite Kinoveu. Ako analizirate utakmice i skautirate protivnike, i do ponedeljka želite fasciklu pik i rol klipova, koristite ovaj. Ne koštaju ništa, pa mnogi treneri drže oba."
     },
     "faq": [
       {
-        "q": "Is Kinovea good for basketball film breakdown?",
-        "a": "Kinovea is built for studying one movement: slow motion, side-by-side comparison, and angle and distance measurement. Its feature list does not mention tagging a game into clips. For breaking down whole games, Basketball Video Analyzer cuts and tags clips by category and player."
+        "q": "Da li je Kinovea dobra za analizu košarkaških snimaka?",
+        "a": "Kinovea je napravljena za proučavanje jednog pokreta: usporeni snimak, poređenje uporedo i merenje uglova i rastojanja. Njen spisak funkcija ne pominje označavanje utakmice na klipove. Za analizu celih utakmica, Basketball Video Analyzer seče i označava klipove po kategoriji i igraču."
       },
       {
-        "q": "Does Kinovea run on a Mac?",
-        "a": "Kinovea's download page lists Windows 7 to 11 and says it does not run on Apple Silicon Macs, even through Parallels (checked 16 November 2026). Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Da li Kinovea radi na Macu?",
+        "a": "Stranica za preuzimanje Kinovee navodi Windows 7 do 11 i kaže da ne radi na Mac računarima sa Apple Silicon, čak ni preko Parallelsa (provereno 16. novembra 2026). Basketball Video Analyzer radi na Windowsu, macOS-u i Linuxu."
       },
       {
-        "q": "Are both free?",
-        "a": "Yes. Kinovea is free and open source under the GPL v2. Basketball Video Analyzer is free and open source under the AGPL."
+        "q": "Da li su oba besplatna?",
+        "a": "Da. Kinovea je besplatna i otvorenog koda pod licencom GPL v2. Basketball Video Analyzer je besplatan i otvorenog koda pod licencom AGPL."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu."
     }
   },
   "vsHoopsalytics": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local and Free vs Cloud Stats",
-      "description": "Hoopsalytics uploads your games, has analysts tag them and links every stat to video. Basketball Video Analyzer is free and keeps the film on your computer."
+      "title": "Basketball Video Analyzer ili Hoopsalytics",
+      "fullTitle": "Basketball Video Analyzer ili Hoopsalytics | Lokalno i besplatno",
+      "description": "Hoopsalytics otprema utakmice, njegovi analitičari ih označavaju i vezuju statistiku za snimak. Basketball Video Analyzer je besplatan i snimak čuva kod vas."
     },
     "schema": {
-      "breadcrumb": "vs Hoopsalytics"
+      "breadcrumb": "ili Hoopsalytics"
     },
-    "h1": "Basketball Video Analyzer vs Hoopsalytics",
-    "intro": "Hoopsalytics is a basketball stats service: you upload the game, its analysts score it, and every stat opens the clip behind it. This app is a free desktop tool where you do the tagging yourself and the film never leaves your computer. The question is whether you want the work done for you, and whether your players need to watch from their phones.",
+    "h1": "Basketball Video Analyzer ili Hoopsalytics",
+    "intro": "Hoopsalytics je servis za košarkašku statistiku: otpremite utakmicu, njegovi analitičari je obrade, a svaka statistika otvara klip iza sebe. Ova aplikacija je besplatan desktop alat u kom sami označavate, a snimak nikada ne napušta vaš računar. Pitanje je da li želite da posao bude urađen umesto vas, i da li vaši igrači treba da gledaju sa telefona.",
     "about": {
-      "heading": "What Hoopsalytics is",
+      "heading": "Šta je Hoopsalytics",
       "body": [
-        "Hoopsalytics links every stat to the video of the play, and its shot location data feeds interactive shot charts. When you ask for a price quote you choose between having its analysts score your games, which it recommends, or scoring and tagging them yourself. Games are uploaded to its cloud, hosted through Vimeo, with no storage limit, and players, parents and staff can all get access and watch on a phone, tablet or computer. It has a free iPhone and iPad app that records and uploads games.",
-        "Hoopsalytics does not publish its prices. You fill in a form and get a quote by email. It is free to start with no credit card, and it offers a 30-day money-back guarantee on purchases."
+        "Hoopsalytics vezuje svaku statistiku za snimak akcije, a podaci o lokaciji šuteva pune interaktivne mape šuteva. Kada tražite ponudu, birate da li će njegovi analitičari obrađivati vaše utakmice, što on preporučuje, ili ćete ih sami beležiti i označavati. Utakmice se otpremaju u njegov oblak, hostovan preko Vimea, bez ograničenja prostora, a igrači, roditelji i štab mogu svi da dobiju pristup i gledaju na telefonu, tabletu ili računaru. Ima besplatnu aplikaciju za iPhone i iPad koja snima i otprema utakmice.",
+        "Hoopsalytics ne objavljuje cene. Popunite formular i dobijete ponudu mejlom. Početak je besplatan bez kreditne kartice, a za kupovine nudi garanciju povraćaja novca od 30 dana."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Šta je ovaj alat",
       "body": [
-        "Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux. You load a game file, mark each play with the keyboard, and tag it by category, player and quarter. Each clip can carry a spot on the court, which puts it on the court map in Stats, and Stats also counts clips by category, quarter and player. Clips export as ordinary video files, the clip list as CSV, JSON or Sportscode XML. Nothing uploads, so there is no account and no storage to pay for. There is also no sharing platform: you send files the way you already do."
+        "Basketball Video Analyzer je besplatan i otvorenog koda i radi na Windowsu, macOS-u i Linuxu. Učitate datoteku utakmice, označite svaku akciju tastaturom i rasporedite je po kategoriji, igraču i četvrtini. Svaki klip može da nosi mesto na terenu, što ga stavlja na mapu terena u Statistici, a Statistika broji i klipove po kategoriji, četvrtini i igraču. Klipovi se izvoze kao obične video datoteke, a lista klipova kao CSV, JSON ili Sportscode XML. Ništa se ne otprema, pa nema naloga ni prostora koji se plaća. Nema ni platforme za deljenje: datoteke šaljete kao i do sada."
       ]
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips leave as ordinary video files, one folder per category, ready for whatever you use to send them."
+      "alt": "Biblioteka klipova pored snimka u prikazu tabele, sa deset klipova, svaki sa kategorijom, trajanjem i statusom Zadrži, Pregled ili Odbaci, ispod dugmadi Izvezi klipove, Otvori fasciklu klipova i Podeli projekat.",
+      "caption": "Klipovi izlaze kao obične video datoteke, po jedna fascikla za svaku kategoriju, spremni za ono čime ih šaljete."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Hoopsalytics",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Quote by email; free to start"
+          "label": "Cena",
+          "us": "Besplatno",
+          "them": "Ponuda mejlom; početak besplatan"
         },
         {
-          "label": "Where the film lives",
-          "us": "Your computer",
-          "them": "Uploaded to its cloud"
+          "label": "Gde je snimak",
+          "us": "Na vašem računaru",
+          "them": "Otpremljen u njihov oblak"
         },
         {
-          "label": "Who tags the game",
-          "us": "You",
-          "them": "Its analysts, or you"
+          "label": "Ko označava utakmicu",
+          "us": "Vi",
+          "them": "Njihovi analitičari, ili vi"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Yes"
+          "label": "Mapa šuteva",
+          "us": "Da, a klik na tačku pušta klip",
+          "them": "Da"
         },
         {
-          "label": "Box-score stats linked to video",
-          "us": "No, clip counts only",
-          "them": "Yes"
+          "label": "Statistika iz zapisnika vezana za snimak",
+          "us": "Ne, samo broj klipova",
+          "them": "Da"
         },
         {
-          "label": "Players watch on their phones",
-          "us": "No",
-          "them": "Yes"
+          "label": "Igrači gledaju na telefonu",
+          "us": "Ne",
+          "them": "Da"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Not on the pages checked"
+          "label": "Crtanje po snimku",
+          "us": "Da",
+          "them": "Nije na proverenim stranicama"
         },
         {
-          "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "label": "Otvoreni kod",
+          "us": "Da (AGPL)",
+          "them": "Ne"
         }
       ]
     },
     "sources": {
-      "text": "Hoopsalytics details from its {home}, {pricing} and {faq}, checked 16 November 2026.",
-      "home": "home page",
-      "pricing": "pricing page",
-      "faq": "FAQ"
+      "text": "Podaci o Hoopsalyticsu sa njegove stranice {home}, stranice {pricing} i stranice {faq}, provereno 16. novembra 2026.",
+      "home": "početna",
+      "pricing": "cene",
+      "faq": "česta pitanja"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you want full stats without spending your evenings tagging, and your players and their families should watch from anywhere, ask Hoopsalytics for a quote. If you would rather tag the plays you care about yourself, keep the film on your own machine and pay nothing, this tool does that."
+      "heading": "Koji vama odgovara",
+      "body": "Ako želite punu statistiku bez trošenja večeri na označavanje, a vaši igrači i njihove porodice treba da gledaju odakle god, zatražite ponudu od Hoopsalyticsa. Ako radije sami označavate akcije koje su vam važne, snimak držite na svom računaru i ništa ne plaćate, ovaj alat radi upravo to."
     },
     "faq": [
       {
-        "q": "How much does Hoopsalytics cost?",
-        "a": "Hoopsalytics does not publish prices; its pricing page asks for your details and sends a quote by email. It is free to start and offers a 30-day money-back guarantee (checked 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Koliko košta Hoopsalytics?",
+        "a": "Hoopsalytics ne objavljuje cene; stranica sa cenama traži vaše podatke i šalje ponudu mejlom. Početak je besplatan i nudi garanciju povraćaja novca od 30 dana (provereno 16. novembra 2026). Basketball Video Analyzer je besplatan."
       },
       {
-        "q": "Does my game film get uploaded?",
-        "a": "With Hoopsalytics, yes: games are uploaded and hosted online so players and staff can watch them. With Basketball Video Analyzer, no: the film and the clips stay on your computer."
+        "q": "Da li se moj snimak utakmice otprema?",
+        "a": "Sa Hoopsalyticsom, da: utakmice se otpremaju i hostuju na internetu da bi ih igrači i štab gledali. Sa Basketball Video Analyzerom, ne: snimak i klipovi ostaju na vašem računaru."
       },
       {
-        "q": "Who tags the games?",
-        "a": "Hoopsalytics offers to have its analysts score your games, or you can tag them yourself. In Basketball Video Analyzer you tag the plays yourself with keyboard shortcuts."
+        "q": "Ko označava utakmice?",
+        "a": "Hoopsalytics nudi da njegovi analitičari obrade vaše utakmice, ili da ih sami označite. U Basketball Video Analyzeru akcije označavate sami, prečicama na tastaturi."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu."
     }
   },
   "vsOnce": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Free vs €12 to €72 a Month",
-      "description": "Once Sport Analyser is a paid desktop tagger with live tagging and automatic player tracking. Basketball Video Analyzer is free and covers the after-the-game breakdown."
+      "title": "Basketball Video Analyzer ili Once Sport Analyser",
+      "fullTitle": "Basketball Video Analyzer ili Once Sport Analyser | Besplatno",
+      "description": "Once Sport Analyser je plaćen, sa označavanjem uživo i automatskim praćenjem igrača. Basketball Video Analyzer je besplatan i pokriva analizu posle utakmice."
     },
     "schema": {
-      "breadcrumb": "vs Once Sport Analyser"
+      "breadcrumb": "ili Once Sport Analyser"
     },
-    "h1": "Basketball Video Analyzer vs Once Sport Analyser",
-    "intro": "These two are close in shape. Both are desktop apps, both tag plays with keyboard shortcuts, and both draw on the video. Once Sport Analyser adds live tagging during the game and automatic player tracking, and charges a monthly subscription. This one is free and does the breakdown after the final whistle.",
+    "h1": "Basketball Video Analyzer ili Once Sport Analyser",
+    "intro": "Ova dva su sličnog oblika. Oba su desktop aplikacije, oba označavaju akcije prečicama na tastaturi i oba crtaju po snimku. Once Sport Analyser dodaje označavanje uživo tokom utakmice i automatsko praćenje igrača, i naplaćuje mesečnu pretplatu. Ovaj je besplatan i radi analizu posle poslednjeg zvižduka.",
     "about": {
-      "heading": "What Once Sport Analyser is",
+      "heading": "Šta je Once Sport Analyser",
       "body": [
-        "Once Sport Analyser is a desktop app for Windows and macOS from Once, which also sells a telestrator, a tactics board and an automatic camera. Its basketball page describes automated court tracking and basketball tagging panels. You can tag actions live from a stream or a camera with a capture card, tag with hotkeys, and use automatic player tracking that Once describes as AI keyframing.",
-        "Analyser comes in three plans: Basic at €12 a month, Pro at €36 and Elite at €72. The pricing page ticks the Coach Board Pro add-on by default, which shows them as €14, €38 and €74. Paying yearly is cheaper, and you can cancel any time. There is a 14-day free trial of the Elite plan with no credit card."
+        "Once Sport Analyser je desktop aplikacija za Windows i macOS kompanije Once, koja prodaje i telestrator, taktičku tablu i automatsku kameru. Njihova stranica o košarci opisuje automatsko praćenje terena i košarkaške table za označavanje. Možete da označavate akcije uživo iz prenosa ili sa kamere preko kartice za snimanje, označavate prečicama i koristite automatsko praćenje igrača koje Once opisuje kao AI keyframing.",
+        "Analyser dolazi u tri plana: Basic za 12 € mesečno, Pro za 36 € i Elite za 72 €. Stranica sa cenama podrazumevano uključuje dodatak Coach Board Pro, pa ih prikazuje kao 14 €, 38 € i 74 €. Godišnje plaćanje je jeftinije, a otkazati možete u bilo kom trenutku. Postoji besplatan probni period od 14 dana za Elite plan, bez kreditne kartice."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Šta je ovaj alat",
       "body": [
-        "Basketball Video Analyzer is free and open source, on Windows, macOS and Linux. You load a recorded game, mark plays with Z and M, and tag them into your own category tree, by player and by quarter. You can draw arrows and shapes on paused video and burn them into the exported clip, mark where each shot came from on the court map, and play a filtered set back to back in present mode for a team session. It has no live tagging and no automatic tracking."
+        "Basketball Video Analyzer je besplatan i otvorenog koda, na Windowsu, macOS-u i Linuxu. Učitate snimljenu utakmicu, označite akcije sa Z i M i rasporedite ih u svoje stablo kategorija, po igraču i po četvrtini. Možete da crtate strelice i oblike po pauziranom snimku i utisnete ih u izvezeni klip, označite odakle je svaki šut upućen na mapi terena, i pustite filtrirani skup jedan za drugim u režimu prezentacije za sastanak sa ekipom. Nema označavanje uživo ni automatsko praćenje."
       ]
     },
     "shot": {
-      "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-      "caption": "Your own category tree, saved as a preset and reused game after game."
+      "alt": "Lista kategorija u prozoru Podešavanja. Čovek na čoveka, Presing i Zonska odbrana uvučeni ispod Odbrane plavom bojom, zatim Napad u boji šljive sa Kontranapadom, Izolacijom, Pik i rolom i Igrom leđima, pa Skokovi zelenom sa Skokom u odbrani i Skokom u napadu.",
+      "caption": "Vaše sopstveno stablo kategorija, sačuvano kao šablon i korišćeno iz utakmice u utakmicu."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Once Sport Analyser",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "€12 to €72 a month"
+          "label": "Cena",
+          "us": "Besplatno",
+          "them": "12 € do 72 € mesečno"
         },
         {
-          "label": "Platforms",
+          "label": "Platforme",
           "us": "Windows, macOS, Linux",
           "them": "Windows, macOS"
         },
         {
-          "label": "Keyboard tagging",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Označavanje tastaturom",
+          "us": "Da",
+          "them": "Da"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Crtanje po snimku",
+          "us": "Da",
+          "them": "Da"
         },
         {
-          "label": "Live tagging during the game",
-          "us": "No",
-          "them": "Yes"
+          "label": "Označavanje uživo tokom utakmice",
+          "us": "Ne",
+          "them": "Da"
         },
         {
-          "label": "Automatic player tracking",
-          "us": "No",
-          "them": "Yes"
+          "label": "Automatsko praćenje igrača",
+          "us": "Ne",
+          "them": "Da"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Not on the pages checked"
+          "label": "Mapa šuteva",
+          "us": "Da, a klik na tačku pušta klip",
+          "them": "Nije na proverenim stranicama"
         },
         {
-          "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "label": "Otvoreni kod",
+          "us": "Da (AGPL)",
+          "them": "Ne"
         }
       ]
     },
     "sources": {
-      "text": "Once details from its {pricing}, {basketball}, {analyser} and {trial}, checked 16 November 2026. Prices are the monthly euro prices shown there.",
-      "pricing": "pricing page",
-      "basketball": "basketball page",
-      "analyser": "Analyser page",
-      "trial": "free trial page"
+      "text": "Podaci o Onceu sa stranica {pricing}, {basketball}, {analyser} i {trial}, provereno 16. novembra 2026. Cene su mesečne cene u evrima prikazane tamo.",
+      "pricing": "cene",
+      "basketball": "košarka",
+      "analyser": "Analyser",
+      "trial": "besplatna proba"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you have an analyst tagging from the bench during games, or you want tracking drawn for you, Once is built for that and the trial costs nothing to find out. If you break down the recorded game afterwards and want clips, drawings and a shot chart without a subscription, start with this one."
+      "heading": "Koji vama odgovara",
+      "body": "Ako imate analitičara koji označava sa klupe tokom utakmica, ili želite da se praćenje iscrta umesto vas, Once je napravljen za to, a probni period vas ništa ne košta da to saznate. Ako snimljenu utakmicu analizirate posle i želite klipove, crteže i mapu šuteva bez pretplate, počnite sa ovim."
     },
     "faq": [
       {
-        "q": "How much does Once Sport Analyser cost?",
-        "a": "Once lists Analyser Basic at €12 a month, Pro at €36 and Elite at €72, or €14, €38 and €74 with the Coach Board Pro add-on, with a 14-day free trial (checked on once.de on 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Koliko košta Once Sport Analyser?",
+        "a": "Once navodi Analyser Basic za 12 € mesečno, Pro za 36 € i Elite za 72 €, ili 14 €, 38 € i 74 € sa dodatkom Coach Board Pro, uz besplatan probni period od 14 dana (provereno na once.de 16. novembra 2026). Basketball Video Analyzer je besplatan."
       },
       {
-        "q": "Can Basketball Video Analyzer tag live during a game?",
-        "a": "No. It works on recorded game files. Once Sport Analyser can tag live from a stream or a camera with a capture card."
+        "q": "Može li Basketball Video Analyzer da označava uživo tokom utakmice?",
+        "a": "Ne. Radi sa snimljenim datotekama utakmica. Once Sport Analyser može da označava uživo iz prenosa ili sa kamere preko kartice za snimanje."
       },
       {
-        "q": "Do both run on a Mac?",
-        "a": "Yes. Once Sport Analyser is available for Windows and macOS. Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Da li oba rade na Macu?",
+        "a": "Da. Once Sport Analyser je dostupan za Windows i macOS. Basketball Video Analyzer radi na Windowsu, macOS-u i Linuxu."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Probajte besplatno",
+      "body": "Besplatno i otvorenog koda, na Windowsu, macOS-u i Linuxu."
     }
   },
   "privacy": {
     "meta": {
-      "title": "Privacy",
-      "description": "What this site and the Basketball Video Analyzer app collect: cookieless visit counts on the site, and nothing from the app unless you send feedback."
+      "title": "Privatnost",
+      "description": "Šta ovaj sajt i aplikacija Basketball Video Analyzer prikupljaju: brojanje poseta bez kolačića, a iz aplikacije ništa ako ne pošaljete povratnu informaciju."
     },
-    "h1": "Privacy",
-    "intro": "This site sets no cookies and stores nothing in your browser. Updated 16 November 2026.",
+    "h1": "Privatnost",
+    "intro": "Ovaj sajt ne postavlja kolačiće i ništa ne čuva u vašem pregledaču. Ažurirano 16. novembra 2026.",
     "site": {
-      "heading": "On this website",
-      "body": "Two tools count visits, and neither stores anything in your browser.",
-      "vercel": "{name} records the page, the referring site, your country, and your browser and device type. It recognises a visit by a hash of the request that is thrown away after 24 hours. {link}.",
+      "heading": "Na ovom sajtu",
+      "body": "Dva alata broje posete, i nijedan ne čuva ništa u vašem pregledaču.",
+      "vercel": "{name} beleži stranicu, sajt sa kog ste došli, vašu zemlju i vrstu pregledača i uređaja. Posetu prepoznaje po hešu zahteva, koji se odbacuje posle 24 sata. {link}.",
       "vercelName": "Vercel Web Analytics",
-      "vercelLink": "Vercel's details",
-      "google": "{name} runs with storage turned off (consent mode, every type denied), so it sets no cookies and cannot tell one visit from the next. Google still receives each request, with its IP address and browser details, and counts page views and clicks on the download button from them.",
+      "vercelLink": "Detalji o Vercelu",
+      "google": "{name} radi sa isključenim skladištenjem (consent mode, svaka vrsta odbijena), pa ne postavlja kolačiće i ne može da razlikuje jednu posetu od druge. Google ipak prima svaki zahtev, sa IP adresom i podacima o pregledaču, i iz njih broji prikaze stranica i klikove na dugme za preuzimanje.",
       "googleName": "Google Analytics",
-      "hosting": "The site is hosted on Vercel behind Cloudflare, which keep the usual server logs (IP address, time, page) to run and protect the service."
+      "hosting": "Sajt je hostovan na Vercelu iza Cloudflarea, koji čuvaju uobičajene serverske logove (IP adresa, vreme, stranica) da bi servis radio i bio zaštićen."
     },
     "app": {
-      "heading": "In the app",
-      "body": "The app has no account and no tracking. Your videos, clips and projects stay in folders on your computer. It connects to the internet only when it checks for an update, when you import a YouTube or Vimeo video, and when you send feedback.",
-      "feedback": "Feedback becomes a public issue on the app's GitHub repository, with your title and message plus the app version and operating system. Do not put anything in it you would not post publicly."
+      "heading": "U aplikaciji",
+      "body": "Aplikacija nema nalog i nema praćenja. Vaši snimci, klipovi i projekti ostaju u fasciklama na vašem računaru. Na internet se povezuje samo kada proverava ažuriranje, kada uvozite YouTube ili Vimeo snimak i kada šaljete povratnu informaciju.",
+      "feedback": "Povratna informacija postaje javni issue u GitHub repozitorijumu aplikacije, sa vašim naslovom i porukom, uz verziju aplikacije i operativni sistem. Ne stavljajte u nju ništa što ne biste javno objavili."
     },
     "questions": {
-      "heading": "Questions",
-      "body": "Open an issue on {link}.",
-      "link": "GitHub"
+      "heading": "Pitanja",
+      "body": "Otvorite issue na {link}.",
+      "link": "GitHubu"
     }
   },
   "notFound": {
-    "title": "Page Not Found",
-    "label": "Page not found",
-    "body": "This page doesn't exist. Maybe you're looking for the main site?",
-    "home": "Back to home",
-    "report": "If you think this is a mistake, {link}.",
-    "reportLink": "report it on GitHub"
+    "title": "Stranica nije pronađena",
+    "label": "Stranica nije pronađena",
+    "body": "Ova stranica ne postoji. Možda tražite glavni sajt?",
+    "home": "Nazad na početnu",
+    "report": "Ako mislite da je ovo greška, {link}.",
+    "reportLink": "prijavite je na GitHubu"
   }
 }

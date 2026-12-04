@@ -2,816 +2,816 @@
   "lang": {
     "name": "Ελληνικά",
     "short": "EL",
-    "label": "Language",
-    "menu": "Language: {name}"
+    "label": "Γλώσσα",
+    "menu": "Γλώσσα: {name}"
   },
   "meta": {
     "titleSuffix": "{title} | Basketball Video Analyzer",
-    "description": "Free basketball video analysis tool. Cut, organize, and export game footage. Built by a coach, for coaches.",
-    "imageAlt": "The Basketball Video Analyzer logo and name over a timeline with a rust playhead, and the address basketballvideoanalyzer.com",
-    "keywords": "basketball video analysis, basketball film breakdown, basketball coaching software, basketball clip organizer, game film editor, basketball scouting tool, free video analysis, open source sports software, basketball play categorizer, basketball video cutter",
-    "website": "Free basketball video analysis tool built by a coach, for coaches.",
-    "home": "Home"
+    "description": "Δωρεάν εργαλείο ανάλυσης βίντεο μπάσκετ. Κόψτε, οργανώστε και εξαγάγετε πλάνα αγώνων. Φτιαγμένο από προπονητή, για προπονητές.",
+    "imageAlt": "Το λογότυπο και το όνομα του Basketball Video Analyzer πάνω από μια γραμμή χρόνου με κεφαλή αναπαραγωγής σε χρώμα σκουριάς, και η διεύθυνση basketballvideoanalyzer.com",
+    "keywords": "ανάλυση βίντεο μπάσκετ, ανάλυση αγώνα μπάσκετ, λογισμικό για προπονητές μπάσκετ, οργάνωση κλιπ μπάσκετ, επεξεργασία βίντεο αγώνα, σκάουτινγκ μπάσκετ, δωρεάν ανάλυση βίντεο, αθλητικό λογισμικό ανοιχτού κώδικα, κατηγοριοποίηση φάσεων μπάσκετ, κοπή βίντεο μπάσκετ",
+    "website": "Δωρεάν εργαλείο ανάλυσης βίντεο μπάσκετ, φτιαγμένο από προπονητή για προπονητές.",
+    "home": "Αρχική"
   },
   "nav": {
-    "main": "Main",
-    "homeLabel": "Basketball Video Analyzer, home",
-    "guides": "Guides",
-    "questions": "Questions",
-    "download": "Download",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "laptop": "Download for your laptop"
+    "main": "Κύριο μενού",
+    "homeLabel": "Basketball Video Analyzer, αρχική",
+    "guides": "Οδηγοί",
+    "questions": "Ερωτήσεις",
+    "download": "Λήψη",
+    "openMenu": "Άνοιγμα μενού",
+    "closeMenu": "Κλείσιμο μενού",
+    "laptop": "Λήψη για τον υπολογιστή σας"
   },
   "footer": {
-    "madeBy": "Made by {name}",
-    "onGithub": "({name} on GitHub)",
-    "guides": "Guides",
-    "compared": "Compared with",
-    "project": "Project",
-    "statsApp": "(my stat-keeping app)",
-    "hallstream": "(my scoreboard overlay for club streams)",
-    "privacy": "Privacy",
+    "madeBy": "Δημιουργός: {name}",
+    "onGithub": "({name} στο GitHub)",
+    "guides": "Οδηγοί",
+    "compared": "Σύγκριση με",
+    "project": "Έργο",
+    "statsApp": "(η εφαρμογή μου για στατιστικά)",
+    "hallstream": "(τα γραφικά σκορ μου για μεταδόσεις συλλόγων)",
+    "privacy": "Απόρρητο",
     "github": "GitHub",
-    "issues": "Issues",
-    "releases": "Releases",
-    "donate": "Donate",
-    "contact": "Contact"
+    "issues": "Αναφορές προβλημάτων",
+    "releases": "Εκδόσεις",
+    "donate": "Δωρεά",
+    "contact": "Επικοινωνία"
   },
   "guides": {
     "filmBreakdown": {
-      "label": "How to break down game film",
-      "blurb": "Three passes through a game: load it, mark the plays, export the folders."
+      "label": "Πώς να αναλύσετε το βίντεο ενός αγώνα",
+      "blurb": "Τρία περάσματα από έναν αγώνα: φορτώστε τον, σημειώστε τις φάσεις, εξαγάγετε τους φακέλους."
     },
     "forCoaches": {
-      "label": "Film review for coaches",
-      "blurb": "A weekly rhythm that fits in one sitting."
+      "label": "Ανάλυση βίντεο για προπονητές",
+      "blurb": "Ένας εβδομαδιαίος ρυθμός που χωρά σε μία καθισιά."
     },
     "scouting": {
-      "label": "Scouting opponents from film",
-      "blurb": "Read a team's tendencies off their own tape, across more than one game."
+      "label": "Σκάουτινγκ αντιπάλων από βίντεο",
+      "blurb": "Διαβάστε τις συνήθειες μιας ομάδας από τα δικά της βίντεο, σε περισσότερους από έναν αγώνες."
     },
     "freeAlternative": {
-      "label": "A free alternative to Hudl",
-      "blurb": "What Hudl does that this doesn't, and what this does."
+      "label": "Δωρεάν εναλλακτική στο Hudl",
+      "blurb": "Τι κάνει το Hudl που αυτό δεν κάνει, και τι κάνει αυτό."
     },
     "vsInboundStudio": {
-      "label": "Compared with Inbound Studio",
-      "blurb": "The closest comparison here. Both run locally; one is €14.99 a month."
+      "label": "Σύγκριση με το Inbound Studio",
+      "blurb": "Η πιο κοντινή σύγκριση εδώ. Και τα δύο τρέχουν τοπικά· το ένα κοστίζει €14.99 τον μήνα."
     },
     "hudlAlternatives": {
-      "label": "Hudl alternatives for basketball",
-      "blurb": "Five tools compared, including doing it by hand in VLC."
+      "label": "Εναλλακτικές στο Hudl για μπάσκετ",
+      "blurb": "Πέντε εργαλεία σε σύγκριση, μαζί και η χειροκίνητη δουλειά στο VLC."
     },
     "vsKinovea": {
-      "label": "Compared with Kinovea",
-      "blurb": "Both free. Kinovea measures one movement on Windows; this cuts and tags whole games."
+      "label": "Σύγκριση με το Kinovea",
+      "blurb": "Και τα δύο δωρεάν. Το Kinovea μετρά μία κίνηση στα Windows· αυτό κόβει και κατηγοριοποιεί ολόκληρους αγώνες."
     },
     "vsHoopsalytics": {
-      "label": "Compared with Hoopsalytics",
-      "blurb": "Hoopsalytics tags your uploaded games for a quoted price; this is free and stays on your computer."
+      "label": "Σύγκριση με το Hoopsalytics",
+      "blurb": "Το Hoopsalytics σημαίνει τους αγώνες που ανεβάζετε έναντι τιμής κατόπιν προσφοράς· αυτό είναι δωρεάν και μένει στον υπολογιστή σας."
     },
     "vsOnce": {
-      "label": "Compared with Once Sport Analyser",
-      "blurb": "Once adds live tagging and tracking for €12 to €72 a month; this does the after-game breakdown free."
+      "label": "Σύγκριση με το Once Sport Analyser",
+      "blurb": "Το Once προσθέτει σήμανση και παρακολούθηση σε πραγματικό χρόνο για €12 έως €72 τον μήνα· αυτό κάνει δωρεάν την ανάλυση μετά τον αγώνα."
     },
     "shotChart": {
-      "label": "Shot charts from game film",
-      "blurb": "Click each shot's spot as you clip it, then filter the chart by player, quarter or play."
+      "label": "Χάρτες σουτ από βίντεο αγώνα",
+      "blurb": "Κάντε κλικ στο σημείο κάθε σουτ καθώς το κόβετε και μετά φιλτράρετε τον χάρτη ανά παίκτη, περίοδο ή φάση."
     }
   },
   "related": {
-    "label": "Related guides",
-    "title": "More guides"
+    "label": "Σχετικοί οδηγοί",
+    "title": "Περισσότεροι οδηγοί"
   },
   "pageFaq": {
-    "heading": "Questions"
+    "heading": "Ερωτήσεις"
   },
   "download": {
-    "button": "Download for {platform}",
-    "plain": "Download",
-    "appleSilicon": "Apple Silicon (M1 or newer)",
-    "intel": "Intel Mac? Download the Intel build",
-    "alsoFor": "Also for",
-    "phone": "It runs on a laptop or desktop, not on a phone.",
-    "phoneButton": "Get it for your laptop",
-    "free": "Free & open source",
-    "github": "View on GitHub",
+    "button": "Λήψη για {platform}",
+    "plain": "Λήψη",
+    "appleSilicon": "Apple Silicon (M1 ή νεότερο)",
+    "intel": "Mac με Intel; Κατεβάστε την έκδοση για Intel",
+    "alsoFor": "Επίσης για",
+    "phone": "Τρέχει σε φορητό ή επιτραπέζιο υπολογιστή, όχι σε κινητό.",
+    "phoneButton": "Κατεβάστε το για τον υπολογιστή σας",
+    "free": "Δωρεάν και ανοιχτού κώδικα",
+    "github": "Δείτε το στο GitHub",
     "fileTypes": {
       "windows": ".exe",
-      "macos": ".dmg, Apple Silicon or Intel",
-      "linux": ".deb or .rpm"
+      "macos": ".dmg, Apple Silicon ή Intel",
+      "linux": ".deb ή .rpm"
     }
   },
   "home": {
     "meta": {
-      "title": "Free Basketball Video Analysis Tool",
-      "fullTitle": "Basketball Video Analyzer | Free Video Analysis Software for Coaches",
-      "description": "Free, open-source basketball video analysis for coaches. Cut and tag clips with keyboard shortcuts, draw on the film, and export them. Windows, macOS and Linux."
+      "title": "Δωρεάν εργαλείο ανάλυσης βίντεο μπάσκετ",
+      "fullTitle": "Basketball Video Analyzer | Δωρεάν ανάλυση βίντεο μπάσκετ",
+      "description": "Δωρεάν ανάλυση βίντεο μπάσκετ ανοιχτού κώδικα για προπονητές. Κόψτε κλιπ με συντομεύσεις, σχεδιάστε πάνω στο βίντεο, εξαγάγετε. Windows, macOS, Linux."
     },
     "schema": {
-      "description": "A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.",
+      "description": "Δωρεάν εφαρμογή υπολογιστή ανοιχτού κώδικα για κοπή, σήμανση και εξαγωγή βίντεο αγώνων μπάσκετ. Φτιαγμένη από προπονητή, για προπονητές.",
       "featureList": [
-        "Cut clips with keyboard shortcuts",
-        "Hierarchical categories and saved presets",
-        "Player tagging and court positions",
-        "Drawing on paused video, replayed with the clip",
-        "Present mode for film sessions",
-        "Export to MP4 category folders, CSV, JSON or Sportscode-compatible XML",
-        "Draft a clip for every basket from the score graphic in the video (experimental)"
+        "Κοπή κλιπ με συντομεύσεις πληκτρολογίου",
+        "Ιεραρχικές κατηγορίες και αποθηκευμένα πρότυπα",
+        "Σήμανση παικτών και θέσεις στο γήπεδο",
+        "Σχεδίαση σε βίντεο σε παύση, που αναπαράγεται μαζί με το κλιπ",
+        "Λειτουργία παρουσίασης για τις συναντήσεις ανάλυσης βίντεο",
+        "Εξαγωγή σε φακέλους MP4 ανά κατηγορία, CSV, JSON ή XML συμβατό με Sportscode",
+        "Πρόχειρο κλιπ για κάθε καλάθι από τα γραφικά σκορ του βίντεο (πειραματικό)"
       ]
     },
-    "h1": "Break down basketball game film on your own laptop.",
-    "intro": "I'm a basketball coach. I got tired of scrubbing through game tapes in VLC, so I built this free video analysis tool. Mark plays, organize clips, export folders. That's it.",
+    "h1": "Αναλύστε βίντεο αγώνων μπάσκετ στον δικό σας υπολογιστή.",
+    "intro": "Είμαι προπονητής μπάσκετ. Βαρέθηκα να ψάχνω φάσεις στο VLC, οπότε έφτιαξα αυτό το δωρεάν εργαλείο ανάλυσης βίντεο. Σημειώστε φάσεις, οργανώστε κλιπ, εξαγάγετε φακέλους. Αυτό είναι όλο.",
     "video": {
-      "label": "Demo video",
-      "heading": "See it in action",
-      "body": "Watch a quick walkthrough of the full workflow, from importing game tape to exporting organized clips.",
-      "title": "Basketball Video Analyzer Demo"
+      "label": "Βίντεο επίδειξης",
+      "heading": "Δείτε το σε δράση",
+      "body": "Δείτε μια σύντομη περιήγηση σε όλη τη διαδικασία, από την εισαγωγή του βίντεο του αγώνα μέχρι την εξαγωγή οργανωμένων κλιπ.",
+      "title": "Επίδειξη του Basketball Video Analyzer"
     },
     "hero": {
-      "label": "The Basketball Video Analyzer workspace with the {title} game loaded: the video, the scrub bar, and a clip start marked at {markIn}, {seconds} seconds marked so far, with the hint to press M where the play ends.",
-      "layout": "Layout",
-      "tag": "Tag",
-      "study": "Study",
-      "scout": "Scout",
-      "selectProject": "Select Project",
-      "stats": "Stats",
-      "settings": "Settings",
-      "markIn": "Mark In (Z)",
-      "markInAt": "Mark In:",
-      "duration": "Duration:",
-      "hint": "Press {key} where the play ends.",
-      "markOut": "Mark Out (M)",
-      "clear": "Clear Marks (Esc)",
-      "captionWide": "The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.",
-      "captionNarrow": "The video and the marking controls. Z marks the start of a clip, M marks the end."
+      "label": "Ο χώρος εργασίας του Basketball Video Analyzer με φορτωμένο τον αγώνα {title}: το βίντεο, η μπάρα αναζήτησης και ένα σημείο έναρξης κλιπ στο {markIn}, {seconds} δευτερόλεπτα σημειωμένα μέχρι στιγμής, με την υπόδειξη να πατήσετε M εκεί που τελειώνει η φάση.",
+      "layout": "Διάταξη",
+      "tag": "Σήμανση",
+      "study": "Μελέτη",
+      "scout": "Σκάουτ",
+      "selectProject": "Επιλογή έργου",
+      "stats": "Στατιστικά",
+      "settings": "Ρυθμίσεις",
+      "markIn": "Σημείο έναρξης (Z)",
+      "markInAt": "Σημείο έναρξης:",
+      "duration": "Διάρκεια:",
+      "hint": "Πατήστε {key} εκεί που τελειώνει η φάση.",
+      "markOut": "Σημείο λήξης (M)",
+      "clear": "Καθαρισμός σημείων (Esc)",
+      "captionWide": "Το παράθυρο του βίντεο, η μπάρα αναζήτησης και τα κουμπιά σήμανσης. Το Z σημειώνει την αρχή ενός κλιπ, το M το τέλος.",
+      "captionNarrow": "Το βίντεο και τα κουμπιά σήμανσης. Το Z σημειώνει την αρχή ενός κλιπ, το M το τέλος."
     },
     "features": {
-      "heading": "What it does",
+      "heading": "Τι κάνει",
       "main": [
         {
-          "h": "Mark with the keyboard",
-          "p": "Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame."
+          "h": "Σήμανση με το πληκτρολόγιο",
+          "p": "Πατήστε Z εκεί που ξεκινά μια φάση και M εκεί που τελειώνει. Το Space παίζει και σταματά, τα βέλη πηγαίνουν πέντε δευτερόλεπτα μπρος ή πίσω, και το Shift με ένα βέλος προχωρά ένα καρέ."
         },
         {
-          "h": "Categories inside categories",
-          "p": "I keep Offense on top with Pick & Roll and Isolation under it. Build your own tree, or save it as a preset for next season."
+          "h": "Κατηγορίες μέσα σε κατηγορίες",
+          "p": "Εγώ έχω την Επίθεση στην κορυφή και από κάτω το Πικ εν ρολ και την Απομόνωση. Φτιάξτε το δικό σας δέντρο ή αποθηκεύστε το ως πρότυπο για την επόμενη σεζόν."
         },
         {
-          "h": "A folder per category",
-          "p": "Export writes one folder of MP4s per category, ready for the staff drive or a USB stick."
+          "h": "Ένας φάκελος ανά κατηγορία",
+          "p": "Η εξαγωγή γράφει έναν φάκελο με MP4 για κάθε κατηγορία, έτοιμο για τον κοινό φάκελο του τεχνικού επιτελείου ή για ένα USB stick."
         },
         {
-          "h": "Draw on the frame",
-          "p": "Pause on a frame and draw the screen or the closeout. The drawing goes out with the exported clip."
+          "h": "Σχεδιάστε πάνω στο καρέ",
+          "p": "Σταματήστε σε ένα καρέ και σχεδιάστε το σκριν ή το κλείσιμο. Το σχέδιο φεύγει μαζί με το κλιπ που εξάγετε."
         }
       ],
       "small": [
         {
-          "h": "Players",
-          "p": "Tag who is in each clip and filter the list down to one player."
+          "h": "Παίκτες",
+          "p": "Σημειώστε ποιος είναι σε κάθε κλιπ και φιλτράρετε τη λίστα σε έναν μόνο παίκτη."
         },
         {
-          "h": "Stats and a scouting report",
-          "p": "Counts what you tagged, by category and by quarter, and saves a scouting report as a PDF."
+          "h": "Στατιστικά και αναφορά scouting",
+          "p": "Μετρά ό,τι σημειώσατε, ανά κατηγορία και ανά περίοδο, και αποθηκεύει μια αναφορά scouting σε PDF."
         },
         {
-          "h": "Court map",
-          "p": "Each clip can carry the spot on the court where it happened. Click a dot on the court map and that clip plays."
+          "h": "Χάρτης γηπέδου",
+          "p": "Κάθε κλιπ μπορεί να έχει το σημείο του γηπέδου όπου έγινε η φάση. Κάντε κλικ σε μια κουκκίδα στον χάρτη γηπέδου και παίζει εκείνο το κλιπ."
         },
         {
-          "h": "11 languages",
-          "p": "English, Portuguese, Spanish, French, German, Italian, Greek, Turkish and three more."
+          "h": "11 γλώσσες",
+          "p": "Αγγλικά, πορτογαλικά, ισπανικά, γαλλικά, γερμανικά, ιταλικά, ελληνικά, τουρκικά και άλλες τρεις."
         },
         {
-          "h": "Layout presets",
-          "p": "Layout presets in the header set the screen up for cutting clips, reviewing them, or scouting an opponent."
+          "h": "Πρότυπα διάταξης",
+          "p": "Τα πρότυπα διάταξης στην κεφαλίδα στήνουν την οθόνη για κοπή κλιπ, για έλεγχό τους ή για σκάουτινγκ αντιπάλου."
         },
         {
-          "h": "Read the scoreboard",
-          "p": "If the stream burns the score into the video, the app reads it and drafts a clip for every basket, with the quarter and game clock. Still experimental."
+          "h": "Ανάγνωση σκορ",
+          "p": "Αν η μετάδοση έχει το σκορ πάνω στο βίντεο, η εφαρμογή το διαβάζει και ετοιμάζει ένα πρόχειρο κλιπ για κάθε καλάθι, με την περίοδο και τον χρόνο αγώνα. Ακόμη πειραματικό."
         },
         {
-          "h": "Share with your staff",
-          "p": "Share project hands the whole project to another coach as one folder. When it comes back, you see what they changed before you keep it."
+          "h": "Μοιραστείτε με το επιτελείο σας",
+          "p": "Η Κοινή χρήση έργου δίνει ολόκληρο το έργο σε άλλον προπονητή ως έναν φάκελο. Όταν επιστρέψει, βλέπετε τι άλλαξε πριν το κρατήσετε."
         }
       ],
-      "clip": "Clip",
-      "qtr": "Qtr",
-      "in": "In",
-      "length": "Length",
-      "inLength": "In · Length",
-      "onScreen": "On screen below",
-      "count": "{count} clips",
-      "libraryAlt": "The app's clip library beside the game video, listing the ten clips from SIMECQ vs Lobos in a table with each one's category, length and Keep, Review or Discard status, under Present, Open Clips Folder and Share project.",
-      "libraryCaption": "The same ten clips in the app's clip library, beside the game they came from. Filter them, then hit Present."
+      "clip": "Κλιπ",
+      "qtr": "Περ.",
+      "in": "Έναρξη",
+      "length": "Διάρκεια",
+      "inLength": "Έναρξη · Διάρκεια",
+      "onScreen": "Στην οθόνη παρακάτω",
+      "count": "{count} κλιπ",
+      "libraryAlt": "Η βιβλιοθήκη κλιπ της εφαρμογής δίπλα στο βίντεο του αγώνα, με τα δέκα κλιπ από το SIMECQ - Lobos σε πίνακα με την κατηγορία, τη διάρκεια και την κατάσταση Διατήρηση, Έλεγχος ή Απόρριψη του καθενός, κάτω από τα Παρουσίαση, Άνοιγμα φακέλου κλιπ και Κοινή χρήση έργου.",
+      "libraryCaption": "Τα ίδια δέκα κλιπ στη βιβλιοθήκη κλιπ της εφαρμογής, δίπλα στον αγώνα από τον οποίο προέρχονται. Φιλτράρετέ τα και πατήστε Παρουσίαση."
     },
     "demo": {
       "clips": [
         {
-          "title": "Horns into early drag",
+          "title": "Horns με γρήγορο drag σκριν",
           "category": [
-            "Offense",
-            "Pick & Roll"
+            "Επίθεση",
+            "Πικ εν ρολ"
           ]
         },
         {
-          "title": "Weak-side cut off the stagger",
+          "title": "Κόψιμο από την αδύναμη πλευρά μετά από διπλό σκριν",
           "category": [
-            "Offense",
-            "Isolation"
+            "Επίθεση",
+            "Απομόνωση"
           ]
         },
         {
-          "title": "2-3 zone, short corner leak",
+          "title": "Ζώνη 2-3, ελεύθερος στη βάση",
           "category": [
-            "Defense",
-            "Zone Defense"
+            "Άμυνα",
+            "Άμυνα ζώνης"
           ]
         },
         {
-          "title": "Transition, early rim run",
+          "title": "Τρανζίσιον, γρήγορο τρέξιμο προς το καλάθι",
           "category": [
-            "Transition"
+            "Τρανζίσιον"
           ]
         },
         {
-          "title": "Box-out miss, #21 crashes",
+          "title": "Χαμένο μαρκάρισμα στο ριμπάουντ, ο #21 μπαίνει",
           "category": [
-            "Rebounding",
-            "Offensive Rebound"
+            "Ριμπάουντ",
+            "Επιθετικό ριμπάουντ"
           ]
         },
         {
-          "title": "Full-court press break",
+          "title": "Σπάσιμο πρέσινγκ σε όλο το γήπεδο",
           "category": [
-            "Defense",
-            "Press"
+            "Άμυνα",
+            "Πρέσινγκ"
           ]
         },
         {
-          "title": "Post seal, left block",
+          "title": "Θέση στο ποστ, αριστερό μπλοκ",
           "category": [
-            "Offense",
-            "Post Up"
+            "Επίθεση",
+            "Παιχνίδι στο ποστ"
           ]
         },
         {
-          "title": "Turnover on the skip pass",
+          "title": "Λάθος στη διαγώνια πάσα",
           "category": [
-            "Turnovers"
+            "Λάθη"
           ]
         },
         {
-          "title": "ATO: floppy for the corner three",
+          "title": "ATO: floppy για το τρίποντο από τη γωνία",
           "category": [
-            "Special Plays"
+            "Ειδικά συστήματα"
           ]
         },
         {
-          "title": "Man-to-Man, switch everything",
+          "title": "Ατομική άμυνα, αλλαγές σε όλα",
           "category": [
-            "Defense",
-            "Man-to-Man"
+            "Άμυνα",
+            "Ατομική άμυνα"
           ]
         }
       ]
     },
     "present": {
-      "heading": "Play them back in front of the team",
-      "body": "Filter to the clips you want and hit Present. They run back to back, full screen, with the clip title and count under the picture so you know how many are left. No dragging files into a separate player ten minutes before practice.",
-      "label": "Present mode on a film room screen: the clip plays on black, with Clip {n} of {total}, {title}, its category and the playback controls under the picture",
-      "clipOf": "Clip {n} of {total}",
-      "auto": "Auto-advance to next clip",
-      "on": "On"
+      "heading": "Παίξτε τα μπροστά στην ομάδα",
+      "body": "Φιλτράρετε τα κλιπ που θέλετε και πατήστε Παρουσίαση. Παίζουν το ένα μετά το άλλο, σε πλήρη οθόνη, με τον τίτλο και τον αριθμό του κλιπ κάτω από την εικόνα, ώστε να ξέρετε πόσα μένουν. Δεν χρειάζεται να σέρνετε αρχεία σε άλλο πρόγραμμα αναπαραγωγής δέκα λεπτά πριν από την προπόνηση.",
+      "label": "Λειτουργία παρουσίασης σε οθόνη αίθουσας ανάλυσης: το κλιπ παίζει σε μαύρο φόντο, με το Κλιπ {n} από {total}, {title}, την κατηγορία του και τα χειριστήρια αναπαραγωγής κάτω από την εικόνα",
+      "clipOf": "Κλιπ {n} από {total}",
+      "auto": "Αυτόματη μετάβαση στο επόμενο κλιπ",
+      "on": "Ενεργό"
     },
     "guides": {
-      "heading": "Coaching guides",
-      "compares": "How it compares",
-      "vs": "Basketball Video Analyzer vs {tool}"
+      "heading": "Οδηγοί για προπονητές",
+      "compares": "Πώς συγκρίνεται",
+      "vs": "Basketball Video Analyzer ή {tool}"
     },
     "faq": {
-      "heading": "Questions coaches ask",
+      "heading": "Ερωτήσεις που κάνουν οι προπονητές",
       "items": [
         {
-          "q": "Is it really free?",
-          "a": "Yes. There is no paid tier, no trial and no account. The code is open source under the AGPL-3.0 licence, so anyone can read it on GitHub."
+          "q": "Είναι πραγματικά δωρεάν;",
+          "a": "Ναι. Δεν υπάρχει επί πληρωμή έκδοση, δοκιμαστική περίοδος ή λογαριασμός. Ο κώδικας είναι ανοιχτός με άδεια AGPL-3.0, οπότε ο καθένας μπορεί να τον διαβάσει στο GitHub."
         },
         {
-          "q": "Does it upload my game film anywhere?",
-          "a": "No. Videos, clips and projects stay in folders on your own computer. The app goes online only to check for updates, to import a YouTube or Vimeo video when you paste a link, and to send feedback when you write some."
+          "q": "Ανεβάζει κάπου τα βίντεο των αγώνων μου;",
+          "a": "Όχι. Τα βίντεο, τα κλιπ και τα έργα μένουν σε φακέλους στον δικό σας υπολογιστή. Η εφαρμογή συνδέεται στο ίντερνετ μόνο για να ελέγξει για ενημερώσεις, για να εισαγάγει ένα βίντεο από YouTube ή Vimeo όταν επικολλάτε σύνδεσμο και για να στείλει σχόλια όταν γράφετε."
         },
         {
-          "q": "Does it work offline?",
-          "a": "Yes, apart from YouTube or Vimeo import, update checks and sending feedback. Cutting, tagging, drawing and exporting all run on your machine."
+          "q": "Λειτουργεί χωρίς ίντερνετ;",
+          "a": "Ναι, εκτός από την εισαγωγή από YouTube ή Vimeo, τον έλεγχο για ενημερώσεις και την αποστολή σχολίων. Η κοπή, η σήμανση, η σχεδίαση και η εξαγωγή γίνονται όλα στον υπολογιστή σας."
         },
         {
-          "q": "Does it run on Mac and Windows?",
-          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64."
+          "q": "Τρέχει σε Mac και Windows;",
+          "a": "Ναι, και σε Linux. Τα Windows 10 ή νεότερα παίρνουν πρόγραμμα εγκατάστασης .exe. Σε macOS 11 ή νεότερο υπάρχουν δύο είδωλα δίσκου: BasketballVideoAnalyzer.dmg για Apple Silicon (M1 ή νεότερο) και BasketballVideoAnalyzer-x64.dmg για Mac με Intel. Το Linux παίρνει πακέτο .deb ή .rpm, για x64 ή arm64."
         },
         {
-          "q": "Can I export to Sportscode, Hudl or Excel?",
-          "a": "Clips export as MP4 files, one folder per category, which you can upload to Hudl, Google Drive or anywhere else. The clip list exports as CSV for Excel or Google Sheets, as JSON, or as a Sportscode-compatible timeline XML. There is no direct upload to Hudl."
+          "q": "Μπορώ να εξαγάγω σε Sportscode, Hudl ή Excel;",
+          "a": "Τα κλιπ εξάγονται ως αρχεία MP4, ένας φάκελος ανά κατηγορία, που μπορείτε να ανεβάσετε στο Hudl, στο Google Drive ή οπουδήποτε αλλού. Η λίστα κλιπ εξάγεται ως CSV για Excel ή Google Sheets, ως JSON ή ως XML γραμμής χρόνου συμβατό με Sportscode. Δεν υπάρχει απευθείας ανέβασμα στο Hudl."
         },
         {
-          "q": "Which video files does it open?",
-          "a": "MP4, MOV, MKV, WebM and M4V open as they are. For camera files (.mts and .m2ts), AVI, WMV, FLV, MPEG and ProRes, the app offers to make an MP4 copy it can play, and leaves the original file alone."
+          "q": "Ποια αρχεία βίντεο ανοίγει;",
+          "a": "Τα MP4, MOV, MKV, WebM και M4V ανοίγουν ως έχουν. Για αρχεία κάμερας (.mts και .m2ts), AVI, WMV, FLV, MPEG και ProRes, η εφαρμογή προτείνει να φτιάξει ένα αντίγραφο MP4 που μπορεί να παίξει και αφήνει ανέγγιχτο το αρχικό αρχείο."
         }
       ],
-      "requirements": "System requirements",
+      "requirements": "Απαιτήσεις συστήματος",
       "needs": [
         {
           "os": "Windows",
-          "need": "Windows 10 or later, 64-bit"
+          "need": "Windows 10 ή νεότερα, 64-bit"
         },
         {
           "os": "macOS",
-          "need": "macOS 11 or later, on Apple Silicon or Intel"
+          "need": "macOS 11 ή νεότερο, σε Apple Silicon ή Intel"
         },
         {
           "os": "Linux",
-          "need": "64-bit, .deb (Ubuntu 18.04 or later) or .rpm"
+          "need": "64-bit, .deb (Ubuntu 18.04 ή νεότερο) ή .rpm"
         },
         {
-          "os": "Memory and disk",
-          "need": "4 GB of RAM (8 GB recommended), 2 GB free plus room for your clips"
+          "os": "Μνήμη και δίσκος",
+          "need": "4 GB RAM (συνιστώνται 8 GB), 2 GB ελεύθερα συν χώρο για τα κλιπ σας"
         }
       ]
     },
     "closing": {
-      "heading": "Free, and the code is public.",
-      "sub": "Your film stays on your computer.",
-      "body": "There is no account and no paid version, and the code is on GitHub under the AGPL. If something breaks or you want a feature, open an issue there."
+      "heading": "Δωρεάν, και ο κώδικας είναι δημόσιος.",
+      "sub": "Τα βίντεό σας μένουν στον υπολογιστή σας.",
+      "body": "Δεν υπάρχει λογαριασμός ούτε επί πληρωμή έκδοση, και ο κώδικας είναι στο GitHub με άδεια AGPL. Αν κάτι χαλάσει ή θέλετε μια λειτουργία, ανοίξτε ένα issue εκεί."
     }
   },
   "filmBreakdown": {
     "meta": {
-      "title": "How to Break Down Game Film Fast",
-      "fullTitle": "How to Break Down Basketball Game Film Fast | Basketball Video Analyzer",
-      "description": "A simple workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut list. Free and open source."
+      "title": "Πώς να αναλύσετε γρήγορα το βίντεο ενός αγώνα",
+      "fullTitle": "Γρήγορη ανάλυση βίντεο μπάσκετ | Basketball Video Analyzer",
+      "description": "Μια απλή διαδικασία για κοπή, σήμανση και εξαγωγή κλιπ μπάσκετ από το βίντεο του αγώνα, με όλες τις συντομεύσεις. Δωρεάν, ανοιχτού κώδικα."
     },
     "schema": {
-      "headline": "How to break down basketball game film fast",
-      "description": "A simple three-pass workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut reference.",
-      "breadcrumb": "How to break down game film"
+      "headline": "Πώς να αναλύσετε γρήγορα το βίντεο ενός αγώνα μπάσκετ",
+      "description": "Μια απλή διαδικασία τριών περασμάτων για κοπή, σήμανση και εξαγωγή κλιπ μπάσκετ από το βίντεο του αγώνα, με πλήρη λίστα συντομεύσεων πληκτρολογίου.",
+      "breadcrumb": "Πώς να αναλύσετε το βίντεο ενός αγώνα"
     },
-    "h1": "How to break down game film fast",
-    "intro": "I used to do this in VLC: scrub to a play, write down the timestamp, scrub to the next one. By the end you have a page of timestamps and no good way to show any of it to a player. This is what I do now. It takes about the length of the game plus a few minutes.",
+    "h1": "Πώς να αναλύσετε γρήγορα το βίντεο ενός αγώνα",
+    "intro": "Παλιά το έκανα στο VLC: πήγαινα σε μια φάση, σημείωνα τη χρονοσφραγίδα, πήγαινα στην επόμενη. Στο τέλος είχες μια σελίδα με χρόνους και κανέναν καλό τρόπο να δείξεις κάτι από αυτά σε έναν παίκτη. Αυτό κάνω τώρα. Κρατά περίπου όσο ο αγώνας, συν λίγα λεπτά.",
     "pass1": {
-      "heading": "Pass 1: load the game, set up a project",
-      "body": "Drag the game file in and make a project for it. I keep one project per game or opponent so clips from different nights don't pile up together. MP4 and MOV open straight away. Camera files and old AVIs need an MP4 copy first, and the app makes it for you."
+      "heading": "Πέρασμα 1: φορτώστε τον αγώνα, φτιάξτε ένα έργο",
+      "body": "Σύρετε μέσα το αρχείο του αγώνα και φτιάξτε ένα έργο γι' αυτό. Κρατώ ένα έργο ανά αγώνα ή αντίπαλο, ώστε τα κλιπ από διαφορετικές βραδιές να μην ανακατεύονται. Τα MP4 και MOV ανοίγουν αμέσως. Τα αρχεία κάμερας και τα παλιά AVI χρειάζονται πρώτα ένα αντίγραφο MP4, και η εφαρμογή το φτιάχνει για εσάς."
     },
     "pass2": {
-      "heading": "Pass 2: mark the plays that matter",
-      "body": "Watch the game through and grab the plays you want to keep. For each one you set an in-point and an out-point, then tag it. The shortcuts are there so you can do all of it without taking your hands off the keyboard:",
+      "heading": "Πέρασμα 2: σημειώστε τις φάσεις που μετράνε",
+      "body": "Δείτε τον αγώνα από την αρχή ως το τέλος και κρατήστε τις φάσεις που θέλετε. Για καθεμία ορίζετε σημείο έναρξης και σημείο λήξης και μετά τη σημαίνετε. Οι συντομεύσεις υπάρχουν για να τα κάνετε όλα χωρίς να αφήσετε το πληκτρολόγιο:",
       "keys": [
         {
           "key": "Space",
-          "text": "play / pause"
+          "text": "αναπαραγωγή / παύση"
         },
         {
           "key": "Z",
-          "text": "mark the start of the clip"
+          "text": "σημείο έναρξης του κλιπ"
         },
         {
           "key": "M",
-          "text": "mark the end, which opens the clip form"
+          "text": "σημείο λήξης, που ανοίγει τη φόρμα του κλιπ"
         },
         {
           "key": "Shift + ← →",
-          "text": "step frame by frame to trim the edges"
+          "text": "καρέ καρέ, για να κόψετε τις άκρες"
         }
       ],
-      "configurable": "Both mark keys are configurable in Settings.",
-      "tagging": "Tag clips as you cut them. A clip can have more than one tag, so a possession that's both a pick-and-roll and a missed rotation can go under both. Do it while you're watching rather than going back over the game a second time.",
+      "configurable": "Και τα δύο πλήκτρα σήμανσης αλλάζουν στις Ρυθμίσεις.",
+      "tagging": "Σημάνετε τα κλιπ καθώς τα κόβετε. Ένα κλιπ μπορεί να έχει περισσότερες από μία ετικέτες, οπότε μια κατοχή που είναι και πικ εν ρολ και χαμένη αμυντική περιστροφή μπαίνει και στις δύο. Κάντε το όσο βλέπετε τον αγώνα, όχι σε δεύτερο πέρασμα.",
       "shot": {
-        "alt": "The app with a game paused at 36:20 of 1:25:39 and an In marker on the scrub bar. Below it, between the Mark In (Z) and Mark Out (M) buttons, the readout says Mark In 36:02 and Duration 0:18, with the hint \"Press M where the play ends.\"",
-        "caption": "Z set the start at 36:02. The playhead is 18 seconds on, so pressing M now would end the clip at 36:20."
+        "alt": "Η εφαρμογή με έναν αγώνα σε παύση στο 36:20 από 1:25:39 και ένα σημάδι έναρξης στη μπάρα αναζήτησης. Από κάτω, ανάμεσα στα κουμπιά Σημείο έναρξης (Z) και Σημείο λήξης (M), η ένδειξη γράφει Σημείο έναρξης 36:02 και Διάρκεια 0:18, με την υπόδειξη «Πατήστε M εκεί που τελειώνει η φάση».",
+        "caption": "Το Z όρισε την αρχή στο 36:02. Η κεφαλή αναπαραγωγής είναι 18 δευτερόλεπτα μετά, οπότε αν πατήσετε τώρα M το κλιπ τελειώνει στο 36:20."
       }
     },
     "scoreboard": {
-      "heading": "If the stream shows the score, let the app find the baskets",
-      "body": "A lot of club streams burn a score graphic into the corner of the video. The Read the scoreboard button, above the video, scans that graphic twice a second and lists every basket with its quarter, game clock, team, and 2PT or 3PT. You draw a box around each score once, and around the game clock and shot clock if the graphic has them. Then you type the numbers a few frames show, and the app learns that graphic's digits.",
-      "body2": "A 25-minute video takes a minute or two to read. It is still marked experimental, so check the drafts you're unsure of, untick any misreads, and cut the rest in one go. With a shot clock it also tags each basket Transition, Half court, Late clock or Second chance. It won't work on a scoreboard filmed by a moving camera, because the boxes have to stay put.",
+      "heading": "Αν η μετάδοση δείχνει το σκορ, αφήστε την εφαρμογή να βρει τα καλάθια",
+      "body": "Πολλές μεταδόσεις συλλόγων έχουν ένα γραφικό σκορ στη γωνία του βίντεο. Το κουμπί Ανάγνωση σκορ, πάνω από το βίντεο, σαρώνει αυτό το γραφικό δύο φορές το δευτερόλεπτο και καταγράφει κάθε καλάθι με την περίοδο, τον χρόνο αγώνα, την ομάδα και αν ήταν 2PT ή 3PT. Σχεδιάζετε μία φορά ένα πλαίσιο γύρω από κάθε σκορ, και γύρω από τον χρόνο αγώνα και τον χρόνο επίθεσης αν τους δείχνει το γραφικό. Μετά γράφετε τους αριθμούς που δείχνουν μερικά καρέ, και η εφαρμογή μαθαίνει τα ψηφία αυτού του γραφικού.",
+      "body2": "Ένα βίντεο 25 λεπτών θέλει ένα με δύο λεπτά για να διαβαστεί. Η λειτουργία είναι ακόμη πειραματική, οπότε ελέγξτε τα πρόχειρα κλιπ για τα οποία δεν είστε σίγουροι, ξετσεκάρετε όσα διαβάστηκαν λάθος και κόψτε τα υπόλοιπα μονομιάς. Με χρόνο επίθεσης σημαίνει επίσης κάθε καλάθι ως Τρανζίσιον, Σετ επίθεση, Τέλος επίθεσης ή Δεύτερη ευκαιρία. Δεν λειτουργεί με πίνακα σκορ που τον τραβά κάμερα σε κίνηση, γιατί τα πλαίσια πρέπει να μένουν στη θέση τους.",
       "shot": {
-        "alt": "The Read the scoreboard window at step 4 of 4: SIMECQ 78, Lobos 70, the score in each quarter, points per possession and five scoring runs, then a list of 62 draft clips with when, team, shot and possession, above the buttons Change the boxes and Cut clips (62).",
-        "caption": "The review step, here on made-up readings. Free throws stay out of the drafts unless you tick the box, and the clips land in team, 3PT and possession categories."
+        "alt": "Το παράθυρο Ανάγνωση σκορ στο βήμα 4 από 4: SIMECQ 78, Lobos 70, το σκορ σε κάθε περίοδο, οι πόντοι ανά κατοχή και πέντε σερί, και μετά μια λίστα με 62 πρόχειρα κλιπ με πότε, ομάδα, σουτ και κατοχή, πάνω από τα κουμπιά Αλλαγή πλαισίων και Κοπή κλιπ (62).",
+        "caption": "Το βήμα ελέγχου, εδώ με φανταστικές μετρήσεις. Οι βολές μένουν εκτός των πρόχειρων κλιπ αν δεν τσεκάρετε το κουτάκι, και τα κλιπ μπαίνουν σε κατηγορίες ομάδας, 3PT και κατοχής."
       }
     },
     "categories": {
-      "heading": "Set up categories that match how you talk about the game",
-      "body": "Categories nest, so build them out the way you already describe things in practice. This is enough to start:",
+      "heading": "Φτιάξτε κατηγορίες που ταιριάζουν με τον τρόπο που μιλάτε για το παιχνίδι",
+      "body": "Οι κατηγορίες μπαίνουν η μία μέσα στην άλλη, οπότε στήστε τες όπως ήδη περιγράφετε τα πράγματα στην προπόνηση. Αυτό αρκεί για αρχή:",
       "examples": [
-        "Offense → Pick & Roll, Transition, Post-ups, ATOs",
-        "Defense → Zone, Switching, Closeouts, Rebounding",
-        "Teaching → Great possessions, Turnovers, Effort plays"
+        "Επίθεση → Πικ εν ρολ, Τρανζίσιον, Παιχνίδι στο ποστ, ATO",
+        "Άμυνα → Ζώνη, Αλλαγές, Κλεισίματα, Ριμπάουντ",
+        "Διδασκαλία → Εξαιρετικές κατοχές, Λάθη, Φάσεις προσπάθειας"
       ],
-      "body2": "Keep the list short to begin with. Five or six categories you reach for every game will serve you better than a deep tree you stop maintaining by November. You can rename and move things around as the season goes."
+      "body2": "Κρατήστε τη λίστα μικρή στην αρχή. Πέντε ή έξι κατηγορίες που χρησιμοποιείτε σε κάθε αγώνα θα σας εξυπηρετήσουν καλύτερα από ένα βαθύ δέντρο που θα έχετε παρατήσει μέχρι τον Νοέμβριο. Μπορείτε να μετονομάζετε και να μετακινείτε πράγματα όσο προχωρά η σεζόν."
     },
     "pass3": {
-      "heading": "Pass 3: export the folders",
-      "body": "When you're done, export. You get one folder per category with the clips inside, named so you can tell them apart. Put them on a shared drive, copy them to a stick for the film room, or pull them into whatever you present with. They're ordinary video files, and nothing uploads anywhere, so you can hand them to a player who's never heard of this app.",
-      "stats": "If you also want the numbers from the same game, the stats are a separate job. {link}, from the same developer, records them live from the bench on a phone or tablet.",
+      "heading": "Πέρασμα 3: εξαγάγετε τους φακέλους",
+      "body": "Όταν τελειώσετε, κάντε εξαγωγή. Παίρνετε έναν φάκελο ανά κατηγορία με τα κλιπ μέσα, με ονόματα που τα ξεχωρίζουν. Βάλτε τους σε έναν κοινόχρηστο δίσκο, αντιγράψτε τους σε ένα stick για την αίθουσα ανάλυσης ή φέρτε τους σε ό,τι χρησιμοποιείτε για παρουσίαση. Είναι κανονικά αρχεία βίντεο και τίποτα δεν ανεβαίνει πουθενά, οπότε μπορείτε να τα δώσετε σε έναν παίκτη που δεν έχει ακούσει ποτέ γι' αυτή την εφαρμογή.",
+      "stats": "Αν θέλετε και τους αριθμούς από τον ίδιο αγώνα, τα στατιστικά είναι άλλη δουλειά. Το {link}, από τον ίδιο δημιουργό, τα καταγράφει ζωντανά από τον πάγκο σε κινητό ή tablet.",
       "statsLink": "Basketball Stats App"
     },
     "cta": {
-      "heading": "Try the workflow",
-      "body": "Basketball Video Analyzer is free and open source, on Windows, macOS, and Linux. Your film stays on your computer."
+      "heading": "Δοκιμάστε τη διαδικασία",
+      "body": "Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Τα βίντεό σας μένουν στον υπολογιστή σας."
     }
   },
   "forCoaches": {
     "meta": {
-      "title": "Film Review for Basketball Coaches",
-      "fullTitle": "Film Review for Basketball Coaches | Basketball Video Analyzer",
-      "description": "Run weekly film review without paying for a platform: clip the teaching moments, group them by theme, and hand players a folder they'll actually watch."
+      "title": "Ανάλυση βίντεο για προπονητές μπάσκετ",
+      "fullTitle": "Ανάλυση βίντεο για προπονητές | Basketball Video Analyzer",
+      "description": "Εβδομαδιαία ανάλυση βίντεο χωρίς συνδρομή σε πλατφόρμα: κόψτε τις διδακτικές φάσεις, ομαδοποιήστε τες και δώστε στους παίκτες έναν φάκελο που θα δουν."
     },
     "schema": {
-      "headline": "Film review for basketball coaches",
-      "description": "A weekly film-review workflow for basketball coaches: clip the teaching moments, group them by theme across games, and share short folders players will watch.",
-      "breadcrumb": "Film review for coaches"
+      "headline": "Ανάλυση βίντεο για προπονητές μπάσκετ",
+      "description": "Μια εβδομαδιαία διαδικασία ανάλυσης βίντεο για προπονητές μπάσκετ: κόψτε τις διδακτικές φάσεις, ομαδοποιήστε τες ανά θέμα από πολλούς αγώνες και μοιραστείτε σύντομους φακέλους που θα δουν οι παίκτες.",
+      "breadcrumb": "Ανάλυση βίντεο για προπονητές"
     },
-    "h1": "Film review that players actually watch",
-    "intro": "A full game is too long for anyone to sit through a second time. Most of film review is cutting it down to the ten or fifteen possessions worth talking about. Here's a weekly rhythm that keeps that to one sitting.",
+    "h1": "Ανάλυση βίντεο που οι παίκτες βλέπουν πραγματικά",
+    "intro": "Ένας ολόκληρος αγώνας είναι πολύ μεγάλος για να τον ξαναδεί κανείς. Το μεγαλύτερο μέρος της ανάλυσης βίντεο είναι να τον μικρύνετε στις δέκα ή δεκαπέντε κατοχές που αξίζει να συζητηθούν. Ορίστε ένας εβδομαδιαίος ρυθμός που το χωρά σε μία καθισιά.",
     "fresh": {
-      "heading": "Clip while the game is fresh",
-      "body": "Sit down with the tape the day after the game and make one pass through it. Mark the possessions you'll want to bring up, like a good closeout or a rotation you want to fix, and tag each one as you go. You're not building the lesson yet, just collecting the clips you'll use for it."
+      "heading": "Κόψτε κλιπ όσο ο αγώνας είναι φρέσκος",
+      "body": "Καθίστε με το βίντεο την επόμενη μέρα του αγώνα και περάστε το μία φορά. Σημειώστε τις κατοχές που θέλετε να συζητήσετε, όπως ένα καλό κλείσιμο ή μια περιστροφή που θέλετε να διορθώσετε, και σημάνετε την καθεμία καθώς προχωράτε. Δεν φτιάχνετε ακόμη το μάθημα, απλώς μαζεύετε τα κλιπ που θα χρησιμοποιήσετε."
     },
     "group": {
-      "heading": "Group clips by the lesson",
-      "body": "Categories let you pull from more than one game at a time. A \"transition defense\" folder with clips from your last three games shows a player the recurring problem better than sitting through three game files would. Five examples of the same mistake, back to back, usually makes the point on its own.",
+      "heading": "Ομαδοποιήστε τα κλιπ ανά μάθημα",
+      "body": "Οι κατηγορίες σάς επιτρέπουν να τραβάτε κλιπ από περισσότερους από έναν αγώνες μαζί. Ένας φάκελος «άμυνα στο τρανζίσιον» με κλιπ από τους τρεις τελευταίους αγώνες δείχνει σε έναν παίκτη το επαναλαμβανόμενο πρόβλημα καλύτερα από τρία ολόκληρα αρχεία αγώνων. Πέντε παραδείγματα του ίδιου λάθους, το ένα μετά το άλλο, συνήθως λένε από μόνα τους αυτό που θέλετε.",
       "shot": {
-        "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-        "caption": "Each sub-category takes a color from its parent's family: blues and a teal under Defense, purples and pinks under Offense, greens under Rebounding."
+        "alt": "Η λίστα κατηγοριών στο παράθυρο Ρυθμίσεις. Ατομική άμυνα, Πρέσινγκ και Άμυνα ζώνης σε εσοχή κάτω από την Άμυνα με μπλε, μετά η Επίθεση με μωβ με Αιφνιδιασμό, Απομόνωση, Πικ εν ρολ και Παιχνίδι στο ποστ, μετά το Ριμπάουντ με πράσινο με Αμυντικό ριμπάουντ και Επιθετικό ριμπάουντ.",
+        "caption": "Κάθε υποκατηγορία παίρνει χρώμα από την οικογένεια του γονέα της: μπλε και ένα γαλαζοπράσινο κάτω από την Άμυνα, μωβ και ροζ κάτω από την Επίθεση, πράσινα κάτω από το Ριμπάουντ."
       }
     },
     "share": {
-      "heading": "Hand it to players in a form they'll open",
-      "body": "Export the folders and drop them wherever your team already is, like a shared drive, a group chat, or a stick for the film room. A handful of short, labeled clips is easy to open and quick to watch, which is most of what gets players to look at them at all. The clips are plain video, so there's nothing for them to install and no login to deal with."
+      "heading": "Δώστε το στους παίκτες σε μορφή που θα ανοίξουν",
+      "body": "Εξαγάγετε τους φακέλους και βάλτε τους εκεί που ήδη βρίσκεται η ομάδα σας, όπως έναν κοινόχρηστο δίσκο, μια ομαδική συνομιλία ή ένα stick για την αίθουσα ανάλυσης. Λίγα σύντομα κλιπ με ετικέτες ανοίγουν εύκολα και βλέπονται γρήγορα, και αυτό είναι το μεγαλύτερο μέρος του να τα δουν οι παίκτες. Τα κλιπ είναι απλά βίντεο, οπότε δεν χρειάζεται να εγκαταστήσουν τίποτα ούτε να συνδεθούν κάπου."
     },
     "assistants": {
-      "heading": "Split the work with your assistants",
-      "body": "If an assistant scouts the next opponent, or you each take a half of the same game, use Share project in the clip library. It writes one folder with the project, every clip and, if you tick the box, the game videos. Pass it over on a shared drive or a stick, and they open it with Open shared project. When the folder comes back, the app lists what's new, changed or deleted before anything is applied. Where you both edited the same clip, you pick which version to keep."
+      "heading": "Μοιράστε τη δουλειά με τους βοηθούς σας",
+      "body": "Αν ένας βοηθός κάνει σκάουτινγκ στον επόμενο αντίπαλο ή αν πάρετε ο καθένας ένα ημίχρονο του ίδιου αγώνα, χρησιμοποιήστε την Κοινή χρήση έργου στη βιβλιοθήκη κλιπ. Γράφει έναν φάκελο με το έργο, όλα τα κλιπ και, αν τσεκάρετε το κουτάκι, τα βίντεο των αγώνων. Δώστε τον σε κοινόχρηστο δίσκο ή σε stick, και τον ανοίγουν με το Άνοιγμα κοινόχρηστου έργου. Όταν ο φάκελος επιστρέψει, η εφαρμογή δείχνει τι είναι νέο, τι άλλαξε ή τι διαγράφηκε πριν εφαρμοστεί οτιδήποτε. Όπου επεξεργαστήκατε και οι δύο το ίδιο κλιπ, διαλέγετε ποια έκδοση κρατάτε."
     },
     "reels": {
-      "heading": "Keep individual reels for development",
-      "body": "Tag clips by player as well as by theme, and you can give each kid a short reel of just their own possessions, the good reads and the couple of things to clean up. It's the same library viewed a different way, and it's where a lot of the individual development work happens."
+      "heading": "Κρατήστε ατομικά βίντεο για την εξέλιξη των παικτών",
+      "body": "Σημάνετε τα κλιπ και ανά παίκτη, όχι μόνο ανά θέμα, και μπορείτε να δώσετε σε κάθε παιδί ένα σύντομο βίντεο μόνο με τις δικές του κατοχές, τις καλές αποφάσεις και τα δυο-τρία πράγματα που θέλουν διόρθωση. Είναι η ίδια βιβλιοθήκη από άλλη ματιά, και εκεί γίνεται μεγάλο μέρος της ατομικής δουλειάς."
     },
     "cta": {
-      "heading": "Free for any program",
-      "body": "There's no subscription and no per-seat pricing. Put it on the staff laptop and start clipping. Windows, macOS, and Linux."
+      "heading": "Δωρεάν για κάθε ομάδα",
+      "body": "Δεν υπάρχει συνδρομή ούτε χρέωση ανά χρήστη. Βάλτε το στον φορητό του τεχνικού επιτελείου και αρχίστε να κόβετε κλιπ. Windows, macOS και Linux."
     }
   },
   "scouting": {
     "meta": {
-      "title": "Scouting Opponents From Game Film",
-      "fullTitle": "Scouting Opponents From Game Film | Basketball Video Analyzer",
-      "description": "Turn an opponent's game tape into a scouting report: clip their sets, tag tendencies, and export a folder your staff and players can study before tip-off."
+      "title": "Σκάουτινγκ αντιπάλων από βίντεο αγώνων",
+      "fullTitle": "Σκάουτινγκ αντιπάλων από βίντεο | Basketball Video Analyzer",
+      "description": "Κάντε το βίντεο ενός αντιπάλου αναφορά scouting: κόψτε τα συστήματά του, σημάνετε τις συνήθειές του και εξαγάγετε έναν φάκελο για επιτελείο και παίκτες."
     },
     "schema": {
-      "headline": "Scouting opponents from game film",
-      "description": "How to build a basketball scouting report from an opponent's game tape: set up categories, clip tendencies across multiple games, and export a scout folder for your staff.",
-      "breadcrumb": "Scouting opponents from film"
+      "headline": "Σκάουτινγκ αντιπάλων από βίντεο αγώνων",
+      "description": "Πώς να φτιάξετε μια αναφορά scouting μπάσκετ από τα βίντεο ενός αντιπάλου: στήστε κατηγορίες, κόψτε τις συνήθειές του από πολλούς αγώνες και εξαγάγετε έναν φάκελο για το επιτελείο σας.",
+      "breadcrumb": "Σκάουτινγκ αντιπάλων από βίντεο"
     },
-    "h1": "Scout an opponent from their own film",
-    "intro": "A scout is easier for a team to take in when you can show it. \"They run a lot of horns\" means more once they've watched five possessions of it. You can put that together straight from an opponent's game tape.",
+    "h1": "Κάντε σκάουτινγκ σε έναν αντίπαλο από τα δικά του βίντεο",
+    "intro": "Ένα σκάουτινγκ το καταλαβαίνει πιο εύκολα μια ομάδα όταν μπορείτε να το δείξετε. Το «παίζουν πολύ horns» λέει περισσότερα όταν έχουν δει πέντε κατοχές με αυτό. Μπορείτε να το φτιάξετε κατευθείαν από τα βίντεο αγώνων του αντιπάλου.",
     "categories": {
-      "heading": "Set up the categories first",
-      "body": "Before you watch, turn the questions you need answered into categories: their go-to sets, after-timeout plays, out-of-bounds plays, how they break a press, what they do on the last shot of a quarter. Once those exist, watching the tape is mostly dropping each possession into the right one."
+      "heading": "Φτιάξτε πρώτα τις κατηγορίες",
+      "body": "Πριν δείτε το βίντεο, κάντε κατηγορίες τις ερωτήσεις που θέλετε να απαντήσετε: τα αγαπημένα τους συστήματα, οι φάσεις μετά από τάιμ άουτ, οι επαναφορές από τα πλάγια και τη βάση, πώς σπάνε το πρέσινγκ, τι κάνουν στην τελευταία επίθεση της περιόδου. Όταν υπάρχουν, το να βλέπετε το βίντεο είναι κυρίως να ρίχνετε κάθε κατοχή στη σωστή."
     },
     "tendencies": {
-      "heading": "Clip their tendencies",
-      "body": "A lot of what's useful is in the things they repeat. Tag their best scorer's go-to move, which way a particular guard drives, who they go after in switches, when they crash the offensive glass and when they get back. A single clip doesn't show much, but once you've tagged ten possessions of the same tendency you have something concrete to plan around.",
+      "heading": "Κόψτε τις συνήθειές τους",
+      "body": "Πολλά από τα χρήσιμα βρίσκονται σε όσα επαναλαμβάνουν. Σημάνετε την αγαπημένη κίνηση του καλύτερου σκόρερ τους, προς τα πού διεισδύει ένας συγκεκριμένος γκαρντ, ποιον κυνηγούν στις αλλαγές, πότε πάνε στο επιθετικό ριμπάουντ και πότε γυρίζουν πίσω. Ένα μόνο κλιπ δεν δείχνει πολλά, αλλά όταν έχετε σημάνει δέκα κατοχές με την ίδια συνήθεια έχετε κάτι συγκεκριμένο για να σχεδιάσετε.",
       "shot": {
-        "alt": "The clip library beside the video, listing the 10 clips from SIMECQ vs Lobos with each one's category, such as Defense › Press, Offense › Post Up, Transition and Turnovers, plus its length and status.",
-        "caption": "Ten clips from one game, each filed under a category. Clip two more games into the same categories and you'll see which plays are a habit."
+        "alt": "Η βιβλιοθήκη κλιπ δίπλα στο βίντεο, με τα 10 κλιπ από το SIMECQ - Lobos και την κατηγορία του καθενός, όπως Άμυνα › Πρέσινγκ, Επίθεση › Παιχνίδι στο ποστ, Τρανζίσιον και Λάθη, μαζί με τη διάρκεια και την κατάστασή του.",
+        "caption": "Δέκα κλιπ από έναν αγώνα, το καθένα σε μια κατηγορία. Κόψτε άλλους δύο αγώνες στις ίδιες κατηγορίες και θα δείτε ποιες φάσεις είναι συνήθεια."
       }
     },
     "games": {
-      "heading": "Pull from more than one game",
-      "body": "One game can be misleading. A team gets hot, or a set works once and you never see it again. If you can get two or three of their games, clip all of them into the same categories. The tendencies that show up across every game are the ones worth preparing for.",
-      "stats": "Film shows how they play. Numbers show how often. If you keep stats on your games, {link}, from the same developer, tracks box scores and shot charts from the bench, and its shot chart is a quick check on what the clips suggest.",
+      "heading": "Πάρτε υλικό από περισσότερους από έναν αγώνες",
+      "body": "Ένας αγώνας μπορεί να σας παραπλανήσει. Μια ομάδα παίρνει φωτιά ή ένα σύστημα πετυχαίνει μία φορά και δεν το ξαναβλέπετε. Αν βρείτε δύο ή τρεις αγώνες τους, κόψτε όλους στις ίδιες κατηγορίες. Οι συνήθειες που εμφανίζονται σε κάθε αγώνα είναι αυτές για τις οποίες αξίζει να προετοιμαστείτε.",
+      "stats": "Το βίντεο δείχνει πώς παίζουν. Οι αριθμοί δείχνουν πόσο συχνά. Αν κρατάτε στατιστικά στους αγώνες σας, το {link}, από τον ίδιο δημιουργό, καταγράφει box scores και χάρτες σουτ από τον πάγκο, και ο χάρτης σουτ του είναι ένας γρήγορος έλεγχος για όσα δείχνουν τα κλιπ.",
       "statsLink": "Basketball Stats App"
     },
     "export": {
-      "heading": "Export a scout folder for the staff",
-      "body": "Export the categories as folders and you have a scouting package you can share: \"Horns\", \"Their press\", \"ATOs\", ready to walk through with the staff or show players the day before. It pairs with a written report, since the clips back up what you wrote. Everything stays on your machine, so you're not uploading an opponent's film anywhere."
+      "heading": "Εξαγάγετε έναν φάκελο σκάουτινγκ για το επιτελείο",
+      "body": "Εξαγάγετε τις κατηγορίες ως φακέλους και έχετε ένα πακέτο σκάουτινγκ για να το μοιραστείτε: «Horns», «Το πρέσινγκ τους», «ATO», έτοιμα για να τα δείτε με το επιτελείο ή να τα δείξετε στους παίκτες την προηγούμενη μέρα. Συνδυάζεται με μια γραπτή αναφορά, αφού τα κλιπ στηρίζουν όσα γράψατε. Όλα μένουν στον υπολογιστή σας, οπότε δεν ανεβάζετε πουθενά το βίντεο ενός αντιπάλου."
     },
     "cta": {
-      "heading": "Build your next scout",
-      "body": "Free and open source, on Windows, macOS, and Linux. No account, and no limit on how much you clip."
+      "heading": "Φτιάξτε το επόμενο σκάουτινγκ",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Χωρίς λογαριασμό και χωρίς όριο στα κλιπ."
     }
   },
   "shotChart": {
     "meta": {
-      "title": "Shot Charts From Game Film",
-      "fullTitle": "How to Make a Basketball Shot Chart From Game Film | Free",
-      "description": "Make a shot chart from your own game video: mark each shot's spot on a half court as you clip it, then filter the chart by player, quarter or play type. Free."
+      "title": "Χάρτες σουτ από βίντεο αγώνων",
+      "fullTitle": "Πώς να φτιάξετε χάρτη σουτ μπάσκετ από βίντεο | Δωρεάν",
+      "description": "Φτιάξτε χάρτη σουτ από το βίντεο του αγώνα σας: σημειώστε το σημείο κάθε σουτ καθώς το κόβετε και φιλτράρετε ανά παίκτη, περίοδο ή φάση. Δωρεάν."
     },
     "schema": {
-      "breadcrumb": "Shot charts from game film"
+      "breadcrumb": "Χάρτες σουτ από βίντεο αγώνων"
     },
-    "h1": "Shot charts from game film",
-    "intro": "A shot chart answers questions a box score can't. Where does their best scorer shoot from when the game is close? Does your team stop attacking the paint in the fourth quarter? If you already cut your game film into clips, the chart is a few extra clicks per shot.",
+    "h1": "Χάρτες σουτ από βίντεο αγώνων",
+    "intro": "Ένας χάρτης σουτ απαντά σε ερωτήσεις που δεν απαντά το box score. Από πού σουτάρει ο καλύτερος σκόρερ τους όταν ο αγώνας είναι κλειστός; Σταματά η ομάδα σας να επιτίθεται στη ρακέτα στην τέταρτη περίοδο; Αν ήδη κόβετε τα βίντεο των αγώνων σας σε κλιπ, ο χάρτης θέλει λίγα κλικ ακόμη ανά σουτ.",
     "mark": {
-      "heading": "Mark the spot as you clip",
-      "body": "In Basketball Video Analyzer you mark the start and end of a play with Z and M, then save it with its categories and players. The same form has an optional shot location: a half court where you click the spot the shot came from. Doing it while the play is still on screen is the quick way. Going back through a game later to place shots takes much longer.",
-      "body2": "Tag the shots the way you want to read them later. A category for the play type (pick and roll, post up, transition) and the shooter as the player is enough for most scouting questions."
+      "heading": "Σημειώστε το σημείο καθώς κόβετε",
+      "body": "Στο Basketball Video Analyzer σημειώνετε την αρχή και το τέλος μιας φάσης με Z και M και μετά την αποθηκεύετε με τις κατηγορίες και τους παίκτες της. Η ίδια φόρμα έχει προαιρετικά τη θέση του σουτ: ένα μισό γήπεδο όπου κάνετε κλικ στο σημείο από το οποίο έγινε το σουτ. Ο γρήγορος τρόπος είναι να το κάνετε όσο η φάση είναι ακόμη στην οθόνη. Αν ξαναπεράσετε τον αγώνα αργότερα για να τοποθετήσετε τα σουτ, θέλει πολύ περισσότερο χρόνο.",
+      "body2": "Σημάνετε τα σουτ όπως θέλετε να τα διαβάσετε αργότερα. Μια κατηγορία για τον τύπο της φάσης (πικ εν ρολ, παιχνίδι στο ποστ, τρανζίσιον) και ο σουτέρ ως παίκτης αρκούν για τις περισσότερες ερωτήσεις σκάουτινγκ."
     },
     "read": {
-      "heading": "Read the chart",
-      "body": "Open Stats and switch to the Court map tab. That is the shot chart. Every clip with a location is a dot on the court, coloured by its first category, and hovering a dot shows the clip's title. Three filters narrow it down: player, quarter and category. One player in the fourth quarter, or only the pick and roll, is one change in a dropdown. Clips without a location are counted under the chart, so you know what it leaves out.",
-      "body2": "Click a dot and its clip plays right there in Stats, on a loop. You can slow it to half speed, step to the previous or next clip in the same category, or open it in the main video to see what happened around it."
+      "heading": "Διαβάστε τον χάρτη",
+      "body": "Ανοίξτε τα Στατιστικά και πηγαίνετε στην καρτέλα Χάρτης γηπέδου. Αυτός είναι ο χάρτης σουτ. Κάθε κλιπ με θέση είναι μια κουκκίδα στο γήπεδο, χρωματισμένη με την πρώτη του κατηγορία, και αν περάσετε το ποντίκι πάνω από μια κουκκίδα βλέπετε τον τίτλο του κλιπ. Τρία φίλτρα τον περιορίζουν: παίκτης, περίοδος και κατηγορία. Ένας παίκτης στην τέταρτη περίοδο ή μόνο το πικ εν ρολ είναι μία αλλαγή σε ένα αναπτυσσόμενο μενού. Τα κλιπ χωρίς θέση μετρώνται κάτω από τον χάρτη, ώστε να ξέρετε τι αφήνει έξω.",
+      "body2": "Κάντε κλικ σε μια κουκκίδα και το κλιπ της παίζει εκεί, στα Στατιστικά, σε επανάληψη. Μπορείτε να το επιβραδύνετε στη μισή ταχύτητα, να πάτε στο προηγούμενο ή στο επόμενο κλιπ της ίδιας κατηγορίας ή να το ανοίξετε στο κύριο βίντεο για να δείτε τι έγινε γύρω του."
     },
     "games": {
-      "heading": "Across more than one game",
-      "body": "A chart from one game is a handful of dots. For an opponent, chart two or three of their games with the same categories, and there are enough shots to see where they like to shoot from. The {link} covers setting up categories you can reuse from game to game.",
-      "scoutingLink": "scouting guide"
+      "heading": "Σε περισσότερους από έναν αγώνες",
+      "body": "Ένας χάρτης από έναν αγώνα είναι λίγες κουκκίδες. Για έναν αντίπαλο, φτιάξτε χάρτη για δύο ή τρεις αγώνες του με τις ίδιες κατηγορίες, και θα έχετε αρκετά σουτ για να δείτε από πού του αρέσει να σουτάρει. Ο {link} εξηγεί πώς να στήσετε κατηγορίες που ξαναχρησιμοποιείτε από αγώνα σε αγώνα.",
+      "scoutingLink": "οδηγός σκάουτινγκ"
     },
     "faq": [
       {
-        "q": "How do I make a shot chart from game video?",
-        "a": "In Basketball Video Analyzer, cut each shot as a clip and click where it came from on the half court in the clip form. The Court map tab in Stats then draws every located clip as a dot, coloured by category."
+        "q": "Πώς φτιάχνω χάρτη σουτ από βίντεο αγώνα;",
+        "a": "Στο Basketball Video Analyzer, κόψτε κάθε σουτ ως κλιπ και κάντε κλικ στο σημείο από όπου έγινε, στο μισό γήπεδο της φόρμας του κλιπ. Η καρτέλα Χάρτης γηπέδου στα Στατιστικά σχεδιάζει μετά κάθε κλιπ με θέση ως κουκκίδα, χρωματισμένη ανά κατηγορία."
       },
       {
-        "q": "Can I filter a shot chart by player or quarter?",
-        "a": "Yes. The shot chart has player, quarter and category filters."
+        "q": "Μπορώ να φιλτράρω τον χάρτη σουτ ανά παίκτη ή περίοδο;",
+        "a": "Ναι. Ο χάρτης σουτ έχει φίλτρα για παίκτη, περίοδο και κατηγορία."
       },
       {
-        "q": "Can I watch the clip behind a dot?",
-        "a": "Yes. Click a dot on the court map and that clip plays in the Stats window, on a loop. Prev and next step through the other clips in its category, and Open in main video jumps the film to it."
+        "q": "Μπορώ να δω το κλιπ πίσω από μια κουκκίδα;",
+        "a": "Ναι. Κάντε κλικ σε μια κουκκίδα στον χάρτη γηπέδου και εκείνο το κλιπ παίζει στο παράθυρο Στατιστικά, σε επανάληψη. Τα κουμπιά προηγούμενο και επόμενο περνούν από τα άλλα κλιπ της κατηγορίας του, και το Άνοιγμα στο κύριο βίντεο πηγαίνει το βίντεο σε αυτό."
       },
       {
-        "q": "Is it free?",
-        "a": "Yes. Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux without uploading your film."
+        "q": "Είναι δωρεάν;",
+        "a": "Ναι. Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα και τρέχει σε Windows, macOS και Linux χωρίς να ανεβάζει τα βίντεό σας."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux. Your film stays on your computer."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Τα βίντεό σας μένουν στον υπολογιστή σας."
     }
   },
   "freeAlternative": {
     "meta": {
-      "title": "Free Basketball Video Breakdown Software",
-      "fullTitle": "Free Basketball Video Breakdown Software | An Honest Hudl Alternative",
-      "description": "Free, open-source basketball video breakdown software. Cut, tag, and export clips from your own game film. An honest comparison with Hudl, Premiere, and VLC."
+      "title": "Δωρεάν λογισμικό ανάλυσης βίντεο μπάσκετ",
+      "fullTitle": "Δωρεάν ανάλυση βίντεο μπάσκετ | Εναλλακτική στο Hudl",
+      "description": "Δωρεάν λογισμικό ανάλυσης βίντεο μπάσκετ, ανοιχτού κώδικα. Κόψτε, σημάνετε και εξαγάγετε κλιπ. Μια ειλικρινής σύγκριση με Hudl, Premiere και VLC."
     },
     "schema": {
-      "breadcrumb": "Basketball video breakdown software"
+      "breadcrumb": "Λογισμικό ανάλυσης βίντεο μπάσκετ"
     },
-    "heading": "Free basketball video breakdown software",
-    "intro": "This isn't a Hudl replacement, and I won't pretend it is. Hudl is a whole platform. But plenty of coaches pay for that platform and only ever use it to cut clips out of their own film and share them. If that's most of what you do, this covers it for free.",
+    "heading": "Δωρεάν λογισμικό ανάλυσης βίντεο μπάσκετ",
+    "intro": "Αυτό δεν αντικαθιστά το Hudl, και δεν θα προσποιηθώ ότι το κάνει. Το Hudl είναι ολόκληρη πλατφόρμα. Πολλοί προπονητές όμως πληρώνουν αυτή την πλατφόρμα και τη χρησιμοποιούν μόνο για να κόβουν κλιπ από τα δικά τους βίντεο και να τα μοιράζονται. Αν αυτό κάνετε κυρίως, αυτό το εργαλείο το καλύπτει δωρεάν.",
     "notHudl": {
-      "heading": "What Hudl does that this doesn't",
-      "body": "It's worth being clear about what you'd be giving up. Hudl hosts your video in the cloud, captures live games, syncs box-score stats to the film, runs a sharing platform with player accounts and messaging, and supports a whole athletic department. Those are real features. If you need them, pay for them. This tool doesn't try to do any of it."
+      "heading": "Τι κάνει το Hudl που αυτό δεν κάνει",
+      "body": "Αξίζει να είναι ξεκάθαρο τι θα χάσετε. Το Hudl φιλοξενεί τα βίντεό σας στο cloud, καταγράφει αγώνες ζωντανά, συγχρονίζει τα στατιστικά του box score με το βίντεο, έχει πλατφόρμα κοινής χρήσης με λογαριασμούς παικτών και μηνύματα, και υποστηρίζει ολόκληρο αθλητικό τμήμα. Αυτά είναι πραγματικές λειτουργίες. Αν τις χρειάζεστε, πληρώστε τες. Αυτό το εργαλείο δεν προσπαθεί να κάνει τίποτα από αυτά."
     },
     "does": {
-      "heading": "What this does",
-      "body": "It does the breakdown loop and not much else. You load your own game file, mark clips with keyboard shortcuts, tag them into categories, and export the folders. It runs on your computer, the film never leaves it, there's no account, and it's free and open source."
+      "heading": "Τι κάνει αυτό",
+      "body": "Κάνει τον κύκλο της ανάλυσης και όχι πολλά άλλα. Φορτώνετε το δικό σας αρχείο αγώνα, σημειώνετε κλιπ με συντομεύσεις πληκτρολογίου, τα βάζετε σε κατηγορίες και εξάγετε τους φακέλους. Τρέχει στον υπολογιστή σας, το βίντεο δεν φεύγει ποτέ από αυτόν, δεν υπάρχει λογαριασμός, και είναι δωρεάν και ανοιχτού κώδικα."
     },
     "shot": {
-      "alt": "The Select Project window listing three recent projects, each with its mp4 filename, a note the coach typed, and the dates it was created and last opened.",
-      "caption": "Three projects, three mp4s, all on one laptop. Uninstall the app and the video files are still where you put them."
+      "alt": "Το παράθυρο Επιλογή έργου με τρία πρόσφατα έργα, το καθένα με το όνομα του αρχείου mp4, μια σημείωση του προπονητή και τις ημερομηνίες δημιουργίας και τελευταίου ανοίγματος.",
+      "caption": "Τρία έργα, τρία mp4, όλα σε έναν φορητό. Απεγκαταστήστε την εφαρμογή και τα αρχεία βίντεο είναι ακόμη εκεί που τα βάλατε."
     },
     "compare": {
       "head": [
-        "This tool",
+        "Αυτό το εργαλείο",
         "Hudl",
         "Premiere / VLC"
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "Paid subscription",
-          "Paid / free"
+          "Τιμή",
+          "Δωρεάν",
+          "Συνδρομή επί πληρωμή",
+          "Επί πληρωμή / δωρεάν"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Κοπή και σήμανση κλιπ ανά κατηγορία",
+          "Ναι",
+          "Ναι",
+          "Χειροκίνητα"
         ],
         [
-          "Export organized folders",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Εξαγωγή οργανωμένων φακέλων",
+          "Ναι",
+          "Ναι",
+          "Χειροκίνητα"
         ],
         [
-          "Cloud hosting & sharing platform",
-          "No",
-          "Yes",
-          "No"
+          "Φιλοξενία στο cloud και πλατφόρμα κοινής χρήσης",
+          "Όχι",
+          "Ναι",
+          "Όχι"
         ],
         [
-          "Live capture & synced stats",
-          "No",
-          "Yes",
-          "No"
+          "Ζωντανή καταγραφή και συγχρονισμένα στατιστικά",
+          "Όχι",
+          "Ναι",
+          "Όχι"
         ],
         [
-          "Works offline, film stays local",
-          "Yes",
-          "No",
-          "Yes"
+          "Λειτουργεί χωρίς ίντερνετ, το βίντεο μένει τοπικά",
+          "Ναι",
+          "Όχι",
+          "Ναι"
         ]
       ]
     },
     "byHand": {
-      "heading": "Compared to doing it by hand",
-      "body": "Most coaches who'd use this aren't choosing between it and Premiere. They're choosing between it and doing the whole thing by hand in VLC, scrubbing to each play and renaming files. You can break a game down that way. You just lose the tagging and the category export, and most of your time goes to managing files. That's the part this is meant to take off your plate."
+      "heading": "Σε σύγκριση με τη χειροκίνητη δουλειά",
+      "body": "Οι περισσότεροι προπονητές που θα το χρησιμοποιούσαν δεν διαλέγουν ανάμεσα σε αυτό και το Premiere. Διαλέγουν ανάμεσα σε αυτό και στο να τα κάνουν όλα με το χέρι στο VLC, ψάχνοντας κάθε φάση και μετονομάζοντας αρχεία. Μπορείτε να αναλύσετε έναν αγώνα έτσι. Απλώς χάνετε τη σήμανση και την εξαγωγή ανά κατηγορία, και ο περισσότερος χρόνος σας πηγαίνει στη διαχείριση αρχείων. Αυτό είναι το κομμάτι που αυτό το εργαλείο σάς παίρνει από τα χέρια."
     },
     "freeOptions": {
-      "heading": "The free options side by side",
-      "body": "If the budget is zero, these are the real choices. Kinovea is the best free tool for studying one movement closely, and LongoMatch's free plan is enough to try their tagging on a single game. For breaking down whole games week after week, this is the one built for it.",
+      "heading": "Οι δωρεάν επιλογές δίπλα δίπλα",
+      "body": "Αν ο προϋπολογισμός είναι μηδέν, αυτές είναι οι πραγματικές επιλογές. Το Kinovea είναι το καλύτερο δωρεάν εργαλείο για να μελετήσετε από κοντά μία κίνηση, και το δωρεάν πρόγραμμα του LongoMatch αρκεί για να δοκιμάσετε τη σήμανσή του σε έναν αγώνα. Για ανάλυση ολόκληρων αγώνων κάθε εβδομάδα, αυτό είναι το εργαλείο που φτιάχτηκε γι' αυτό.",
       "head": [
-        "Tool",
-        "Cost",
-        "Runs on",
-        "Best at"
+        "Εργαλείο",
+        "Κόστος",
+        "Τρέχει σε",
+        "Καλύτερο για"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free, no limits",
-          "Windows, macOS (Apple Silicon and Intel), Linux",
-          "Cutting and tagging game film"
+          "Δωρεάν, χωρίς όρια",
+          "Windows, macOS (Apple Silicon και Intel), Linux",
+          "Κοπή και σήμανση βίντεο αγώνων"
         ],
         [
           "Kinovea",
-          "Free, no limits",
+          "Δωρεάν, χωρίς όρια",
           "Windows",
-          "Slow motion, side-by-side, measuring technique"
+          "Αργή κίνηση, σύγκριση δίπλα δίπλα, μέτρηση τεχνικής"
         ],
         [
           "LongoMatch Basic",
-          "Free: 1 project, 50 events per project",
+          "Δωρεάν: 1 έργο, 50 γεγονότα ανά έργο",
           "Windows, macOS",
-          "Tagging with a button dashboard; paid plans from €50 a year"
+          "Σήμανση με πίνακα κουμπιών· προγράμματα επί πληρωμή από €50 τον χρόνο"
         ],
         [
-          "VLC by hand",
-          "Free",
-          "Everywhere",
-          "Watching and trimming, no tagging"
+          "VLC με το χέρι",
+          "Δωρεάν",
+          "Παντού",
+          "Παρακολούθηση και κόψιμο, χωρίς σήμανση"
         ]
       ],
-      "checked": "Checked on kinovea.org and longomatch.com on 16 November 2026."
+      "checked": "Ελέγχθηκε στα kinovea.org και longomatch.com στις 16 Νοεμβρίου 2026."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source, with no subscription, no per-seat pricing, and no paid tier. You download it and use it."
+        "q": "Είναι πραγματικά δωρεάν το Basketball Video Analyzer;",
+        "a": "Ναι. Είναι δωρεάν και ανοιχτού κώδικα, χωρίς συνδρομή, χωρίς χρέωση ανά χρήστη και χωρίς επί πληρωμή έκδοση. Το κατεβάζετε και το χρησιμοποιείτε."
       },
       {
-        "q": "Does it replace Hudl?",
-        "a": "No. Hudl is a full platform with cloud hosting, live capture, synced stats, and team management. This tool only does the film-breakdown loop: cut, tag, and export clips from your own game file. If that's all you use Hudl for, it can replace that part for free."
+        "q": "Αντικαθιστά το Hudl;",
+        "a": "Όχι. Το Hudl είναι πλήρης πλατφόρμα με φιλοξενία στο cloud, ζωντανή καταγραφή, συγχρονισμένα στατιστικά και διαχείριση ομάδας. Αυτό το εργαλείο κάνει μόνο τον κύκλο της ανάλυσης βίντεο: κοπή, σήμανση και εξαγωγή κλιπ από το δικό σας αρχείο αγώνα. Αν μόνο γι' αυτό χρησιμοποιείτε το Hudl, μπορεί να αντικαταστήσει αυτό το κομμάτι δωρεάν."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. It runs on your computer and your video files never leave it. There's no account and no cloud."
+        "q": "Ανεβαίνει κάπου το βίντεο του αγώνα μου;",
+        "a": "Όχι. Τρέχει στον υπολογιστή σας και τα αρχεία βίντεο δεν φεύγουν ποτέ από αυτόν. Δεν υπάρχει λογαριασμός ούτε cloud."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Αξίζει μια λήψη για να δείτε αν καλύπτει ό,τι χρειάζεστε."
     }
   },
   "hudlAlternatives": {
     "meta": {
-      "title": "Hudl Alternatives for Basketball",
-      "fullTitle": "Hudl Alternatives for Basketball Coaches | Free and Paid Options",
-      "description": "An honest roundup of Hudl alternatives for basketball film breakdown, from free open-source tools to paid analysis suites, and who each one actually fits."
+      "title": "Εναλλακτικές στο Hudl για μπάσκετ",
+      "fullTitle": "Εναλλακτικές στο Hudl για μπάσκετ | Δωρεάν και επί πληρωμή",
+      "description": "Ειλικρινής σύνοψη εναλλακτικών στο Hudl για ανάλυση βίντεο μπάσκετ, από δωρεάν εργαλεία ανοιχτού κώδικα ως πακέτα επί πληρωμή, και για ποιον κάνει το καθένα."
     },
     "schema": {
-      "breadcrumb": "Hudl alternatives"
+      "breadcrumb": "Εναλλακτικές στο Hudl"
     },
-    "heading": "Hudl alternatives for basketball",
-    "intro": "Hudl is a full platform, and for a lot of programs it's the right answer. But plenty of coaches pay for it and only ever use it to cut and share clips from their own film. If that's you, or the budget isn't there, here are the tools worth knowing about, and who each one fits.",
+    "heading": "Εναλλακτικές στο Hudl για μπάσκετ",
+    "intro": "Το Hudl είναι πλήρης πλατφόρμα, και για πολλές ομάδες είναι η σωστή απάντηση. Πολλοί προπονητές όμως το πληρώνουν και το χρησιμοποιούν μόνο για να κόβουν και να μοιράζονται κλιπ από τα δικά τους βίντεο. Αν είστε ένας από αυτούς ή δεν υπάρχει προϋπολογισμός, αυτά είναι τα εργαλεία που αξίζει να ξέρετε, και για ποιον κάνει το καθένα.",
     "bva": {
       "heading": "Basketball Video Analyzer",
-      "body": "Full disclosure first: this is the tool this site is built around, so take the pitch with that in mind. It's free and open source, runs on Windows, macOS, and Linux, and does the film-breakdown loop: load your game file, mark clips with keyboard shortcuts, tag them by category and player, draw on the film, and export organized folders. It also charts shots and shows basic stats. The film never leaves your computer. What it doesn't do is host video in the cloud, capture live games, or run a team-sharing platform. For more on where it stands against Hudl specifically, see the {link} write-up.",
-      "link": "free alternative to Hudl"
+      "body": "Πρώτα μια διευκρίνιση: αυτό είναι το εργαλείο γύρω από το οποίο είναι φτιαγμένος αυτός ο ιστότοπος, οπότε κρατήστε το στο μυαλό σας. Είναι δωρεάν και ανοιχτού κώδικα, τρέχει σε Windows, macOS και Linux και κάνει τον κύκλο της ανάλυσης βίντεο: φορτώνετε το αρχείο του αγώνα, σημειώνετε κλιπ με συντομεύσεις πληκτρολογίου, τα σημαίνετε ανά κατηγορία και παίκτη, σχεδιάζετε πάνω στο βίντεο και εξάγετε οργανωμένους φακέλους. Φτιάχνει επίσης χάρτες σουτ και δείχνει βασικά στατιστικά. Το βίντεο δεν φεύγει ποτέ από τον υπολογιστή σας. Δεν φιλοξενεί βίντεο στο cloud, δεν καταγράφει αγώνες ζωντανά και δεν έχει πλατφόρμα κοινής χρήσης για ομάδες. Για τη σύγκριση ειδικά με το Hudl, δείτε το κείμενο {link}.",
+      "link": "δωρεάν εναλλακτική στο Hudl"
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips export as ordinary video files in ordinary folders, one folder per category."
+      "alt": "Η βιβλιοθήκη κλιπ δίπλα στο βίντεο σε προβολή πίνακα, με δέκα κλιπ και την κατηγορία, τη διάρκεια και την κατάσταση Διατήρηση, Έλεγχος ή Απόρριψη του καθενός, κάτω από τα Εξαγωγή κλιπ, Άνοιγμα φακέλου κλιπ και Κοινή χρήση έργου.",
+      "caption": "Τα κλιπ εξάγονται ως κανονικά αρχεία βίντεο σε κανονικούς φακέλους, ένας φάκελος ανά κατηγορία."
     },
     "kinovea": {
       "heading": "Kinovea",
-      "body": "Free and open source, Windows only. Kinovea is a general sports video tool built for motion study: frame-by-frame review, drawing, angle and distance measurement. It has no basketball-specific tagging or clip organization, so it fits technique and biomechanics work more than possession-by-possession breakdown."
+      "body": "Δωρεάν και ανοιχτού κώδικα, μόνο για Windows. Το Kinovea είναι ένα γενικό εργαλείο αθλητικού βίντεο φτιαγμένο για μελέτη κίνησης: ανάλυση καρέ καρέ, σχεδίαση, μέτρηση γωνιών και αποστάσεων. Δεν έχει σήμανση ειδικά για μπάσκετ ούτε οργάνωση κλιπ, οπότε ταιριάζει περισσότερο σε δουλειά τεχνικής και εμβιομηχανικής παρά σε ανάλυση κατοχή προς κατοχή."
     },
     "longomatch": {
       "heading": "LongoMatch",
-      "body": "A general sports-tagging tool with open-source roots. It uses a customizable button dashboard for coding events during or after a game, which works for basketball. The free Basic plan allows one project with 50 events, and paid plans start at €50 a year (checked on longomatch.com, 16 November 2026). It runs on Windows and macOS."
+      "body": "Γενικό εργαλείο αθλητικής σήμανσης με ρίζες στον ανοιχτό κώδικα. Χρησιμοποιεί έναν προσαρμόσιμο πίνακα κουμπιών για την κωδικοποίηση γεγονότων κατά τη διάρκεια ή μετά από έναν αγώνα, που δουλεύει και για μπάσκετ. Το δωρεάν πρόγραμμα Basic επιτρέπει ένα έργο με 50 γεγονότα, και τα προγράμματα επί πληρωμή ξεκινούν από €50 τον χρόνο (έλεγχος στο longomatch.com, 16 Νοεμβρίου 2026). Τρέχει σε Windows και macOS."
     },
     "nacsport": {
       "heading": "Nacsport",
-      "body": "A paid, professional performance-analysis suite used across many sports. It's deep and well-regarded, with tiered plans aimed at serious analysts. If you're doing analysis as a real part of the job and want a mature paid tool short of Hudl's full platform, it's a common pick. Pricing is tiered; check their site for current numbers."
+      "body": "Επαγγελματικό πακέτο ανάλυσης απόδοσης επί πληρωμή, που χρησιμοποιείται σε πολλά αθλήματα. Είναι σε βάθος και έχει καλή φήμη, με κλιμακωτά προγράμματα για σοβαρούς αναλυτές. Αν η ανάλυση είναι πραγματικό κομμάτι της δουλειάς σας και θέλετε ένα ώριμο εργαλείο επί πληρωμή χωρίς όλη την πλατφόρμα του Hudl, είναι συνηθισμένη επιλογή. Η τιμολόγηση είναι κλιμακωτή· δείτε τον ιστότοπό τους για τις τρέχουσες τιμές."
     },
     "vlc": {
-      "heading": "Doing it by hand in VLC",
-      "body": "Free, and the baseline most coaches actually compare against. You can scrub through a game in VLC, note timestamps, and trim clips by hand. It works. You just lose the tagging, the category export, and most of an evening to managing files. That file-shuffling is the part a dedicated tool takes off your plate."
+      "heading": "Με το χέρι στο VLC",
+      "body": "Δωρεάν, και η βάση με την οποία συγκρίνουν οι περισσότεροι προπονητές. Μπορείτε να περάσετε έναν αγώνα στο VLC, να σημειώνετε χρόνους και να κόβετε κλιπ με το χέρι. Δουλεύει. Απλώς χάνετε τη σήμανση, την εξαγωγή ανά κατηγορία και το μεγαλύτερο μέρος μιας βραδιάς στη διαχείριση αρχείων. Αυτό το ανακάτεμα αρχείων είναι το κομμάτι που σας παίρνει από τα χέρια ένα εξειδικευμένο εργαλείο."
     },
     "table": {
       "head": [
-        "Tool",
-        "Price",
-        "Basketball tagging",
-        "Platform"
+        "Εργαλείο",
+        "Τιμή",
+        "Σήμανση για μπάσκετ",
+        "Πλατφόρμα"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free",
-          "Yes",
+          "Δωρεάν",
+          "Ναι",
           "Win, macOS, Linux"
         ],
         [
           "Kinovea",
-          "Free",
-          "No (motion study)",
+          "Δωρεάν",
+          "Όχι (μελέτη κίνησης)",
           "Windows"
         ],
         [
           "LongoMatch",
-          "Free Basic plan; paid from €50/yr",
-          "Yes (generic)",
+          "Δωρεάν πρόγραμμα Basic· επί πληρωμή από €50/έτος",
+          "Ναι (γενική)",
           "Windows, macOS"
         ],
         [
           "Nacsport",
-          "Paid, tiered",
-          "Yes (generic)",
+          "Επί πληρωμή, κλιμακωτά",
+          "Ναι (γενική)",
           "Windows"
         ],
         [
-          "VLC (by hand)",
-          "Free",
-          "No",
+          "VLC (με το χέρι)",
+          "Δωρεάν",
+          "Όχι",
           "Win, macOS, Linux"
         ]
       ],
-      "note": "Kinovea and LongoMatch details checked on their own sites on 16 November 2026; Nacsport in July 2026. Pricing and platform support for the paid tools change, so confirm the current state on each tool's own site before you commit."
+      "note": "Τα στοιχεία για Kinovea και LongoMatch ελέγχθηκαν στους δικούς τους ιστότοπους στις 16 Νοεμβρίου 2026· για το Nacsport τον Ιούλιο του 2026. Οι τιμές και οι υποστηριζόμενες πλατφόρμες των εργαλείων επί πληρωμή αλλάζουν, οπότε επιβεβαιώστε την τρέχουσα κατάσταση στον ιστότοπο κάθε εργαλείου πριν δεσμευτείτε."
     },
     "cost": {
-      "heading": "What Hudl costs for basketball",
-      "body": "Hudl publishes its prices for US club basketball, per team, per year: Bronze is $400, Silver $1,000 and Gold $1,600. The plans differ mostly in video storage (50, 100 and 200 hours), and Hudl Assist, where Hudl tags the games for you, is an add-on on all three. A whole-club package has no listed price. High school programs buy per program rather than per team, from $1,500 a year for Silver+ to $4,000 for Platinum+, and that covers every sport.",
-      "source": "Prices in USD from Hudl's {club} and {highSchool} pages, checked 16 November 2026. Prices for clubs outside the US are not listed there.",
-      "clubLink": "club basketball pricing",
-      "highSchoolLink": "high school pricing"
+      "heading": "Πόσο κοστίζει το Hudl για μπάσκετ",
+      "body": "Το Hudl δημοσιεύει τις τιμές του για ομάδες μπάσκετ συλλόγων στις ΗΠΑ, ανά ομάδα και ανά έτος: το Bronze κοστίζει $400, το Silver $1,000 και το Gold $1,600. Τα προγράμματα διαφέρουν κυρίως στον χώρο αποθήκευσης βίντεο (50, 100 και 200 ώρες), και το Hudl Assist, όπου το Hudl σημαίνει τους αγώνες για εσάς, είναι πρόσθετο και στα τρία. Για πακέτο ολόκληρου συλλόγου δεν υπάρχει δημοσιευμένη τιμή. Τα λύκεια αγοράζουν ανά πρόγραμμα αντί ανά ομάδα, από $1,500 τον χρόνο για το Silver+ έως $4,000 για το Platinum+, και αυτό καλύπτει όλα τα αθλήματα.",
+      "source": "Τιμές σε USD από τις σελίδες του Hudl {club} και {highSchool}, έλεγχος στις 16 Νοεμβρίου 2026. Τιμές για συλλόγους εκτός ΗΠΑ δεν αναφέρονται εκεί.",
+      "clubLink": "τιμές για μπάσκετ συλλόγων",
+      "highSchoolLink": "τιμές για λύκεια"
     },
     "stillHudl": {
-      "heading": "When Hudl is still the answer",
-      "body": "None of these replace Hudl if what you need is the platform: cloud hosting so your whole team can watch from anywhere, live capture, synced stats, recruiting exposure, and league-wide film exchange. Programs that rely on those should pay for Hudl. The tools above are for coaches whose real need is cutting, tagging, and sharing clips from their own film."
+      "heading": "Πότε το Hudl παραμένει η απάντηση",
+      "body": "Κανένα από αυτά δεν αντικαθιστά το Hudl αν αυτό που χρειάζεστε είναι η πλατφόρμα: φιλοξενία στο cloud ώστε όλη η ομάδα να βλέπει από παντού, ζωντανή καταγραφή, συγχρονισμένα στατιστικά, προβολή για recruiting και ανταλλαγή βίντεο σε επίπεδο λίγκας. Οι ομάδες που βασίζονται σε αυτά πρέπει να πληρώνουν το Hudl. Τα παραπάνω εργαλεία είναι για προπονητές που χρειάζονται στην πράξη κοπή, σήμανση και κοινή χρήση κλιπ από τα δικά τους βίντεο."
     },
     "faq": [
       {
-        "q": "Is there a free alternative to Hudl for basketball?",
-        "a": "Yes. Basketball Video Analyzer is free and open source and does the film-breakdown loop: cut, tag, draw on, and export clips from your own game film. Kinovea and VLC are also free, though neither does basketball-specific tagging."
+        "q": "Υπάρχει δωρεάν εναλλακτική στο Hudl για μπάσκετ;",
+        "a": "Ναι. Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα και κάνει τον κύκλο της ανάλυσης βίντεο: κοπή, σήμανση, σχεδίαση και εξαγωγή κλιπ από τα δικά σας βίντεο αγώνων. Το Kinovea και το VLC είναι επίσης δωρεάν, αλλά κανένα δεν έχει σήμανση ειδικά για μπάσκετ."
       },
       {
-        "q": "How much does Hudl cost for basketball?",
-        "a": "For US club basketball, Hudl lists Bronze at $400, Silver at $1,000 and Gold at $1,600, per team, per year (checked on hudl.com on 16 November 2026). High school programs pay per program, from $1,500 to $4,000 a year. Basketball Video Analyzer is free."
+        "q": "Πόσο κοστίζει το Hudl για μπάσκετ;",
+        "a": "Για μπάσκετ συλλόγων στις ΗΠΑ, το Hudl δίνει Bronze στα $400, Silver στα $1,000 και Gold στα $1,600, ανά ομάδα και ανά έτος (έλεγχος στο hudl.com στις 16 Νοεμβρίου 2026). Τα λύκεια πληρώνουν ανά πρόγραμμα, από $1,500 έως $4,000 τον χρόνο. Το Basketball Video Analyzer είναι δωρεάν."
       },
       {
-        "q": "Can these tools replace Hudl completely?",
-        "a": "Not the whole platform. Hudl adds cloud hosting, live capture, synced stats, recruiting, and league film exchange. The alternatives here replace the part where you cut, tag, and share clips from your own film, which for many coaches is all they use Hudl for."
+        "q": "Μπορούν αυτά τα εργαλεία να αντικαταστήσουν πλήρως το Hudl;",
+        "a": "Όχι ολόκληρη την πλατφόρμα. Το Hudl προσθέτει φιλοξενία στο cloud, ζωντανή καταγραφή, συγχρονισμένα στατιστικά, recruiting και ανταλλαγή βίντεο σε επίπεδο λίγκας. Οι εναλλακτικές εδώ αντικαθιστούν το κομμάτι όπου κόβετε, σημαίνετε και μοιράζεστε κλιπ από τα δικά σας βίντεο, που για πολλούς προπονητές είναι το μόνο για το οποίο χρησιμοποιούν το Hudl."
       },
       {
-        "q": "What's the best free option for basketball film breakdown?",
-        "a": "For basketball-specific cutting and tagging, Basketball Video Analyzer. For general motion study, Kinovea. For doing it by hand with no install, VLC."
+        "q": "Ποια είναι η καλύτερη δωρεάν επιλογή για ανάλυση βίντεο μπάσκετ;",
+        "a": "Για κοπή και σήμανση ειδικά για μπάσκετ, το Basketball Video Analyzer. Για γενική μελέτη κίνησης, το Kinovea. Για χειροκίνητη δουλειά χωρίς εγκατάσταση, το VLC."
       }
     ],
     "cta": {
-      "heading": "Try the free one",
-      "body": "Free and open source, on Windows, macOS, and Linux. A quick download to see if it covers your breakdown workflow."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Μια γρήγορη λήψη για να δείτε αν καλύπτει τη δική σας διαδικασία ανάλυσης."
     }
   },
   "vsInboundStudio": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Inbound Studio",
-      "fullTitle": "Basketball Video Analyzer vs Inbound Studio | Free vs Paid Film Breakdown",
-      "description": "Basketball Video Analyzer, a free open-source desktop tool, compared with Inbound Studio, a paid analysis app: what the subscription buys and who each fits."
+      "title": "Basketball Video Analyzer ή Inbound Studio",
+      "fullTitle": "Basketball Video Analyzer ή Inbound Studio | Σύγκριση",
+      "description": "Το Basketball Video Analyzer, δωρεάν και ανοιχτού κώδικα, σε σύγκριση με το Inbound Studio επί πληρωμή: τι αγοράζει η συνδρομή και για ποιον είναι."
     },
     "schema": {
-      "breadcrumb": "vs Inbound Studio"
+      "breadcrumb": "σε σύγκριση με το Inbound Studio"
     },
-    "heading": "Basketball Video Analyzer vs Inbound Studio",
-    "intro": "These two tools are more alike than most comparisons on this site. Both run on your own computer, both keep your film local, and both are built for cutting and tagging basketball game footage. Inbound Studio is a paid product; this one is free and open source. So the honest question is what the subscription buys you, and whether you need it.",
+    "heading": "Basketball Video Analyzer ή Inbound Studio",
+    "intro": "Αυτά τα δύο εργαλεία μοιάζουν περισσότερο από τις περισσότερες συγκρίσεις σε αυτόν τον ιστότοπο. Και τα δύο τρέχουν στον υπολογιστή σας, και τα δύο κρατούν τα βίντεο τοπικά, και τα δύο είναι φτιαγμένα για κοπή και σήμανση βίντεο αγώνων μπάσκετ. Το Inbound Studio είναι προϊόν επί πληρωμή· αυτό είναι δωρεάν και ανοιχτού κώδικα. Η ειλικρινής ερώτηση λοιπόν είναι τι σας αγοράζει η συνδρομή και αν το χρειάζεστε.",
     "inbound": {
-      "heading": "What Inbound Studio is",
-      "body": "Inbound Studio is professional-grade basketball analysis software for Mac and Windows, starting at €14.99/month. It runs on your laptop with a local offline database, and its pitch is putting elite scouting tools within reach of ordinary clubs. The workflow centers on a customizable tagging button panel, multiple games per project, and fast clip cutting. For clubs and academies it adds an admin panel, multi-device support, and team license packs. If you run a program and need several coaches tagging across devices under one license, that management layer is a real thing you'd be paying for, and it's worth the money."
+      "heading": "Τι είναι το Inbound Studio",
+      "body": "Το Inbound Studio είναι επαγγελματικό λογισμικό ανάλυσης μπάσκετ για Mac και Windows, από €14.99/μήνα. Τρέχει στον φορητό σας με τοπική βάση δεδομένων χωρίς ίντερνετ, και η πρότασή του είναι να φέρει εργαλεία σκάουτινγκ υψηλού επιπέδου σε απλούς συλλόγους. Η διαδικασία βασίζεται σε έναν προσαρμόσιμο πίνακα κουμπιών σήμανσης, σε πολλούς αγώνες ανά έργο και σε γρήγορη κοπή κλιπ. Για συλλόγους και ακαδημίες προσθέτει πίνακα διαχείρισης, υποστήριξη πολλών συσκευών και πακέτα αδειών για ομάδες. Αν τρέχετε ένα πρόγραμμα και χρειάζεστε πολλούς προπονητές να σημαίνουν σε διαφορετικές συσκευές με μία άδεια, αυτό το επίπεδο διαχείρισης είναι κάτι πραγματικό που πληρώνετε, και αξίζει τα χρήματα."
     },
     "thisTool": {
-      "heading": "What this tool is",
-      "body": "Basketball Video Analyzer does the same core loop for free: load your game file, mark clips with keyboard shortcuts, tag them into categories and by player, and export organized folders. On top of that it draws on the film (arrows, shapes, and text you can burn into exported clips), plays clips back fullscreen in a present mode, charts shots on a court, shows a stats dashboard, and ships in 11 languages. It runs on Windows, macOS, and Linux, the film never leaves your machine, and the source is public under the AGPL."
+      "heading": "Τι είναι αυτό το εργαλείο",
+      "body": "Το Basketball Video Analyzer κάνει τον ίδιο βασικό κύκλο δωρεάν: φορτώνετε το αρχείο του αγώνα, σημειώνετε κλιπ με συντομεύσεις πληκτρολογίου, τα σημαίνετε σε κατηγορίες και ανά παίκτη και εξάγετε οργανωμένους φακέλους. Επιπλέον σχεδιάζει πάνω στο βίντεο (βέλη, σχήματα και κείμενο που μπορείτε να ενσωματώσετε στα κλιπ που εξάγετε), παίζει κλιπ σε πλήρη οθόνη σε λειτουργία παρουσίασης, φτιάχνει χάρτες σουτ σε γήπεδο, δείχνει πίνακα στατιστικών και κυκλοφορεί σε 11 γλώσσες. Τρέχει σε Windows, macOS και Linux, το βίντεο δεν φεύγει ποτέ από τον υπολογιστή σας και ο κώδικας είναι δημόσιος με άδεια AGPL."
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "You can hide both panels and cut in just this. The 14.99 a month buys the admin panel and the multi-device licenses, not this screen."
+      "alt": "Η εφαρμογή με το πλαϊνό και το κάτω πάνελ κρυμμένα, ώστε μένουν το βίντεο, η μπάρα αναζήτησης με ένα σημάδι έναρξης, η γραμμή αναπαραγωγής που γράφει 36:20 από 1:25:39 και η γραμμή σήμανσης που γράφει Σημείο έναρξης 36:02 και Διάρκεια 0:18 ανάμεσα στα κουμπιά Σημείο έναρξης (Z) και Σημείο λήξης (M).",
+      "caption": "Μπορείτε να κρύψετε και τα δύο πάνελ και να κόβετε μόνο με αυτό. Τα 14.99 τον μήνα αγοράζουν τον πίνακα διαχείρισης και τις άδειες για πολλές συσκευές, όχι αυτή την οθόνη."
     },
     "table": {
       "head": [
@@ -820,415 +820,415 @@
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "From €14.99/month"
+          "Τιμή",
+          "Δωρεάν",
+          "Από €14.99/μήνα"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes"
+          "Κοπή και σήμανση κλιπ ανά κατηγορία",
+          "Ναι",
+          "Ναι"
         ],
         [
-          "Runs on your computer, film stays local",
-          "Yes",
-          "Yes"
+          "Τρέχει στον υπολογιστή σας, το βίντεο μένει τοπικά",
+          "Ναι",
+          "Ναι"
         ],
         [
-          "Platforms",
+          "Πλατφόρμες",
           "Windows, macOS, Linux",
           "Windows, macOS"
         ],
         [
-          "Drawing on film (telestration)",
-          "Yes",
-          "Check their feature list"
+          "Σχεδίαση πάνω στο βίντεο (telestration)",
+          "Ναι",
+          "Δείτε τη λίστα λειτουργιών τους"
         ],
         [
-          "Shot chart & stats",
-          "Yes",
-          "Check their feature list"
+          "Χάρτης σουτ και στατιστικά",
+          "Ναι",
+          "Δείτε τη λίστα λειτουργιών τους"
         ],
         [
-          "Club admin panel & multi-device",
-          "No",
-          "Yes"
+          "Πίνακας διαχείρισης συλλόγου και πολλές συσκευές",
+          "Όχι",
+          "Ναι"
         ],
         [
-          "Open source",
-          "Yes (AGPL)",
-          "No"
+          "Ανοιχτός κώδικας",
+          "Ναι (AGPL)",
+          "Όχι"
         ]
       ],
-      "note": "Inbound Studio pricing and features checked July 2026 from their website. A couple of rows say \"check their feature list\" where I couldn't confirm the current state from the outside, and I'd rather say that than guess."
+      "note": "Οι τιμές και οι λειτουργίες του Inbound Studio ελέγχθηκαν τον Ιούλιο του 2026 στον ιστότοπό τους. Δυο γραμμές λένε «δείτε τη λίστα λειτουργιών τους» εκεί που δεν μπόρεσα να επιβεβαιώσω απ' έξω την τρέχουσα κατάσταση, και προτιμώ να το πω παρά να μαντέψω."
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you're a coach breaking down your own film, cutting and tagging clips, drawing up plays, and showing them back, this tool covers that and costs nothing. If you're running a club or academy with several coaches who need to tag across devices under managed licenses with an admin panel, that's what Inbound Studio sells, and paying for it is a reasonable call. Try the free one first. If you hit a wall that only the management layer solves, you'll know exactly what you're buying."
+      "heading": "Ποιο σας ταιριάζει",
+      "body": "Αν είστε προπονητής που αναλύει τα δικά του βίντεο, κόβει και σημαίνει κλιπ, σχεδιάζει φάσεις και τις δείχνει στην ομάδα, αυτό το εργαλείο τα καλύπτει χωρίς κόστος. Αν τρέχετε σύλλογο ή ακαδημία με πολλούς προπονητές που πρέπει να σημαίνουν σε διαφορετικές συσκευές με διαχειριζόμενες άδειες και πίνακα διαχείρισης, αυτό πουλά το Inbound Studio, και είναι λογικό να το πληρώσετε. Δοκιμάστε πρώτα το δωρεάν. Αν πέσετε σε τοίχο που λύνει μόνο το επίπεδο διαχείρισης, θα ξέρετε ακριβώς τι αγοράζετε."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source under the AGPL, with no subscription and no per-seat pricing. Inbound Studio starts at €14.99/month."
+        "q": "Είναι πραγματικά δωρεάν το Basketball Video Analyzer;",
+        "a": "Ναι. Είναι δωρεάν και ανοιχτού κώδικα με άδεια AGPL, χωρίς συνδρομή και χωρίς χρέωση ανά χρήστη. Το Inbound Studio ξεκινά από €14.99/μήνα."
       },
       {
-        "q": "Do I need Inbound Studio if I use this?",
-        "a": "Not for the core work. Both cut and tag clips from your own local film. Inbound Studio adds club-oriented management (an admin panel, multi-device support, team licenses) that this free tool doesn't have. If you need that layer, it's worth paying for; if you don't, this covers the breakdown loop for free."
+        "q": "Χρειάζομαι το Inbound Studio αν χρησιμοποιώ αυτό;",
+        "a": "Όχι για τη βασική δουλειά. Και τα δύο κόβουν και σημαίνουν κλιπ από τα δικά σας τοπικά βίντεο. Το Inbound Studio προσθέτει διαχείριση για συλλόγους (πίνακα διαχείρισης, υποστήριξη πολλών συσκευών, άδειες για ομάδες) που αυτό το δωρεάν εργαλείο δεν έχει. Αν χρειάζεστε αυτό το επίπεδο, αξίζει να το πληρώσετε· αν όχι, αυτό καλύπτει τον κύκλο της ανάλυσης δωρεάν."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. Both tools run on your computer and keep the film local. There's no account and no cloud with Basketball Video Analyzer."
+        "q": "Ανεβαίνει κάπου το βίντεο του αγώνα μου;",
+        "a": "Όχι. Και τα δύο εργαλεία τρέχουν στον υπολογιστή σας και κρατούν τα βίντεο τοπικά. Με το Basketball Video Analyzer δεν υπάρχει λογαριασμός ούτε cloud."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need before you pay for anything."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Αξίζει μια λήψη για να δείτε αν καλύπτει ό,τι χρειάζεστε πριν πληρώσετε οτιδήποτε."
     }
   },
   "vsKinovea": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Kinovea",
-      "fullTitle": "Basketball Video Analyzer vs Kinovea | Two Free Tools, Two Jobs",
-      "description": "Kinovea and Basketball Video Analyzer are both free and open source. Kinovea measures movement on Windows; this one cuts and tags game film on Windows, Mac and Linux."
+      "title": "Basketball Video Analyzer ή Kinovea",
+      "fullTitle": "Basketball Video Analyzer ή Kinovea | Δύο δωρεάν εργαλεία",
+      "description": "Το Kinovea και το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα. Το Kinovea μετρά κινήσεις σε Windows· αυτό κόβει και σημαίνει αγώνες."
     },
     "schema": {
-      "breadcrumb": "vs Kinovea"
+      "breadcrumb": "σε σύγκριση με το Kinovea"
     },
-    "h1": "Basketball Video Analyzer vs Kinovea",
-    "intro": "Both are free, both are open source, and coaches find both when they search for free video analysis. They answer different questions. Kinovea is for looking closely at one movement: a jump shot, a defensive slide, a landing. This app is for working through a whole game and coming out the other side with clips sorted by what happened.",
+    "h1": "Basketball Video Analyzer ή Kinovea",
+    "intro": "Και τα δύο είναι δωρεάν, και τα δύο είναι ανοιχτού κώδικα, και οι προπονητές τα βρίσκουν και τα δύο όταν ψάχνουν δωρεάν ανάλυση βίντεο. Απαντούν σε διαφορετικές ερωτήσεις. Το Kinovea είναι για να κοιτάξετε από κοντά μία κίνηση: ένα σουτ με άλμα, ένα αμυντικό γλίστρημα, μια προσγείωση. Αυτή η εφαρμογή είναι για να δουλέψετε έναν ολόκληρο αγώνα και να καταλήξετε με κλιπ ταξινομημένα ανάλογα με το τι έγινε.",
     "about": {
-      "heading": "What Kinovea is",
+      "heading": "Τι είναι το Kinovea",
       "body": [
-        "Kinovea is a free, open-source program under the GPL v2 license. Its own description is a set of tools to capture, slow down, compare, annotate, track and measure motion in videos. You can play two videos side by side and sync them on a common moment, measure angles, distances and times by hand or with semi-automatic tracking, draw lines, arrows and shapes on the frame, and export the measurements as CSV. The current version is 2025.2. It runs on Windows 7 to 11, and its download page says it does not run on Apple Silicon Macs, even through Parallels.",
-        "Kinovea's feature list does not mention tagging clips into categories or cutting a game into files. A shooting coach fixing a release point will not miss either: side-by-side comparison and an angle tool are what that job needs."
+        "Το Kinovea είναι δωρεάν πρόγραμμα ανοιχτού κώδικα με άδεια GPL v2. Η δική του περιγραφή είναι ένα σύνολο εργαλείων για καταγραφή, επιβράδυνση, σύγκριση, σχολιασμό, παρακολούθηση και μέτρηση κίνησης σε βίντεο. Μπορείτε να παίξετε δύο βίντεο δίπλα δίπλα και να τα συγχρονίσετε σε μια κοινή στιγμή, να μετρήσετε γωνίες, αποστάσεις και χρόνους με το χέρι ή με ημιαυτόματη παρακολούθηση, να σχεδιάσετε γραμμές, βέλη και σχήματα πάνω στο καρέ και να εξαγάγετε τις μετρήσεις σε CSV. Η τρέχουσα έκδοση είναι η 2025.2. Τρέχει σε Windows 7 έως 11, και η σελίδα λήψης του λέει ότι δεν τρέχει σε Mac με Apple Silicon, ούτε μέσω Parallels.",
+        "Η λίστα λειτουργιών του Kinovea δεν αναφέρει σήμανση κλιπ σε κατηγορίες ούτε κοπή ενός αγώνα σε αρχεία. Ένας προπονητής σουτ που διορθώνει το σημείο απελευθέρωσης δεν θα χρειαστεί κανένα από τα δύο: η σύγκριση δίπλα δίπλα και ένα εργαλείο γωνιών είναι ό,τι χρειάζεται αυτή η δουλειά."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Τι είναι αυτό το εργαλείο",
       "body": [
-        "Basketball Video Analyzer is built around the game, not the single rep. Load the film, press Z and M to mark the start and end of each play, tag it with categories and players, and export the clips as video files in one folder per category. Each clip can carry a spot on the court, so Stats draws a court map you can click to play each clip, and you can draw on paused video and have the drawing burned into the exported clip. It runs on Windows, macOS and Linux and is open source under the AGPL."
+        "Το Basketball Video Analyzer είναι φτιαγμένο γύρω από τον αγώνα, όχι γύρω από μία επανάληψη. Φορτώστε το βίντεο, πατήστε Z και M για να σημειώσετε την αρχή και το τέλος κάθε φάσης, σημάνετέ τη με κατηγορίες και παίκτες και εξαγάγετε τα κλιπ ως αρχεία βίντεο σε έναν φάκελο ανά κατηγορία. Κάθε κλιπ μπορεί να έχει ένα σημείο στο γήπεδο, οπότε τα Στατιστικά σχεδιάζουν έναν χάρτη γηπέδου όπου κάνετε κλικ για να παίξει κάθε κλιπ, και μπορείτε να σχεδιάσετε σε βίντεο σε παύση και να ενσωματώσετε το σχέδιο στο κλιπ που εξάγετε. Τρέχει σε Windows, macOS και Linux και είναι ανοιχτού κώδικα με άδεια AGPL."
       ]
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "Z marks the start of a play and M the end, so a game turns into a list of clips as you watch it."
+      "alt": "Η εφαρμογή με το πλαϊνό και το κάτω πάνελ κρυμμένα, ώστε μένουν το βίντεο, η μπάρα αναζήτησης με ένα σημάδι έναρξης, η γραμμή αναπαραγωγής που γράφει 36:20 από 1:25:39 και η γραμμή σήμανσης που γράφει Σημείο έναρξης 36:02 και Διάρκεια 0:18 ανάμεσα στα κουμπιά Σημείο έναρξης (Z) και Σημείο λήξης (M).",
+      "caption": "Το Z σημειώνει την αρχή μιας φάσης και το M το τέλος, οπότε ένας αγώνας γίνεται λίστα κλιπ όσο τον βλέπετε."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Kinovea",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Free"
+          "label": "Τιμή",
+          "us": "Δωρεάν",
+          "them": "Δωρεάν"
         },
         {
-          "label": "License",
+          "label": "Άδεια",
           "us": "AGPL",
           "them": "GPL v2"
         },
         {
-          "label": "Platforms",
+          "label": "Πλατφόρμες",
           "us": "Windows, macOS, Linux",
           "them": "Windows"
         },
         {
-          "label": "Cut a game into tagged clips",
-          "us": "Yes",
-          "them": "Not in its feature list"
+          "label": "Κοπή αγώνα σε κλιπ με ετικέτες",
+          "us": "Ναι",
+          "them": "Δεν είναι στη λίστα λειτουργιών του"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Σχεδίαση πάνω στο βίντεο",
+          "us": "Ναι",
+          "them": "Ναι"
         },
         {
-          "label": "Angle and distance measurement",
-          "us": "No",
-          "them": "Yes"
+          "label": "Μέτρηση γωνιών και αποστάσεων",
+          "us": "Όχι",
+          "them": "Ναι"
         },
         {
-          "label": "Side-by-side comparison",
-          "us": "No",
-          "them": "Yes"
+          "label": "Σύγκριση δίπλα δίπλα",
+          "us": "Όχι",
+          "them": "Ναι"
         },
         {
-          "label": "Shot chart and clip stats",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "No"
+          "label": "Χάρτης σουτ και στατιστικά κλιπ",
+          "us": "Ναι, και με κλικ σε μια κουκκίδα παίζει το κλιπ",
+          "them": "Όχι"
         }
       ]
     },
     "sources": {
-      "text": "Kinovea details from {site}, its {features} and its {download}, checked 16 November 2026.",
+      "text": "Στοιχεία για το Kinovea από το {site}, τη {features} και τη {download} του, έλεγχος στις 16 Νοεμβρίου 2026.",
       "site": "kinovea.org",
-      "features": "feature list",
-      "download": "download page"
+      "features": "λίστα λειτουργιών",
+      "download": "σελίδα λήψης"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you coach technique and want to slow a movement down, measure it and compare it with last month's, use Kinovea. If you break down games and scout opponents, and want a folder of pick-and-roll clips by Monday, use this one. They cost nothing, so plenty of coaches keep both."
+      "heading": "Ποιο σας ταιριάζει",
+      "body": "Αν δουλεύετε τεχνική και θέλετε να επιβραδύνετε μια κίνηση, να τη μετρήσετε και να τη συγκρίνετε με του προηγούμενου μήνα, χρησιμοποιήστε το Kinovea. Αν αναλύετε αγώνες και κάνετε σκάουτινγκ αντιπάλων, και θέλετε έναν φάκελο με κλιπ πικ εν ρολ μέχρι τη Δευτέρα, χρησιμοποιήστε αυτό. Δεν κοστίζουν τίποτα, οπότε πολλοί προπονητές κρατούν και τα δύο."
     },
     "faq": [
       {
-        "q": "Is Kinovea good for basketball film breakdown?",
-        "a": "Kinovea is built for studying one movement: slow motion, side-by-side comparison, and angle and distance measurement. Its feature list does not mention tagging a game into clips. For breaking down whole games, Basketball Video Analyzer cuts and tags clips by category and player."
+        "q": "Είναι καλό το Kinovea για ανάλυση βίντεο μπάσκετ;",
+        "a": "Το Kinovea είναι φτιαγμένο για μελέτη μίας κίνησης: αργή κίνηση, σύγκριση δίπλα δίπλα και μέτρηση γωνιών και αποστάσεων. Η λίστα λειτουργιών του δεν αναφέρει σήμανση ενός αγώνα σε κλιπ. Για ανάλυση ολόκληρων αγώνων, το Basketball Video Analyzer κόβει και σημαίνει κλιπ ανά κατηγορία και παίκτη."
       },
       {
-        "q": "Does Kinovea run on a Mac?",
-        "a": "Kinovea's download page lists Windows 7 to 11 and says it does not run on Apple Silicon Macs, even through Parallels (checked 16 November 2026). Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Τρέχει το Kinovea σε Mac;",
+        "a": "Η σελίδα λήψης του Kinovea αναφέρει Windows 7 έως 11 και λέει ότι δεν τρέχει σε Mac με Apple Silicon, ούτε μέσω Parallels (έλεγχος στις 16 Νοεμβρίου 2026). Το Basketball Video Analyzer τρέχει σε Windows, macOS και Linux."
       },
       {
-        "q": "Are both free?",
-        "a": "Yes. Kinovea is free and open source under the GPL v2. Basketball Video Analyzer is free and open source under the AGPL."
+        "q": "Είναι και τα δύο δωρεάν;",
+        "a": "Ναι. Το Kinovea είναι δωρεάν και ανοιχτού κώδικα με άδεια GPL v2. Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα με άδεια AGPL."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux."
     }
   },
   "vsHoopsalytics": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local and Free vs Cloud Stats",
-      "description": "Hoopsalytics uploads your games, has analysts tag them and links every stat to video. Basketball Video Analyzer is free and keeps the film on your computer."
+      "title": "Basketball Video Analyzer ή Hoopsalytics",
+      "fullTitle": "Basketball Video Analyzer ή Hoopsalytics | Σύγκριση",
+      "description": "Το Hoopsalytics ανεβάζει τους αγώνες σας, αναλυτές τους σημαίνουν και κάθε στατιστικό ανοίγει βίντεο. Αυτό είναι δωρεάν και μένει στον υπολογιστή σας."
     },
     "schema": {
-      "breadcrumb": "vs Hoopsalytics"
+      "breadcrumb": "σε σύγκριση με το Hoopsalytics"
     },
-    "h1": "Basketball Video Analyzer vs Hoopsalytics",
-    "intro": "Hoopsalytics is a basketball stats service: you upload the game, its analysts score it, and every stat opens the clip behind it. This app is a free desktop tool where you do the tagging yourself and the film never leaves your computer. The question is whether you want the work done for you, and whether your players need to watch from their phones.",
+    "h1": "Basketball Video Analyzer ή Hoopsalytics",
+    "intro": "Το Hoopsalytics είναι υπηρεσία στατιστικών μπάσκετ: ανεβάζετε τον αγώνα, οι αναλυτές του τον καταγράφουν και κάθε στατιστικό ανοίγει το κλιπ πίσω του. Αυτή η εφαρμογή είναι ένα δωρεάν εργαλείο υπολογιστή όπου κάνετε μόνοι σας τη σήμανση και το βίντεο δεν φεύγει ποτέ από τον υπολογιστή σας. Το ερώτημα είναι αν θέλετε να γίνεται η δουλειά για εσάς και αν οι παίκτες σας πρέπει να βλέπουν από το κινητό τους.",
     "about": {
-      "heading": "What Hoopsalytics is",
+      "heading": "Τι είναι το Hoopsalytics",
       "body": [
-        "Hoopsalytics links every stat to the video of the play, and its shot location data feeds interactive shot charts. When you ask for a price quote you choose between having its analysts score your games, which it recommends, or scoring and tagging them yourself. Games are uploaded to its cloud, hosted through Vimeo, with no storage limit, and players, parents and staff can all get access and watch on a phone, tablet or computer. It has a free iPhone and iPad app that records and uploads games.",
-        "Hoopsalytics does not publish its prices. You fill in a form and get a quote by email. It is free to start with no credit card, and it offers a 30-day money-back guarantee on purchases."
+        "Το Hoopsalytics συνδέει κάθε στατιστικό με το βίντεο της φάσης, και τα δεδομένα θέσης σουτ τροφοδοτούν διαδραστικούς χάρτες σουτ. Όταν ζητάτε προσφορά τιμής, διαλέγετε αν θα καταγράφουν τους αγώνες σας οι αναλυτές του, κάτι που προτείνει, ή αν θα τους καταγράφετε και θα τους σημαίνετε εσείς. Οι αγώνες ανεβαίνουν στο cloud του, με φιλοξενία μέσω Vimeo, χωρίς όριο αποθήκευσης, και παίκτες, γονείς και επιτελείο μπορούν όλοι να έχουν πρόσβαση και να βλέπουν σε κινητό, tablet ή υπολογιστή. Έχει δωρεάν εφαρμογή για iPhone και iPad που καταγράφει και ανεβάζει αγώνες.",
+        "Το Hoopsalytics δεν δημοσιεύει τις τιμές του. Συμπληρώνετε μια φόρμα και παίρνετε προσφορά με email. Η αρχή είναι δωρεάν χωρίς πιστωτική κάρτα, και προσφέρει εγγύηση επιστροφής χρημάτων 30 ημερών στις αγορές."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Τι είναι αυτό το εργαλείο",
       "body": [
-        "Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux. You load a game file, mark each play with the keyboard, and tag it by category, player and quarter. Each clip can carry a spot on the court, which puts it on the court map in Stats, and Stats also counts clips by category, quarter and player. Clips export as ordinary video files, the clip list as CSV, JSON or Sportscode XML. Nothing uploads, so there is no account and no storage to pay for. There is also no sharing platform: you send files the way you already do."
+        "Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα και τρέχει σε Windows, macOS και Linux. Φορτώνετε ένα αρχείο αγώνα, σημειώνετε κάθε φάση με το πληκτρολόγιο και τη σημαίνετε ανά κατηγορία, παίκτη και περίοδο. Κάθε κλιπ μπορεί να έχει ένα σημείο στο γήπεδο, που το βάζει στον χάρτη γηπέδου στα Στατιστικά, και τα Στατιστικά μετρούν επίσης τα κλιπ ανά κατηγορία, περίοδο και παίκτη. Τα κλιπ εξάγονται ως κανονικά αρχεία βίντεο, η λίστα κλιπ ως CSV, JSON ή Sportscode XML. Τίποτα δεν ανεβαίνει, οπότε δεν υπάρχει λογαριασμός ούτε αποθηκευτικός χώρος για να πληρώσετε. Δεν υπάρχει ούτε πλατφόρμα κοινής χρήσης: στέλνετε τα αρχεία όπως ήδη κάνετε."
       ]
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips leave as ordinary video files, one folder per category, ready for whatever you use to send them."
+      "alt": "Η βιβλιοθήκη κλιπ δίπλα στο βίντεο σε προβολή πίνακα, με δέκα κλιπ και την κατηγορία, τη διάρκεια και την κατάσταση Διατήρηση, Έλεγχος ή Απόρριψη του καθενός, κάτω από τα Εξαγωγή κλιπ, Άνοιγμα φακέλου κλιπ και Κοινή χρήση έργου.",
+      "caption": "Τα κλιπ βγαίνουν ως κανονικά αρχεία βίντεο, ένας φάκελος ανά κατηγορία, έτοιμα για ό,τι χρησιμοποιείτε για να τα στείλετε."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Hoopsalytics",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Quote by email; free to start"
+          "label": "Τιμή",
+          "us": "Δωρεάν",
+          "them": "Προσφορά με email· δωρεάν αρχή"
         },
         {
-          "label": "Where the film lives",
-          "us": "Your computer",
-          "them": "Uploaded to its cloud"
+          "label": "Πού βρίσκεται το βίντεο",
+          "us": "Στον υπολογιστή σας",
+          "them": "Ανεβαίνει στο cloud του"
         },
         {
-          "label": "Who tags the game",
-          "us": "You",
-          "them": "Its analysts, or you"
+          "label": "Ποιος σημαίνει τον αγώνα",
+          "us": "Εσείς",
+          "them": "Οι αναλυτές του ή εσείς"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Yes"
+          "label": "Χάρτης σουτ",
+          "us": "Ναι, και με κλικ σε μια κουκκίδα παίζει το κλιπ",
+          "them": "Ναι"
         },
         {
-          "label": "Box-score stats linked to video",
-          "us": "No, clip counts only",
-          "them": "Yes"
+          "label": "Στατιστικά box score συνδεδεμένα με βίντεο",
+          "us": "Όχι, μόνο μετρήσεις κλιπ",
+          "them": "Ναι"
         },
         {
-          "label": "Players watch on their phones",
-          "us": "No",
-          "them": "Yes"
+          "label": "Οι παίκτες βλέπουν από το κινητό τους",
+          "us": "Όχι",
+          "them": "Ναι"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Not on the pages checked"
+          "label": "Σχεδίαση πάνω στο βίντεο",
+          "us": "Ναι",
+          "them": "Όχι στις σελίδες που ελέγχθηκαν"
         },
         {
-          "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "label": "Ανοιχτός κώδικας",
+          "us": "Ναι (AGPL)",
+          "them": "Όχι"
         }
       ]
     },
     "sources": {
-      "text": "Hoopsalytics details from its {home}, {pricing} and {faq}, checked 16 November 2026.",
-      "home": "home page",
-      "pricing": "pricing page",
-      "faq": "FAQ"
+      "text": "Στοιχεία για το Hoopsalytics από την {home}, τη {pricing} και τις {faq} του, έλεγχος στις 16 Νοεμβρίου 2026.",
+      "home": "αρχική σελίδα",
+      "pricing": "σελίδα τιμών",
+      "faq": "συχνές ερωτήσεις"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you want full stats without spending your evenings tagging, and your players and their families should watch from anywhere, ask Hoopsalytics for a quote. If you would rather tag the plays you care about yourself, keep the film on your own machine and pay nothing, this tool does that."
+      "heading": "Ποιο σας ταιριάζει",
+      "body": "Αν θέλετε πλήρη στατιστικά χωρίς να περνάτε τα βράδια σας σημαίνοντας, και οι παίκτες και οι οικογένειές τους πρέπει να βλέπουν από παντού, ζητήστε προσφορά από το Hoopsalytics. Αν προτιμάτε να σημαίνετε μόνοι σας τις φάσεις που σας ενδιαφέρουν, να κρατάτε το βίντεο στον δικό σας υπολογιστή και να μην πληρώνετε τίποτα, αυτό το εργαλείο κάνει ακριβώς αυτό."
     },
     "faq": [
       {
-        "q": "How much does Hoopsalytics cost?",
-        "a": "Hoopsalytics does not publish prices; its pricing page asks for your details and sends a quote by email. It is free to start and offers a 30-day money-back guarantee (checked 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Πόσο κοστίζει το Hoopsalytics;",
+        "a": "Το Hoopsalytics δεν δημοσιεύει τιμές· η σελίδα τιμών του ζητά τα στοιχεία σας και στέλνει προσφορά με email. Η αρχή είναι δωρεάν και προσφέρει εγγύηση επιστροφής χρημάτων 30 ημερών (έλεγχος στις 16 Νοεμβρίου 2026). Το Basketball Video Analyzer είναι δωρεάν."
       },
       {
-        "q": "Does my game film get uploaded?",
-        "a": "With Hoopsalytics, yes: games are uploaded and hosted online so players and staff can watch them. With Basketball Video Analyzer, no: the film and the clips stay on your computer."
+        "q": "Ανεβαίνει το βίντεο του αγώνα μου;",
+        "a": "Με το Hoopsalytics, ναι: οι αγώνες ανεβαίνουν και φιλοξενούνται online ώστε να τους βλέπουν παίκτες και επιτελείο. Με το Basketball Video Analyzer, όχι: το βίντεο και τα κλιπ μένουν στον υπολογιστή σας."
       },
       {
-        "q": "Who tags the games?",
-        "a": "Hoopsalytics offers to have its analysts score your games, or you can tag them yourself. In Basketball Video Analyzer you tag the plays yourself with keyboard shortcuts."
+        "q": "Ποιος σημαίνει τους αγώνες;",
+        "a": "Το Hoopsalytics προσφέρει να καταγράφουν τους αγώνες σας οι αναλυτές του, ή μπορείτε να τους σημαίνετε εσείς. Στο Basketball Video Analyzer σημαίνετε μόνοι σας τις φάσεις με συντομεύσεις πληκτρολογίου."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux."
     }
   },
   "vsOnce": {
     "meta": {
-      "title": "Basketball Video Analyzer vs Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Free vs €12 to €72 a Month",
-      "description": "Once Sport Analyser is a paid desktop tagger with live tagging and automatic player tracking. Basketball Video Analyzer is free and covers the after-the-game breakdown."
+      "title": "Basketball Video Analyzer ή Once Sport Analyser",
+      "fullTitle": "Basketball Video Analyzer ή Once | Δωρεάν ή €12 έως €72/μήνα",
+      "description": "Το Once Sport Analyser σημαίνει επί πληρωμή, και ζωντανά, με αυτόματη παρακολούθηση παικτών. Το Basketball Video Analyzer κάνει δωρεάν την ανάλυση μετά."
     },
     "schema": {
-      "breadcrumb": "vs Once Sport Analyser"
+      "breadcrumb": "σε σύγκριση με το Once Sport Analyser"
     },
-    "h1": "Basketball Video Analyzer vs Once Sport Analyser",
-    "intro": "These two are close in shape. Both are desktop apps, both tag plays with keyboard shortcuts, and both draw on the video. Once Sport Analyser adds live tagging during the game and automatic player tracking, and charges a monthly subscription. This one is free and does the breakdown after the final whistle.",
+    "h1": "Basketball Video Analyzer ή Once Sport Analyser",
+    "intro": "Αυτά τα δύο μοιάζουν στη μορφή. Και τα δύο είναι εφαρμογές υπολογιστή, και τα δύο σημαίνουν φάσεις με συντομεύσεις πληκτρολογίου, και τα δύο σχεδιάζουν πάνω στο βίντεο. Το Once Sport Analyser προσθέτει ζωντανή σήμανση κατά τη διάρκεια του αγώνα και αυτόματη παρακολούθηση παικτών, με μηνιαία συνδρομή. Αυτό είναι δωρεάν και κάνει την ανάλυση μετά το τελευταίο σφύριγμα.",
     "about": {
-      "heading": "What Once Sport Analyser is",
+      "heading": "Τι είναι το Once Sport Analyser",
       "body": [
-        "Once Sport Analyser is a desktop app for Windows and macOS from Once, which also sells a telestrator, a tactics board and an automatic camera. Its basketball page describes automated court tracking and basketball tagging panels. You can tag actions live from a stream or a camera with a capture card, tag with hotkeys, and use automatic player tracking that Once describes as AI keyframing.",
-        "Analyser comes in three plans: Basic at €12 a month, Pro at €36 and Elite at €72. The pricing page ticks the Coach Board Pro add-on by default, which shows them as €14, €38 and €74. Paying yearly is cheaper, and you can cancel any time. There is a 14-day free trial of the Elite plan with no credit card."
+        "Το Once Sport Analyser είναι εφαρμογή υπολογιστή για Windows και macOS από την Once, που πουλά επίσης telestrator, τακτικό πίνακα και αυτόματη κάμερα. Η σελίδα του για το μπάσκετ περιγράφει αυτόματη παρακολούθηση γηπέδου και πίνακες σήμανσης για μπάσκετ. Μπορείτε να σημαίνετε ενέργειες ζωντανά από μια μετάδοση ή από κάμερα με κάρτα σύλληψης, να σημαίνετε με πλήκτρα συντόμευσης και να χρησιμοποιείτε αυτόματη παρακολούθηση παικτών, που η Once περιγράφει ως AI keyframing.",
+        "Το Analyser έρχεται σε τρία προγράμματα: Basic στα €12 τον μήνα, Pro στα €36 και Elite στα €72. Η σελίδα τιμών έχει τσεκαρισμένο από προεπιλογή το πρόσθετο Coach Board Pro, που τα δείχνει ως €14, €38 και €74. Η ετήσια πληρωμή είναι φθηνότερη, και μπορείτε να ακυρώσετε οποτεδήποτε. Υπάρχει δωρεάν δοκιμή 14 ημερών του προγράμματος Elite χωρίς πιστωτική κάρτα."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Τι είναι αυτό το εργαλείο",
       "body": [
-        "Basketball Video Analyzer is free and open source, on Windows, macOS and Linux. You load a recorded game, mark plays with Z and M, and tag them into your own category tree, by player and by quarter. You can draw arrows and shapes on paused video and burn them into the exported clip, mark where each shot came from on the court map, and play a filtered set back to back in present mode for a team session. It has no live tagging and no automatic tracking."
+        "Το Basketball Video Analyzer είναι δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux. Φορτώνετε έναν καταγεγραμμένο αγώνα, σημειώνετε φάσεις με Z και M και τις σημαίνετε στο δικό σας δέντρο κατηγοριών, ανά παίκτη και ανά περίοδο. Μπορείτε να σχεδιάσετε βέλη και σχήματα σε βίντεο σε παύση και να τα ενσωματώσετε στο κλιπ που εξάγετε, να σημειώσετε από πού έγινε κάθε σουτ στον χάρτη γηπέδου και να παίξετε μια φιλτραρισμένη ομάδα κλιπ το ένα μετά το άλλο σε λειτουργία παρουσίασης για τη συνάντηση με την ομάδα. Δεν έχει ζωντανή σήμανση ούτε αυτόματη παρακολούθηση."
       ]
     },
     "shot": {
-      "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-      "caption": "Your own category tree, saved as a preset and reused game after game."
+      "alt": "Η λίστα κατηγοριών στο παράθυρο Ρυθμίσεις. Ατομική άμυνα, Πρέσινγκ και Άμυνα ζώνης σε εσοχή κάτω από την Άμυνα με μπλε, μετά η Επίθεση με μωβ με Αιφνιδιασμό, Απομόνωση, Πικ εν ρολ και Παιχνίδι στο ποστ, μετά το Ριμπάουντ με πράσινο με Αμυντικό ριμπάουντ και Επιθετικό ριμπάουντ.",
+      "caption": "Το δικό σας δέντρο κατηγοριών, αποθηκευμένο ως πρότυπο και ξανά σε χρήση από αγώνα σε αγώνα."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Once Sport Analyser",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "€12 to €72 a month"
+          "label": "Τιμή",
+          "us": "Δωρεάν",
+          "them": "€12 έως €72 τον μήνα"
         },
         {
-          "label": "Platforms",
+          "label": "Πλατφόρμες",
           "us": "Windows, macOS, Linux",
           "them": "Windows, macOS"
         },
         {
-          "label": "Keyboard tagging",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Σήμανση με πληκτρολόγιο",
+          "us": "Ναι",
+          "them": "Ναι"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Σχεδίαση πάνω στο βίντεο",
+          "us": "Ναι",
+          "them": "Ναι"
         },
         {
-          "label": "Live tagging during the game",
-          "us": "No",
-          "them": "Yes"
+          "label": "Ζωντανή σήμανση κατά τον αγώνα",
+          "us": "Όχι",
+          "them": "Ναι"
         },
         {
-          "label": "Automatic player tracking",
-          "us": "No",
-          "them": "Yes"
+          "label": "Αυτόματη παρακολούθηση παικτών",
+          "us": "Όχι",
+          "them": "Ναι"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Not on the pages checked"
+          "label": "Χάρτης σουτ",
+          "us": "Ναι, και με κλικ σε μια κουκκίδα παίζει το κλιπ",
+          "them": "Όχι στις σελίδες που ελέγχθηκαν"
         },
         {
-          "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "label": "Ανοιχτός κώδικας",
+          "us": "Ναι (AGPL)",
+          "them": "Όχι"
         }
       ]
     },
     "sources": {
-      "text": "Once details from its {pricing}, {basketball}, {analyser} and {trial}, checked 16 November 2026. Prices are the monthly euro prices shown there.",
-      "pricing": "pricing page",
-      "basketball": "basketball page",
-      "analyser": "Analyser page",
-      "trial": "free trial page"
+      "text": "Στοιχεία για την Once από τη {pricing}, τη {basketball}, τη {analyser} και τη {trial}, έλεγχος στις 16 Νοεμβρίου 2026. Οι τιμές είναι οι μηνιαίες τιμές σε ευρώ που δείχνονται εκεί.",
+      "pricing": "σελίδα τιμών",
+      "basketball": "σελίδα για το μπάσκετ",
+      "analyser": "σελίδα του Analyser",
+      "trial": "σελίδα δωρεάν δοκιμής"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you have an analyst tagging from the bench during games, or you want tracking drawn for you, Once is built for that and the trial costs nothing to find out. If you break down the recorded game afterwards and want clips, drawings and a shot chart without a subscription, start with this one."
+      "heading": "Ποιο σας ταιριάζει",
+      "body": "Αν έχετε αναλυτή που σημαίνει από τον πάγκο κατά τους αγώνες ή θέλετε να σχεδιάζεται για εσάς η παρακολούθηση, το Once είναι φτιαγμένο γι' αυτό και η δοκιμή δεν κοστίζει τίποτα. Αν αναλύετε τον καταγεγραμμένο αγώνα μετά και θέλετε κλιπ, σχέδια και χάρτη σουτ χωρίς συνδρομή, ξεκινήστε με αυτό."
     },
     "faq": [
       {
-        "q": "How much does Once Sport Analyser cost?",
-        "a": "Once lists Analyser Basic at €12 a month, Pro at €36 and Elite at €72, or €14, €38 and €74 with the Coach Board Pro add-on, with a 14-day free trial (checked on once.de on 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Πόσο κοστίζει το Once Sport Analyser;",
+        "a": "Η Once δίνει το Analyser Basic στα €12 τον μήνα, το Pro στα €36 και το Elite στα €72, ή €14, €38 και €74 με το πρόσθετο Coach Board Pro, με δωρεάν δοκιμή 14 ημερών (έλεγχος στο once.de στις 16 Νοεμβρίου 2026). Το Basketball Video Analyzer είναι δωρεάν."
       },
       {
-        "q": "Can Basketball Video Analyzer tag live during a game?",
-        "a": "No. It works on recorded game files. Once Sport Analyser can tag live from a stream or a camera with a capture card."
+        "q": "Μπορεί το Basketball Video Analyzer να σημαίνει ζωντανά κατά τον αγώνα;",
+        "a": "Όχι. Δουλεύει με καταγεγραμμένα αρχεία αγώνων. Το Once Sport Analyser μπορεί να σημαίνει ζωντανά από μια μετάδοση ή από κάμερα με κάρτα σύλληψης."
       },
       {
-        "q": "Do both run on a Mac?",
-        "a": "Yes. Once Sport Analyser is available for Windows and macOS. Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Τρέχουν και τα δύο σε Mac;",
+        "a": "Ναι. Το Once Sport Analyser διατίθεται για Windows και macOS. Το Basketball Video Analyzer τρέχει σε Windows, macOS και Linux."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Δοκιμάστε το δωρεάν",
+      "body": "Δωρεάν και ανοιχτού κώδικα, για Windows, macOS και Linux."
     }
   },
   "privacy": {
     "meta": {
-      "title": "Privacy",
-      "description": "What this site and the Basketball Video Analyzer app collect: cookieless visit counts on the site, and nothing from the app unless you send feedback."
+      "title": "Απόρρητο",
+      "description": "Τι συλλέγουν ο ιστότοπος και η εφαρμογή Basketball Video Analyzer: μετρήσεις επισκέψεων χωρίς cookies, και τίποτα από την εφαρμογή αν δεν στείλετε σχόλια."
     },
-    "h1": "Privacy",
-    "intro": "This site sets no cookies and stores nothing in your browser. Updated 16 November 2026.",
+    "h1": "Απόρρητο",
+    "intro": "Αυτός ο ιστότοπος δεν βάζει cookies και δεν αποθηκεύει τίποτα στο πρόγραμμα περιήγησής σας. Ενημερώθηκε στις 16 Νοεμβρίου 2026.",
     "site": {
-      "heading": "On this website",
-      "body": "Two tools count visits, and neither stores anything in your browser.",
-      "vercel": "{name} records the page, the referring site, your country, and your browser and device type. It recognises a visit by a hash of the request that is thrown away after 24 hours. {link}.",
+      "heading": "Σε αυτόν τον ιστότοπο",
+      "body": "Δύο εργαλεία μετρούν τις επισκέψεις, και κανένα δεν αποθηκεύει τίποτα στο πρόγραμμα περιήγησής σας.",
+      "vercel": "Το {name} καταγράφει τη σελίδα, τον ιστότοπο από τον οποίο ήρθατε, τη χώρα σας και τον τύπο του προγράμματος περιήγησης και της συσκευής σας. Αναγνωρίζει μια επίσκεψη από ένα hash του αιτήματος που διαγράφεται μετά από 24 ώρες. {link}.",
       "vercelName": "Vercel Web Analytics",
-      "vercelLink": "Vercel's details",
-      "google": "{name} runs with storage turned off (consent mode, every type denied), so it sets no cookies and cannot tell one visit from the next. Google still receives each request, with its IP address and browser details, and counts page views and clicks on the download button from them.",
+      "vercelLink": "Οι λεπτομέρειες του Vercel",
+      "google": "Το {name} λειτουργεί με την αποθήκευση απενεργοποιημένη (λειτουργία συναίνεσης, όλοι οι τύποι απορρίπτονται), οπότε δεν βάζει cookies και δεν μπορεί να ξεχωρίσει μια επίσκεψη από την επόμενη. Η Google λαμβάνει ωστόσο κάθε αίτημα, με τη διεύθυνση IP και τα στοιχεία του προγράμματος περιήγησης, και από αυτά μετρά τις προβολές σελίδων και τα κλικ στο κουμπί λήψης.",
       "googleName": "Google Analytics",
-      "hosting": "The site is hosted on Vercel behind Cloudflare, which keep the usual server logs (IP address, time, page) to run and protect the service."
+      "hosting": "Ο ιστότοπος φιλοξενείται στο Vercel πίσω από το Cloudflare, που κρατούν τα συνηθισμένα αρχεία καταγραφής του διακομιστή (διεύθυνση IP, ώρα, σελίδα) για να λειτουργεί και να προστατεύεται η υπηρεσία."
     },
     "app": {
-      "heading": "In the app",
-      "body": "The app has no account and no tracking. Your videos, clips and projects stay in folders on your computer. It connects to the internet only when it checks for an update, when you import a YouTube or Vimeo video, and when you send feedback.",
-      "feedback": "Feedback becomes a public issue on the app's GitHub repository, with your title and message plus the app version and operating system. Do not put anything in it you would not post publicly."
+      "heading": "Στην εφαρμογή",
+      "body": "Η εφαρμογή δεν έχει λογαριασμό ούτε παρακολούθηση. Τα βίντεο, τα κλιπ και τα έργα σας μένουν σε φακέλους στον υπολογιστή σας. Συνδέεται στο ίντερνετ μόνο όταν ελέγχει για ενημέρωση, όταν εισάγετε βίντεο από YouTube ή Vimeo και όταν στέλνετε σχόλια.",
+      "feedback": "Τα σχόλια γίνονται δημόσιο issue στο αποθετήριο GitHub της εφαρμογής, με τον τίτλο και το μήνυμά σας, μαζί με την έκδοση της εφαρμογής και το λειτουργικό σύστημα. Μη βάζετε σε αυτά τίποτα που δεν θα δημοσιεύατε."
     },
     "questions": {
-      "heading": "Questions",
-      "body": "Open an issue on {link}.",
+      "heading": "Ερωτήσεις",
+      "body": "Ανοίξτε ένα issue στο {link}.",
       "link": "GitHub"
     }
   },
   "notFound": {
-    "title": "Page Not Found",
-    "label": "Page not found",
-    "body": "This page doesn't exist. Maybe you're looking for the main site?",
-    "home": "Back to home",
-    "report": "If you think this is a mistake, {link}.",
-    "reportLink": "report it on GitHub"
+    "title": "Η σελίδα δεν βρέθηκε",
+    "label": "Η σελίδα δεν βρέθηκε",
+    "body": "Αυτή η σελίδα δεν υπάρχει. Μήπως ψάχνετε τον κεντρικό ιστότοπο;",
+    "home": "Πίσω στην αρχική",
+    "report": "Αν πιστεύετε ότι είναι λάθος, {link}.",
+    "reportLink": "αναφέρετέ το στο GitHub"
   }
 }

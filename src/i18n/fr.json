@@ -2,816 +2,816 @@
   "lang": {
     "name": "Français",
     "short": "FR",
-    "label": "Language",
-    "menu": "Language: {name}"
+    "label": "Langue",
+    "menu": "Langue : {name}"
   },
   "meta": {
     "titleSuffix": "{title} | Basketball Video Analyzer",
-    "description": "Free basketball video analysis tool. Cut, organize, and export game footage. Built by a coach, for coaches.",
-    "imageAlt": "The Basketball Video Analyzer logo and name over a timeline with a rust playhead, and the address basketballvideoanalyzer.com",
-    "keywords": "basketball video analysis, basketball film breakdown, basketball coaching software, basketball clip organizer, game film editor, basketball scouting tool, free video analysis, open source sports software, basketball play categorizer, basketball video cutter",
-    "website": "Free basketball video analysis tool built by a coach, for coaches.",
-    "home": "Home"
+    "description": "Outil gratuit d'analyse vidéo de basket. Découpez, classez et exportez les vidéos de vos matchs. Conçu par un entraîneur, pour les entraîneurs.",
+    "imageAlt": "Le logo et le nom de Basketball Video Analyzer sur une timeline avec une tête de lecture rouille, et l'adresse basketballvideoanalyzer.com",
+    "keywords": "analyse vidéo basket, analyse vidéo de match de basket, logiciel entraîneur basket, découpage vidéo basket, montage vidéo de match, outil de scouting basket, analyse vidéo gratuite, logiciel sportif open source, classement des actions basket, découper vidéo basket",
+    "website": "Outil gratuit d'analyse vidéo de basket, conçu par un entraîneur, pour les entraîneurs.",
+    "home": "Accueil"
   },
   "nav": {
-    "main": "Main",
-    "homeLabel": "Basketball Video Analyzer, home",
+    "main": "Principal",
+    "homeLabel": "Basketball Video Analyzer, accueil",
     "guides": "Guides",
     "questions": "Questions",
-    "download": "Download",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu",
-    "laptop": "Download for your laptop"
+    "download": "Télécharger",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "laptop": "Télécharger pour votre ordinateur"
   },
   "footer": {
-    "madeBy": "Made by {name}",
-    "onGithub": "({name} on GitHub)",
+    "madeBy": "Créé par {name}",
+    "onGithub": "({name} sur GitHub)",
     "guides": "Guides",
-    "compared": "Compared with",
-    "project": "Project",
-    "statsApp": "(my stat-keeping app)",
-    "hallstream": "(my scoreboard overlay for club streams)",
-    "privacy": "Privacy",
+    "compared": "Comparé à",
+    "project": "Projet",
+    "statsApp": "(mon appli de statistiques)",
+    "hallstream": "(mon habillage de score pour les directs des clubs)",
+    "privacy": "Confidentialité",
     "github": "GitHub",
     "issues": "Issues",
-    "releases": "Releases",
-    "donate": "Donate",
+    "releases": "Versions",
+    "donate": "Faire un don",
     "contact": "Contact"
   },
   "guides": {
     "filmBreakdown": {
-      "label": "How to break down game film",
-      "blurb": "Three passes through a game: load it, mark the plays, export the folders."
+      "label": "Comment analyser la vidéo d'un match",
+      "blurb": "Trois passages sur un match : le charger, marquer les actions, exporter les dossiers."
     },
     "forCoaches": {
-      "label": "Film review for coaches",
-      "blurb": "A weekly rhythm that fits in one sitting."
+      "label": "L'analyse vidéo pour les entraîneurs",
+      "blurb": "Un rythme hebdomadaire qui tient en une séance."
     },
     "scouting": {
-      "label": "Scouting opponents from film",
-      "blurb": "Read a team's tendencies off their own tape, across more than one game."
+      "label": "Faire le scouting d'un adversaire en vidéo",
+      "blurb": "Repérez les habitudes d'une équipe dans ses propres vidéos, sur plus d'un match."
     },
     "freeAlternative": {
-      "label": "A free alternative to Hudl",
-      "blurb": "What Hudl does that this doesn't, and what this does."
+      "label": "Une alternative gratuite à Hudl",
+      "blurb": "Ce que Hudl fait et que cet outil ne fait pas, et ce que celui-ci fait."
     },
     "vsInboundStudio": {
-      "label": "Compared with Inbound Studio",
-      "blurb": "The closest comparison here. Both run locally; one is €14.99 a month."
+      "label": "Comparé à Inbound Studio",
+      "blurb": "La comparaison la plus proche. Les deux tournent en local ; l'un coûte 14,99 € par mois."
     },
     "hudlAlternatives": {
-      "label": "Hudl alternatives for basketball",
-      "blurb": "Five tools compared, including doing it by hand in VLC."
+      "label": "Les alternatives à Hudl pour le basket",
+      "blurb": "Cinq outils comparés, y compris le travail à la main dans VLC."
     },
     "vsKinovea": {
-      "label": "Compared with Kinovea",
-      "blurb": "Both free. Kinovea measures one movement on Windows; this cuts and tags whole games."
+      "label": "Comparé à Kinovea",
+      "blurb": "Tous deux gratuits. Kinovea mesure un mouvement sous Windows ; celui-ci découpe et classe des matchs entiers."
     },
     "vsHoopsalytics": {
-      "label": "Compared with Hoopsalytics",
-      "blurb": "Hoopsalytics tags your uploaded games for a quoted price; this is free and stays on your computer."
+      "label": "Comparé à Hoopsalytics",
+      "blurb": "Hoopsalytics étiquette les matchs que vous envoyez, sur devis ; celui-ci est gratuit et reste sur votre ordinateur."
     },
     "vsOnce": {
-      "label": "Compared with Once Sport Analyser",
-      "blurb": "Once adds live tagging and tracking for €12 to €72 a month; this does the after-game breakdown free."
+      "label": "Comparé à Once Sport Analyser",
+      "blurb": "Once ajoute l'étiquetage en direct et le tracking pour 12 à 72 € par mois ; celui-ci fait gratuitement l'analyse d'après-match."
     },
     "shotChart": {
-      "label": "Shot charts from game film",
-      "blurb": "Click each shot's spot as you clip it, then filter the chart by player, quarter or play."
+      "label": "Des cartes de tirs à partir de la vidéo",
+      "blurb": "Cliquez sur l'emplacement de chaque tir en le découpant, puis filtrez la carte par joueur, par quart-temps ou par action."
     }
   },
   "related": {
-    "label": "Related guides",
-    "title": "More guides"
+    "label": "Guides liés",
+    "title": "Plus de guides"
   },
   "pageFaq": {
     "heading": "Questions"
   },
   "download": {
-    "button": "Download for {platform}",
-    "plain": "Download",
-    "appleSilicon": "Apple Silicon (M1 or newer)",
-    "intel": "Intel Mac? Download the Intel build",
-    "alsoFor": "Also for",
-    "phone": "It runs on a laptop or desktop, not on a phone.",
-    "phoneButton": "Get it for your laptop",
-    "free": "Free & open source",
-    "github": "View on GitHub",
+    "button": "Télécharger pour {platform}",
+    "plain": "Télécharger",
+    "appleSilicon": "Apple Silicon (M1 ou plus récent)",
+    "intel": "Mac Intel ? Téléchargez la version Intel",
+    "alsoFor": "Aussi pour",
+    "phone": "Il tourne sur un ordinateur portable ou de bureau, pas sur un téléphone.",
+    "phoneButton": "L'obtenir pour votre ordinateur",
+    "free": "Gratuit et open source",
+    "github": "Voir sur GitHub",
     "fileTypes": {
       "windows": ".exe",
-      "macos": ".dmg, Apple Silicon or Intel",
-      "linux": ".deb or .rpm"
+      "macos": ".dmg, Apple Silicon ou Intel",
+      "linux": ".deb ou .rpm"
     }
   },
   "home": {
     "meta": {
-      "title": "Free Basketball Video Analysis Tool",
-      "fullTitle": "Basketball Video Analyzer | Free Video Analysis Software for Coaches",
-      "description": "Free, open-source basketball video analysis for coaches. Cut and tag clips with keyboard shortcuts, draw on the film, and export them. Windows, macOS and Linux."
+      "title": "Logiciel gratuit d'analyse vidéo de basket",
+      "fullTitle": "Basketball Video Analyzer | Analyse vidéo gratuite pour entraîneurs",
+      "description": "Analyse vidéo de basket gratuite et open source. Découpez et classez vos clips au clavier, dessinez sur l'image, exportez. Windows, macOS et Linux."
     },
     "schema": {
-      "description": "A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.",
+      "description": "Une application de bureau gratuite et open source pour découper, classer et exporter les vidéos de matchs de basket. Conçue par un entraîneur, pour les entraîneurs.",
       "featureList": [
-        "Cut clips with keyboard shortcuts",
-        "Hierarchical categories and saved presets",
-        "Player tagging and court positions",
-        "Drawing on paused video, replayed with the clip",
-        "Present mode for film sessions",
-        "Export to MP4 category folders, CSV, JSON or Sportscode-compatible XML",
-        "Draft a clip for every basket from the score graphic in the video (experimental)"
+        "Découpe des clips avec des raccourcis clavier",
+        "Catégories hiérarchiques et modèles enregistrés",
+        "Étiquetage des joueurs et positions sur le terrain",
+        "Dessin sur la vidéo en pause, rejoué avec le clip",
+        "Mode présentation pour les séances vidéo",
+        "Export en dossiers MP4 par catégorie, en CSV, en JSON ou en XML compatible Sportscode",
+        "Un clip proposé pour chaque panier à partir du score incrusté dans la vidéo (expérimental)"
       ]
     },
-    "h1": "Break down basketball game film on your own laptop.",
-    "intro": "I'm a basketball coach. I got tired of scrubbing through game tapes in VLC, so I built this free video analysis tool. Mark plays, organize clips, export folders. That's it.",
+    "h1": "Analysez la vidéo de vos matchs de basket sur votre propre ordinateur.",
+    "intro": "Je suis entraîneur de basket. J'en avais assez de faire défiler les vidéos de match dans VLC, alors j'ai créé cet outil d'analyse vidéo gratuit. Marquez les actions, classez les clips, exportez les dossiers. C'est tout.",
     "video": {
-      "label": "Demo video",
-      "heading": "See it in action",
-      "body": "Watch a quick walkthrough of the full workflow, from importing game tape to exporting organized clips.",
-      "title": "Basketball Video Analyzer Demo"
+      "label": "Vidéo de démonstration",
+      "heading": "Voyez-le en action",
+      "body": "Regardez une courte présentation de tout le processus, de l'import de la vidéo du match à l'export des clips classés.",
+      "title": "Démo de Basketball Video Analyzer"
     },
     "hero": {
-      "label": "The Basketball Video Analyzer workspace with the {title} game loaded: the video, the scrub bar, and a clip start marked at {markIn}, {seconds} seconds marked so far, with the hint to press M where the play ends.",
-      "layout": "Layout",
-      "tag": "Tag",
-      "study": "Study",
-      "scout": "Scout",
-      "selectProject": "Select Project",
+      "label": "L'espace de travail de Basketball Video Analyzer avec le match {title} chargé : la vidéo, la barre de lecture, et un début de clip marqué à {markIn}, {seconds} secondes marquées jusqu'ici, avec l'indication d'appuyer sur M là où l'action se termine.",
+      "layout": "Disposition",
+      "tag": "Découpe",
+      "study": "Étude",
+      "scout": "Scouting",
+      "selectProject": "Sélectionner un projet",
       "stats": "Stats",
-      "settings": "Settings",
-      "markIn": "Mark In (Z)",
-      "markInAt": "Mark In:",
-      "duration": "Duration:",
-      "hint": "Press {key} where the play ends.",
-      "markOut": "Mark Out (M)",
-      "clear": "Clear Marks (Esc)",
-      "captionWide": "The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.",
-      "captionNarrow": "The video and the marking controls. Z marks the start of a clip, M marks the end."
+      "settings": "Réglages",
+      "markIn": "Point d'entrée (Z)",
+      "markInAt": "Point d'entrée :",
+      "duration": "Durée :",
+      "hint": "Appuyez sur {key} là où l'action se termine.",
+      "markOut": "Point de sortie (M)",
+      "clear": "Effacer les points (Échap)",
+      "captionWide": "Le panneau vidéo, la barre de lecture et les commandes de marquage. Z marque le début d'un clip, M marque la fin.",
+      "captionNarrow": "La vidéo et les commandes de marquage. Z marque le début d'un clip, M marque la fin."
     },
     "features": {
-      "heading": "What it does",
+      "heading": "Ce qu'il fait",
       "main": [
         {
-          "h": "Mark with the keyboard",
-          "p": "Press Z where a play starts and M where it ends. Space plays and pauses, the arrows skip five seconds, and Shift with an arrow steps one frame."
+          "h": "Marquez au clavier",
+          "p": "Appuyez sur Z là où une action commence et sur M là où elle se termine. Espace lance et met en pause, les flèches sautent de cinq secondes, et Maj avec une flèche avance d'une image."
         },
         {
-          "h": "Categories inside categories",
-          "p": "I keep Offense on top with Pick & Roll and Isolation under it. Build your own tree, or save it as a preset for next season."
+          "h": "Des catégories dans des catégories",
+          "p": "Je mets Attaque en haut, avec Pick and roll et Isolation en dessous. Construisez votre propre arborescence, ou enregistrez-la comme modèle pour la saison prochaine."
         },
         {
-          "h": "A folder per category",
-          "p": "Export writes one folder of MP4s per category, ready for the staff drive or a USB stick."
+          "h": "Un dossier par catégorie",
+          "p": "L'export crée un dossier de MP4 par catégorie, prêt pour le disque partagé du staff ou une clé USB."
         },
         {
-          "h": "Draw on the frame",
-          "p": "Pause on a frame and draw the screen or the closeout. The drawing goes out with the exported clip."
+          "h": "Dessinez sur l'image",
+          "p": "Mettez en pause sur une image et dessinez l'écran ou le close-out. Le dessin part avec le clip exporté."
         }
       ],
       "small": [
         {
-          "h": "Players",
-          "p": "Tag who is in each clip and filter the list down to one player."
+          "h": "Joueurs",
+          "p": "Indiquez qui est dans chaque clip et filtrez la liste sur un seul joueur."
         },
         {
-          "h": "Stats and a scouting report",
-          "p": "Counts what you tagged, by category and by quarter, and saves a scouting report as a PDF."
+          "h": "Stats et rapport de scouting",
+          "p": "Compte ce que vous avez étiqueté, par catégorie et par quart-temps, et enregistre un rapport de scouting en PDF."
         },
         {
-          "h": "Court map",
-          "p": "Each clip can carry the spot on the court where it happened. Click a dot on the court map and that clip plays."
+          "h": "Carte du terrain",
+          "p": "Chaque clip peut porter l'endroit du terrain où l'action a eu lieu. Cliquez sur un point de la carte du terrain et ce clip se lance."
         },
         {
-          "h": "11 languages",
-          "p": "English, Portuguese, Spanish, French, German, Italian, Greek, Turkish and three more."
+          "h": "11 langues",
+          "p": "Anglais, portugais, espagnol, français, allemand, italien, grec, turc et trois autres."
         },
         {
-          "h": "Layout presets",
-          "p": "Layout presets in the header set the screen up for cutting clips, reviewing them, or scouting an opponent."
+          "h": "Dispositions prédéfinies",
+          "p": "Les dispositions prédéfinies de l'en-tête préparent l'écran pour découper des clips, les revoir ou faire le scouting d'un adversaire."
         },
         {
-          "h": "Read the scoreboard",
-          "p": "If the stream burns the score into the video, the app reads it and drafts a clip for every basket, with the quarter and game clock. Still experimental."
+          "h": "Lire le tableau de score",
+          "p": "Si le direct incruste le score dans la vidéo, l'application le lit et propose un clip pour chaque panier, avec le quart-temps et le chrono du match. Encore expérimental."
         },
         {
-          "h": "Share with your staff",
-          "p": "Share project hands the whole project to another coach as one folder. When it comes back, you see what they changed before you keep it."
+          "h": "Partagez avec votre staff",
+          "p": "Partager le projet transmet tout le projet à un autre entraîneur, en un seul dossier. Quand il revient, vous voyez ce qui a changé avant de le garder."
         }
       ],
       "clip": "Clip",
-      "qtr": "Qtr",
-      "in": "In",
-      "length": "Length",
-      "inLength": "In · Length",
-      "onScreen": "On screen below",
+      "qtr": "QT",
+      "in": "Entrée",
+      "length": "Durée",
+      "inLength": "Entrée · Durée",
+      "onScreen": "À l'écran ci-dessous",
       "count": "{count} clips",
-      "libraryAlt": "The app's clip library beside the game video, listing the ten clips from SIMECQ vs Lobos in a table with each one's category, length and Keep, Review or Discard status, under Present, Open Clips Folder and Share project.",
-      "libraryCaption": "The same ten clips in the app's clip library, beside the game they came from. Filter them, then hit Present."
+      "libraryAlt": "La bibliothèque de clips de l'application à côté de la vidéo du match, avec les dix clips de SIMECQ vs Lobos dans un tableau indiquant la catégorie, la durée et le statut Garder, À revoir ou Écarter de chacun, sous Présenter, Ouvrir le dossier des clips et Partager le projet.",
+      "libraryCaption": "Les mêmes dix clips dans la bibliothèque de clips de l'application, à côté du match d'où ils viennent. Filtrez-les, puis appuyez sur Présenter."
     },
     "demo": {
       "clips": [
         {
-          "title": "Horns into early drag",
+          "title": "Horns enchaîné sur un drag rapide",
           "category": [
-            "Offense",
-            "Pick & Roll"
+            "Attaque",
+            "Pick and roll"
           ]
         },
         {
-          "title": "Weak-side cut off the stagger",
+          "title": "Coupe côté faible après le stagger",
           "category": [
-            "Offense",
+            "Attaque",
             "Isolation"
           ]
         },
         {
-          "title": "2-3 zone, short corner leak",
+          "title": "Zone 2-3, fuite au short corner",
           "category": [
-            "Defense",
-            "Zone Defense"
+            "Défense",
+            "Défense de zone"
           ]
         },
         {
-          "title": "Transition, early rim run",
+          "title": "Transition, course rapide vers le cercle",
           "category": [
             "Transition"
           ]
         },
         {
-          "title": "Box-out miss, #21 crashes",
+          "title": "Box-out raté, le n°21 s'engouffre",
           "category": [
-            "Rebounding",
-            "Offensive Rebound"
+            "Rebonds",
+            "Rebond offensif"
           ]
         },
         {
-          "title": "Full-court press break",
+          "title": "Sortie de press tout-terrain",
           "category": [
-            "Defense",
+            "Défense",
             "Press"
           ]
         },
         {
-          "title": "Post seal, left block",
+          "title": "Seal au poste bas, côté gauche",
           "category": [
-            "Offense",
-            "Post Up"
+            "Attaque",
+            "Jeu au poste"
           ]
         },
         {
-          "title": "Turnover on the skip pass",
+          "title": "Perte de balle sur la passe transversale",
           "category": [
-            "Turnovers"
+            "Pertes de balle"
           ]
         },
         {
-          "title": "ATO: floppy for the corner three",
+          "title": "ATO : floppy pour le 3 points dans le coin",
           "category": [
-            "Special Plays"
+            "Systèmes spéciaux"
           ]
         },
         {
-          "title": "Man-to-Man, switch everything",
+          "title": "Individuelle, changement systématique",
           "category": [
-            "Defense",
-            "Man-to-Man"
+            "Défense",
+            "Individuelle"
           ]
         }
       ]
     },
     "present": {
-      "heading": "Play them back in front of the team",
-      "body": "Filter to the clips you want and hit Present. They run back to back, full screen, with the clip title and count under the picture so you know how many are left. No dragging files into a separate player ten minutes before practice.",
-      "label": "Present mode on a film room screen: the clip plays on black, with Clip {n} of {total}, {title}, its category and the playback controls under the picture",
-      "clipOf": "Clip {n} of {total}",
-      "auto": "Auto-advance to next clip",
-      "on": "On"
+      "heading": "Projetez-les devant l'équipe",
+      "body": "Filtrez les clips que vous voulez et appuyez sur Présenter. Ils s'enchaînent en plein écran, avec le titre du clip et le compteur sous l'image pour savoir combien il en reste. Plus besoin de glisser des fichiers dans un autre lecteur dix minutes avant l'entraînement.",
+      "label": "Le mode présentation sur l'écran de la salle vidéo : le clip passe sur fond noir, avec Clip {n} sur {total}, {title}, sa catégorie et les commandes de lecture sous l'image",
+      "clipOf": "Clip {n} sur {total}",
+      "auto": "Passer automatiquement au clip suivant",
+      "on": "Activé"
     },
     "guides": {
-      "heading": "Coaching guides",
-      "compares": "How it compares",
+      "heading": "Guides pour entraîneurs",
+      "compares": "Comment il se compare",
       "vs": "Basketball Video Analyzer vs {tool}"
     },
     "faq": {
-      "heading": "Questions coaches ask",
+      "heading": "Les questions des entraîneurs",
       "items": [
         {
-          "q": "Is it really free?",
-          "a": "Yes. There is no paid tier, no trial and no account. The code is open source under the AGPL-3.0 licence, so anyone can read it on GitHub."
+          "q": "C'est vraiment gratuit ?",
+          "a": "Oui. Il n'y a pas d'offre payante, pas d'essai et pas de compte. Le code est open source sous licence AGPL-3.0, donc tout le monde peut le lire sur GitHub."
         },
         {
-          "q": "Does it upload my game film anywhere?",
-          "a": "No. Videos, clips and projects stay in folders on your own computer. The app goes online only to check for updates, to import a YouTube or Vimeo video when you paste a link, and to send feedback when you write some."
+          "q": "Est-ce qu'il envoie mes vidéos de match quelque part ?",
+          "a": "Non. Les vidéos, les clips et les projets restent dans des dossiers sur votre ordinateur. L'application ne se connecte à Internet que pour vérifier les mises à jour, importer une vidéo YouTube ou Vimeo quand vous collez un lien, et envoyer un retour quand vous en écrivez un."
         },
         {
-          "q": "Does it work offline?",
-          "a": "Yes, apart from YouTube or Vimeo import, update checks and sending feedback. Cutting, tagging, drawing and exporting all run on your machine."
+          "q": "Est-ce qu'il marche hors ligne ?",
+          "a": "Oui, sauf l'import depuis YouTube ou Vimeo, la recherche de mises à jour et l'envoi de retours. La découpe, l'étiquetage, le dessin et l'export tournent tous sur votre machine."
         },
         {
-          "q": "Does it run on Mac and Windows?",
-          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64."
+          "q": "Est-ce qu'il tourne sur Mac et Windows ?",
+          "a": "Oui, et sous Linux. Windows 10 ou plus récent a un installateur .exe. Sous macOS 11 ou plus récent, il y a deux images disque : BasketballVideoAnalyzer.dmg pour Apple Silicon (M1 ou plus récent) et BasketballVideoAnalyzer-x64.dmg pour les Mac Intel. Linux a un paquet .deb ou .rpm, pour x64 ou arm64."
         },
         {
-          "q": "Can I export to Sportscode, Hudl or Excel?",
-          "a": "Clips export as MP4 files, one folder per category, which you can upload to Hudl, Google Drive or anywhere else. The clip list exports as CSV for Excel or Google Sheets, as JSON, or as a Sportscode-compatible timeline XML. There is no direct upload to Hudl."
+          "q": "Puis-je exporter vers Sportscode, Hudl ou Excel ?",
+          "a": "Les clips s'exportent en fichiers MP4, un dossier par catégorie, que vous pouvez envoyer sur Hudl, Google Drive ou ailleurs. La liste des clips s'exporte en CSV pour Excel ou Google Sheets, en JSON, ou en timeline XML compatible Sportscode. Il n'y a pas d'envoi direct vers Hudl."
         },
         {
-          "q": "Which video files does it open?",
-          "a": "MP4, MOV, MKV, WebM and M4V open as they are. For camera files (.mts and .m2ts), AVI, WMV, FLV, MPEG and ProRes, the app offers to make an MP4 copy it can play, and leaves the original file alone."
+          "q": "Quels fichiers vidéo ouvre-t-il ?",
+          "a": "MP4, MOV, MKV, WebM et M4V s'ouvrent tels quels. Pour les fichiers de caméra (.mts et .m2ts), AVI, WMV, FLV, MPEG et ProRes, l'application propose d'en faire une copie MP4 lisible, et laisse le fichier d'origine tel quel."
         }
       ],
-      "requirements": "System requirements",
+      "requirements": "Configuration requise",
       "needs": [
         {
           "os": "Windows",
-          "need": "Windows 10 or later, 64-bit"
+          "need": "Windows 10 ou plus récent, 64 bits"
         },
         {
           "os": "macOS",
-          "need": "macOS 11 or later, on Apple Silicon or Intel"
+          "need": "macOS 11 ou plus récent, sur Apple Silicon ou Intel"
         },
         {
           "os": "Linux",
-          "need": "64-bit, .deb (Ubuntu 18.04 or later) or .rpm"
+          "need": "64 bits, .deb (Ubuntu 18.04 ou plus récent) ou .rpm"
         },
         {
-          "os": "Memory and disk",
-          "need": "4 GB of RAM (8 GB recommended), 2 GB free plus room for your clips"
+          "os": "Mémoire et disque",
+          "need": "4 GB de RAM (8 GB recommandés), 2 GB libres plus la place pour vos clips"
         }
       ]
     },
     "closing": {
-      "heading": "Free, and the code is public.",
-      "sub": "Your film stays on your computer.",
-      "body": "There is no account and no paid version, and the code is on GitHub under the AGPL. If something breaks or you want a feature, open an issue there."
+      "heading": "Gratuit, et le code est public.",
+      "sub": "Vos vidéos restent sur votre ordinateur.",
+      "body": "Pas de compte ni de version payante, et le code est sur GitHub sous licence AGPL. Si quelque chose casse ou si vous voulez une fonction, ouvrez une issue là-bas."
     }
   },
   "filmBreakdown": {
     "meta": {
-      "title": "How to Break Down Game Film Fast",
-      "fullTitle": "How to Break Down Basketball Game Film Fast | Basketball Video Analyzer",
-      "description": "A simple workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut list. Free and open source."
+      "title": "Analyser vite la vidéo d'un match de basket",
+      "fullTitle": "Analyser vite la vidéo d'un match de basket | Basketball Video Analyzer",
+      "description": "Une méthode simple pour découper, classer et exporter les clips d'un match de basket, avec tous les raccourcis clavier. Gratuit et open source."
     },
     "schema": {
-      "headline": "How to break down basketball game film fast",
-      "description": "A simple three-pass workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut reference.",
-      "breadcrumb": "How to break down game film"
+      "headline": "Comment analyser rapidement la vidéo d'un match de basket",
+      "description": "Une méthode simple en trois passages pour découper, classer et exporter les clips d'un match de basket, avec la liste complète des raccourcis clavier.",
+      "breadcrumb": "Comment analyser la vidéo d'un match"
     },
-    "h1": "How to break down game film fast",
-    "intro": "I used to do this in VLC: scrub to a play, write down the timestamp, scrub to the next one. By the end you have a page of timestamps and no good way to show any of it to a player. This is what I do now. It takes about the length of the game plus a few minutes.",
+    "h1": "Comment analyser rapidement la vidéo d'un match",
+    "intro": "Avant, je faisais ça dans VLC : avancer jusqu'à une action, noter le minutage, avancer jusqu'à la suivante. À la fin, on a une page de minutages et aucun bon moyen d'en montrer quoi que ce soit à un joueur. Voici ce que je fais maintenant. Cela prend à peu près la durée du match, plus quelques minutes.",
     "pass1": {
-      "heading": "Pass 1: load the game, set up a project",
-      "body": "Drag the game file in and make a project for it. I keep one project per game or opponent so clips from different nights don't pile up together. MP4 and MOV open straight away. Camera files and old AVIs need an MP4 copy first, and the app makes it for you."
+      "heading": "Passage 1 : charger le match, créer un projet",
+      "body": "Faites glisser le fichier du match et créez un projet pour lui. Je garde un projet par match ou par adversaire, pour que les clips de soirées différentes ne s'empilent pas. Les MP4 et MOV s'ouvrent tout de suite. Les fichiers de caméra et les vieux AVI ont d'abord besoin d'une copie MP4, que l'application fait pour vous."
     },
     "pass2": {
-      "heading": "Pass 2: mark the plays that matter",
-      "body": "Watch the game through and grab the plays you want to keep. For each one you set an in-point and an out-point, then tag it. The shortcuts are there so you can do all of it without taking your hands off the keyboard:",
+      "heading": "Passage 2 : marquer les actions qui comptent",
+      "body": "Regardez le match en entier et attrapez les actions à garder. Pour chacune, vous placez un point d'entrée et un point de sortie, puis vous la classez. Les raccourcis sont là pour tout faire sans lâcher le clavier :",
       "keys": [
         {
-          "key": "Space",
-          "text": "play / pause"
+          "key": "Espace",
+          "text": "lecture / pause"
         },
         {
           "key": "Z",
-          "text": "mark the start of the clip"
+          "text": "marquer le début du clip"
         },
         {
           "key": "M",
-          "text": "mark the end, which opens the clip form"
+          "text": "marquer la fin, ce qui ouvre le formulaire du clip"
         },
         {
-          "key": "Shift + ← →",
-          "text": "step frame by frame to trim the edges"
+          "key": "Maj + ← →",
+          "text": "avancer image par image pour ajuster les bords"
         }
       ],
-      "configurable": "Both mark keys are configurable in Settings.",
-      "tagging": "Tag clips as you cut them. A clip can have more than one tag, so a possession that's both a pick-and-roll and a missed rotation can go under both. Do it while you're watching rather than going back over the game a second time.",
+      "configurable": "Les deux touches de marquage se règlent dans les Réglages.",
+      "tagging": "Classez les clips au moment de les découper. Un clip peut avoir plusieurs catégories : une possession qui est à la fois un pick and roll et une rotation manquée peut aller dans les deux. Faites-le pendant que vous regardez, plutôt que de repasser le match une deuxième fois.",
       "shot": {
-        "alt": "The app with a game paused at 36:20 of 1:25:39 and an In marker on the scrub bar. Below it, between the Mark In (Z) and Mark Out (M) buttons, the readout says Mark In 36:02 and Duration 0:18, with the hint \"Press M where the play ends.\"",
-        "caption": "Z set the start at 36:02. The playhead is 18 seconds on, so pressing M now would end the clip at 36:20."
+        "alt": "L'application avec un match en pause à 36:20 sur 1:25:39 et un repère d'entrée sur la barre de lecture. En dessous, entre les boutons Point d'entrée (Z) et Point de sortie (M), l'affichage indique Point d'entrée 36:02 et Durée 0:18, avec l'indication « Appuyez sur M là où l'action se termine. »",
+        "caption": "Z a placé le début à 36:02. La tête de lecture est 18 secondes plus loin, donc appuyer sur M maintenant terminerait le clip à 36:20."
       }
     },
     "scoreboard": {
-      "heading": "If the stream shows the score, let the app find the baskets",
-      "body": "A lot of club streams burn a score graphic into the corner of the video. The Read the scoreboard button, above the video, scans that graphic twice a second and lists every basket with its quarter, game clock, team, and 2PT or 3PT. You draw a box around each score once, and around the game clock and shot clock if the graphic has them. Then you type the numbers a few frames show, and the app learns that graphic's digits.",
-      "body2": "A 25-minute video takes a minute or two to read. It is still marked experimental, so check the drafts you're unsure of, untick any misreads, and cut the rest in one go. With a shot clock it also tags each basket Transition, Half court, Late clock or Second chance. It won't work on a scoreboard filmed by a moving camera, because the boxes have to stay put.",
+      "heading": "Si le direct affiche le score, laissez l'application trouver les paniers",
+      "body": "Beaucoup de directs de clubs incrustent le score dans un coin de la vidéo. Le bouton Lire le tableau de score, au-dessus de la vidéo, analyse cet affichage deux fois par seconde et liste chaque panier avec son quart-temps, le chrono du match, l'équipe, et 2PT ou 3PT. Vous tracez une fois un cadre autour de chaque score, et autour du chrono du match et des 24 secondes si l'affichage les montre. Ensuite, vous saisissez les chiffres de quelques images, et l'application apprend les chiffres de cet affichage.",
+      "body2": "Une vidéo de 25 minutes se lit en une à deux minutes. La fonction est encore marquée expérimentale : vérifiez les propositions dont vous doutez, décochez les erreurs de lecture, et coupez le reste en une fois. Avec les 24 secondes, elle classe aussi chaque panier en Transition, Attaque placée, Fin de possession ou Deuxième chance. Elle ne marche pas avec un tableau filmé par une caméra qui bouge, parce que les cadres doivent rester fixes.",
       "shot": {
-        "alt": "The Read the scoreboard window at step 4 of 4: SIMECQ 78, Lobos 70, the score in each quarter, points per possession and five scoring runs, then a list of 62 draft clips with when, team, shot and possession, above the buttons Change the boxes and Cut clips (62).",
-        "caption": "The review step, here on made-up readings. Free throws stay out of the drafts unless you tick the box, and the clips land in team, 3PT and possession categories."
+        "alt": "La fenêtre Lire le tableau de score à l'étape 4 sur 4 : SIMECQ 78, Lobos 70, le score de chaque quart-temps, les points par possession et cinq séries, puis une liste de 62 clips proposés avec le moment, l'équipe, le tir et la possession, au-dessus des boutons Modifier les cadres et Couper les clips (62).",
+        "caption": "L'étape de vérification, ici sur des lectures inventées. Les lancers francs restent hors des propositions sauf si vous cochez la case, et les clips arrivent dans des catégories par équipe, 3PT et possession."
       }
     },
     "categories": {
-      "heading": "Set up categories that match how you talk about the game",
-      "body": "Categories nest, so build them out the way you already describe things in practice. This is enough to start:",
+      "heading": "Des catégories qui collent à votre façon de parler du jeu",
+      "body": "Les catégories s'imbriquent : construisez-les comme vous décrivez déjà les choses à l'entraînement. Ceci suffit pour commencer :",
       "examples": [
-        "Offense → Pick & Roll, Transition, Post-ups, ATOs",
-        "Defense → Zone, Switching, Closeouts, Rebounding",
-        "Teaching → Great possessions, Turnovers, Effort plays"
+        "Attaque → Pick and roll, Transition, Jeu au poste, ATO",
+        "Défense → Zone, Changements, Close-outs, Rebonds",
+        "Pédagogie → Belles possessions, Pertes de balle, Actions d'effort"
       ],
-      "body2": "Keep the list short to begin with. Five or six categories you reach for every game will serve you better than a deep tree you stop maintaining by November. You can rename and move things around as the season goes."
+      "body2": "Gardez une liste courte au début. Cinq ou six catégories que vous utilisez à chaque match vous serviront mieux qu'une arborescence profonde que vous n'entretenez plus dès novembre. Vous pouvez renommer et déplacer les catégories au fil de la saison."
     },
     "pass3": {
-      "heading": "Pass 3: export the folders",
-      "body": "When you're done, export. You get one folder per category with the clips inside, named so you can tell them apart. Put them on a shared drive, copy them to a stick for the film room, or pull them into whatever you present with. They're ordinary video files, and nothing uploads anywhere, so you can hand them to a player who's never heard of this app.",
-      "stats": "If you also want the numbers from the same game, the stats are a separate job. {link}, from the same developer, records them live from the bench on a phone or tablet.",
+      "heading": "Passage 3 : exporter les dossiers",
+      "body": "Quand vous avez fini, exportez. Vous obtenez un dossier par catégorie avec les clips dedans, nommés pour qu'on les distingue. Mettez-les sur un disque partagé, copiez-les sur une clé pour la salle vidéo, ou ouvrez-les dans l'outil qui vous sert à présenter. Ce sont des fichiers vidéo ordinaires, et rien n'est envoyé nulle part : vous pouvez les donner à un joueur qui n'a jamais entendu parler de cette application.",
+      "stats": "Si vous voulez aussi les chiffres du même match, les statistiques sont un autre travail. {link}, du même développeur, les relève en direct depuis le banc sur un téléphone ou une tablette.",
       "statsLink": "Basketball Stats App"
     },
     "cta": {
-      "heading": "Try the workflow",
-      "body": "Basketball Video Analyzer is free and open source, on Windows, macOS, and Linux. Your film stays on your computer."
+      "heading": "Essayez la méthode",
+      "body": "Basketball Video Analyzer est gratuit et open source, sous Windows, macOS et Linux. Vos vidéos restent sur votre ordinateur."
     }
   },
   "forCoaches": {
     "meta": {
-      "title": "Film Review for Basketball Coaches",
-      "fullTitle": "Film Review for Basketball Coaches | Basketball Video Analyzer",
-      "description": "Run weekly film review without paying for a platform: clip the teaching moments, group them by theme, and hand players a folder they'll actually watch."
+      "title": "Analyse vidéo pour les entraîneurs de basket",
+      "fullTitle": "Analyse vidéo pour les entraîneurs de basket | Basketball Video Analyzer",
+      "description": "Une séance vidéo par semaine sans payer de plateforme : découpez les moments clés, groupez-les par thème, donnez aux joueurs un dossier qu'ils regardent."
     },
     "schema": {
-      "headline": "Film review for basketball coaches",
-      "description": "A weekly film-review workflow for basketball coaches: clip the teaching moments, group them by theme across games, and share short folders players will watch.",
-      "breadcrumb": "Film review for coaches"
+      "headline": "L'analyse vidéo pour les entraîneurs de basket",
+      "description": "Une méthode d'analyse vidéo hebdomadaire pour entraîneurs de basket : découpez les moments clés, groupez-les par thème sur plusieurs matchs, et partagez de courts dossiers.",
+      "breadcrumb": "L'analyse vidéo pour les entraîneurs"
     },
-    "h1": "Film review that players actually watch",
-    "intro": "A full game is too long for anyone to sit through a second time. Most of film review is cutting it down to the ten or fifteen possessions worth talking about. Here's a weekly rhythm that keeps that to one sitting.",
+    "h1": "Une séance vidéo que les joueurs regardent vraiment",
+    "intro": "Un match entier est trop long pour que quiconque le regarde une deuxième fois. L'essentiel de l'analyse vidéo consiste à le réduire aux dix ou quinze possessions qui méritent d'en parler. Voici un rythme hebdomadaire qui tient en une seule séance.",
     "fresh": {
-      "heading": "Clip while the game is fresh",
-      "body": "Sit down with the tape the day after the game and make one pass through it. Mark the possessions you'll want to bring up, like a good closeout or a rotation you want to fix, and tag each one as you go. You're not building the lesson yet, just collecting the clips you'll use for it."
+      "heading": "Découpez tant que le match est frais",
+      "body": "Asseyez-vous devant la vidéo le lendemain du match et faites un seul passage. Marquez les possessions que vous voudrez évoquer, comme un bon close-out ou une rotation à corriger, et classez chacune au fur et à mesure. Vous ne construisez pas encore la séance, vous rassemblez seulement les clips qui vous serviront."
     },
     "group": {
-      "heading": "Group clips by the lesson",
-      "body": "Categories let you pull from more than one game at a time. A \"transition defense\" folder with clips from your last three games shows a player the recurring problem better than sitting through three game files would. Five examples of the same mistake, back to back, usually makes the point on its own.",
+      "heading": "Groupez les clips par leçon",
+      "body": "Les catégories vous permettent de puiser dans plusieurs matchs à la fois. Un dossier « défense de transition » avec des clips de vos trois derniers matchs montre mieux un problème récurrent à un joueur que trois matchs entiers. Cinq exemples de la même erreur, à la suite, suffisent en général à faire passer le message.",
       "shot": {
-        "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-        "caption": "Each sub-category takes a color from its parent's family: blues and a teal under Defense, purples and pinks under Offense, greens under Rebounding."
+        "alt": "La liste des catégories dans la fenêtre Réglages. Individuelle, Press et Défense de zone en retrait sous Défense, en bleu, puis Attaque en prune avec Contre-attaque, Isolation, Pick and roll et Jeu au poste, puis Rebonds en vert avec Rebond défensif et Rebond offensif.",
+        "caption": "Chaque sous-catégorie prend une couleur dans la famille de sa catégorie parente : des bleus et un sarcelle sous Défense, des violets et des roses sous Attaque, des verts sous Rebonds."
       }
     },
     "share": {
-      "heading": "Hand it to players in a form they'll open",
-      "body": "Export the folders and drop them wherever your team already is, like a shared drive, a group chat, or a stick for the film room. A handful of short, labeled clips is easy to open and quick to watch, which is most of what gets players to look at them at all. The clips are plain video, so there's nothing for them to install and no login to deal with."
+      "heading": "Donnez-les aux joueurs sous une forme qu'ils ouvriront",
+      "body": "Exportez les dossiers et déposez-les là où votre équipe se trouve déjà : un disque partagé, un groupe de discussion, ou une clé pour la salle vidéo. Une poignée de clips courts et bien nommés s'ouvre facilement et se regarde vite, et c'est surtout ce qui pousse les joueurs à les regarder. Les clips sont de simples vidéos : rien à installer, aucun identifiant à gérer."
     },
     "assistants": {
-      "heading": "Split the work with your assistants",
-      "body": "If an assistant scouts the next opponent, or you each take a half of the same game, use Share project in the clip library. It writes one folder with the project, every clip and, if you tick the box, the game videos. Pass it over on a shared drive or a stick, and they open it with Open shared project. When the folder comes back, the app lists what's new, changed or deleted before anything is applied. Where you both edited the same clip, you pick which version to keep."
+      "heading": "Partagez le travail avec vos adjoints",
+      "body": "Si un adjoint fait le scouting du prochain adversaire, ou si chacun prend une mi-temps du même match, utilisez Partager le projet dans la bibliothèque de clips. Cela crée un dossier avec le projet, tous les clips et, si vous cochez la case, les vidéos des matchs. Transmettez-le sur un disque partagé ou une clé, et l'autre l'ouvre avec Ouvrir un projet partagé. Quand le dossier revient, l'application liste ce qui est nouveau, modifié ou supprimé avant d'appliquer quoi que ce soit. Là où vous avez modifié tous les deux le même clip, vous choisissez la version à garder."
     },
     "reels": {
-      "heading": "Keep individual reels for development",
-      "body": "Tag clips by player as well as by theme, and you can give each kid a short reel of just their own possessions, the good reads and the couple of things to clean up. It's the same library viewed a different way, and it's where a lot of the individual development work happens."
+      "heading": "Gardez des montages individuels pour la progression",
+      "body": "Étiquetez les clips par joueur en plus du thème, et vous pouvez donner à chaque jeune un court montage de ses seules possessions, les bonnes lectures et les deux ou trois choses à corriger. C'est la même bibliothèque vue autrement, et c'est là que se fait une bonne part du travail de progression individuelle."
     },
     "cta": {
-      "heading": "Free for any program",
-      "body": "There's no subscription and no per-seat pricing. Put it on the staff laptop and start clipping. Windows, macOS, and Linux."
+      "heading": "Gratuit pour tous les clubs",
+      "body": "Pas d'abonnement ni de prix par utilisateur. Installez-le sur l'ordinateur du staff et commencez à découper. Windows, macOS et Linux."
     }
   },
   "scouting": {
     "meta": {
-      "title": "Scouting Opponents From Game Film",
-      "fullTitle": "Scouting Opponents From Game Film | Basketball Video Analyzer",
-      "description": "Turn an opponent's game tape into a scouting report: clip their sets, tag tendencies, and export a folder your staff and players can study before tip-off."
+      "title": "Scouting de l'adversaire en vidéo",
+      "fullTitle": "Scouting de l'adversaire en vidéo | Basketball Video Analyzer",
+      "description": "Transformez les vidéos d'un adversaire en rapport de scouting : découpez ses systèmes, repérez ses habitudes, exportez un dossier à étudier avant le match."
     },
     "schema": {
-      "headline": "Scouting opponents from game film",
-      "description": "How to build a basketball scouting report from an opponent's game tape: set up categories, clip tendencies across multiple games, and export a scout folder for your staff.",
-      "breadcrumb": "Scouting opponents from film"
+      "headline": "Le scouting de l'adversaire en vidéo",
+      "description": "Comment préparer un rapport de scouting basket à partir des vidéos d'un adversaire : créer les catégories, découper ses habitudes sur plusieurs matchs et exporter un dossier pour le staff.",
+      "breadcrumb": "Faire le scouting d'un adversaire en vidéo"
     },
-    "h1": "Scout an opponent from their own film",
-    "intro": "A scout is easier for a team to take in when you can show it. \"They run a lot of horns\" means more once they've watched five possessions of it. You can put that together straight from an opponent's game tape.",
+    "h1": "Faites le scouting d'un adversaire avec ses propres vidéos",
+    "intro": "Un scouting passe mieux auprès d'une équipe quand on peut le montrer. « Ils jouent beaucoup Horns » parle davantage après avoir vu cinq possessions de ce système. Vous pouvez monter cela directement à partir des vidéos de matchs de l'adversaire.",
     "categories": {
-      "heading": "Set up the categories first",
-      "body": "Before you watch, turn the questions you need answered into categories: their go-to sets, after-timeout plays, out-of-bounds plays, how they break a press, what they do on the last shot of a quarter. Once those exist, watching the tape is mostly dropping each possession into the right one."
+      "heading": "Créez d'abord les catégories",
+      "body": "Avant de regarder, transformez les questions auxquelles vous voulez répondre en catégories : leurs systèmes favoris, les systèmes après temps mort, les remises en jeu, leur façon de sortir d'un press, ce qu'ils font sur le dernier tir d'un quart-temps. Une fois ces catégories créées, regarder la vidéo revient surtout à ranger chaque possession dans la bonne."
     },
     "tendencies": {
-      "heading": "Clip their tendencies",
-      "body": "A lot of what's useful is in the things they repeat. Tag their best scorer's go-to move, which way a particular guard drives, who they go after in switches, when they crash the offensive glass and when they get back. A single clip doesn't show much, but once you've tagged ten possessions of the same tendency you have something concrete to plan around.",
+      "heading": "Découpez leurs habitudes",
+      "body": "Une bonne partie de l'utile se trouve dans ce qu'ils répètent. Étiquetez le move favori de leur meilleur marqueur, le côté vers lequel tel meneur pénètre, qui ils attaquent sur les changements, quand ils vont au rebond offensif et quand ils se replient. Un clip isolé ne montre pas grand-chose, mais avec dix possessions de la même habitude, vous avez quelque chose de concret pour préparer le match.",
       "shot": {
-        "alt": "The clip library beside the video, listing the 10 clips from SIMECQ vs Lobos with each one's category, such as Defense › Press, Offense › Post Up, Transition and Turnovers, plus its length and status.",
-        "caption": "Ten clips from one game, each filed under a category. Clip two more games into the same categories and you'll see which plays are a habit."
+        "alt": "La bibliothèque de clips à côté de la vidéo, avec les 10 clips de SIMECQ vs Lobos et la catégorie de chacun, comme Défense › Press, Attaque › Jeu au poste, Transition et Pertes de balle, plus sa durée et son statut.",
+        "caption": "Dix clips d'un même match, chacun rangé dans une catégorie. Découpez deux autres matchs dans les mêmes catégories et vous verrez quelles actions sont des habitudes."
       }
     },
     "games": {
-      "heading": "Pull from more than one game",
-      "body": "One game can be misleading. A team gets hot, or a set works once and you never see it again. If you can get two or three of their games, clip all of them into the same categories. The tendencies that show up across every game are the ones worth preparing for.",
-      "stats": "Film shows how they play. Numbers show how often. If you keep stats on your games, {link}, from the same developer, tracks box scores and shot charts from the bench, and its shot chart is a quick check on what the clips suggest.",
+      "heading": "Puisez dans plus d'un match",
+      "body": "Un seul match peut tromper. Une équipe est en réussite, ou un système marche une fois et on ne le revoit jamais. Si vous pouvez obtenir deux ou trois de leurs matchs, découpez-les tous dans les mêmes catégories. Les habitudes qui reviennent à chaque match sont celles qu'il faut préparer.",
+      "stats": "La vidéo montre comment ils jouent. Les chiffres montrent à quelle fréquence. Si vous tenez des stats sur vos matchs, {link}, du même développeur, relève les feuilles de stats et les cartes de tirs depuis le banc, et sa carte de tirs permet de vérifier vite ce que suggèrent les clips.",
       "statsLink": "Basketball Stats App"
     },
     "export": {
-      "heading": "Export a scout folder for the staff",
-      "body": "Export the categories as folders and you have a scouting package you can share: \"Horns\", \"Their press\", \"ATOs\", ready to walk through with the staff or show players the day before. It pairs with a written report, since the clips back up what you wrote. Everything stays on your machine, so you're not uploading an opponent's film anywhere."
+      "heading": "Exportez un dossier de scouting pour le staff",
+      "body": "Exportez les catégories en dossiers et vous avez un dossier de scouting à partager : « Horns », « Leur press », « ATO », prêt à passer en revue avec le staff ou à montrer aux joueurs la veille. Il complète un rapport écrit, puisque les clips appuient ce que vous avez écrit. Tout reste sur votre machine : vous n'envoyez nulle part les vidéos d'un adversaire."
     },
     "cta": {
-      "heading": "Build your next scout",
-      "body": "Free and open source, on Windows, macOS, and Linux. No account, and no limit on how much you clip."
+      "heading": "Préparez votre prochain scouting",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux. Pas de compte, et aucune limite sur ce que vous découpez."
     }
   },
   "shotChart": {
     "meta": {
-      "title": "Shot Charts From Game Film",
-      "fullTitle": "How to Make a Basketball Shot Chart From Game Film | Free",
-      "description": "Make a shot chart from your own game video: mark each shot's spot on a half court as you clip it, then filter the chart by player, quarter or play type. Free."
+      "title": "Cartes de tirs à partir de la vidéo du match",
+      "fullTitle": "Faire une carte de tirs basket à partir de la vidéo | Gratuit",
+      "description": "Créez une carte de tirs à partir de vos vidéos : placez chaque tir sur un demi-terrain en le découpant, puis filtrez par joueur, quart-temps ou action."
     },
     "schema": {
-      "breadcrumb": "Shot charts from game film"
+      "breadcrumb": "Cartes de tirs à partir de la vidéo"
     },
-    "h1": "Shot charts from game film",
-    "intro": "A shot chart answers questions a box score can't. Where does their best scorer shoot from when the game is close? Does your team stop attacking the paint in the fourth quarter? If you already cut your game film into clips, the chart is a few extra clicks per shot.",
+    "h1": "Des cartes de tirs à partir de la vidéo du match",
+    "intro": "Une carte de tirs répond à des questions qu'une feuille de stats ne peut pas traiter. D'où tire leur meilleur marqueur quand le match est serré ? Votre équipe arrête-t-elle d'attaquer la raquette au quatrième quart-temps ? Si vous découpez déjà vos vidéos de match en clips, la carte ne demande que quelques clics de plus par tir.",
     "mark": {
-      "heading": "Mark the spot as you clip",
-      "body": "In Basketball Video Analyzer you mark the start and end of a play with Z and M, then save it with its categories and players. The same form has an optional shot location: a half court where you click the spot the shot came from. Doing it while the play is still on screen is the quick way. Going back through a game later to place shots takes much longer.",
-      "body2": "Tag the shots the way you want to read them later. A category for the play type (pick and roll, post up, transition) and the shooter as the player is enough for most scouting questions."
+      "heading": "Marquez l'emplacement en découpant",
+      "body": "Dans Basketball Video Analyzer, vous marquez le début et la fin d'une action avec Z et M, puis vous l'enregistrez avec ses catégories et ses joueurs. Le même formulaire propose un emplacement sur le terrain facultatif : un demi-terrain où vous cliquez à l'endroit d'où le tir est parti. Le faire pendant que l'action est encore à l'écran va vite. Repasser un match plus tard pour placer les tirs prend beaucoup plus de temps.",
+      "body2": "Classez les tirs comme vous voudrez les lire ensuite. Une catégorie pour le type d'action (pick and roll, jeu au poste, transition) et le tireur comme joueur suffisent pour la plupart des questions de scouting."
     },
     "read": {
-      "heading": "Read the chart",
-      "body": "Open Stats and switch to the Court map tab. That is the shot chart. Every clip with a location is a dot on the court, coloured by its first category, and hovering a dot shows the clip's title. Three filters narrow it down: player, quarter and category. One player in the fourth quarter, or only the pick and roll, is one change in a dropdown. Clips without a location are counted under the chart, so you know what it leaves out.",
-      "body2": "Click a dot and its clip plays right there in Stats, on a loop. You can slow it to half speed, step to the previous or next clip in the same category, or open it in the main video to see what happened around it."
+      "heading": "Lisez la carte",
+      "body": "Ouvrez Stats et passez à l'onglet Carte du terrain. C'est la carte de tirs. Chaque clip avec un emplacement est un point sur le terrain, coloré selon sa première catégorie, et le survol d'un point affiche le titre du clip. Trois filtres affinent l'affichage : joueur, quart-temps et catégorie. Un seul joueur au quatrième quart-temps, ou seulement le pick and roll, c'est un seul changement dans une liste déroulante. Les clips sans emplacement sont comptés sous la carte, pour savoir ce qu'elle laisse de côté.",
+      "body2": "Cliquez sur un point et son clip se lance directement dans Stats, en boucle. Vous pouvez le ralentir à mi-vitesse, passer au clip précédent ou suivant de la même catégorie, ou l'ouvrir dans la vidéo principale pour voir ce qui s'est passé autour."
     },
     "games": {
-      "heading": "Across more than one game",
-      "body": "A chart from one game is a handful of dots. For an opponent, chart two or three of their games with the same categories, and there are enough shots to see where they like to shoot from. The {link} covers setting up categories you can reuse from game to game.",
-      "scoutingLink": "scouting guide"
+      "heading": "Sur plus d'un match",
+      "body": "La carte d'un seul match, c'est une poignée de points. Pour un adversaire, faites la carte de deux ou trois de ses matchs avec les mêmes catégories, et vous aurez assez de tirs pour voir d'où il aime tirer. Le {link} explique comment créer des catégories réutilisables d'un match à l'autre.",
+      "scoutingLink": "guide du scouting"
     },
     "faq": [
       {
-        "q": "How do I make a shot chart from game video?",
-        "a": "In Basketball Video Analyzer, cut each shot as a clip and click where it came from on the half court in the clip form. The Court map tab in Stats then draws every located clip as a dot, coloured by category."
+        "q": "Comment faire une carte de tirs à partir de la vidéo d'un match ?",
+        "a": "Dans Basketball Video Analyzer, découpez chaque tir en clip et cliquez sur son point de départ sur le demi-terrain du formulaire du clip. L'onglet Carte du terrain de Stats dessine ensuite chaque clip placé comme un point, coloré selon la catégorie."
       },
       {
-        "q": "Can I filter a shot chart by player or quarter?",
-        "a": "Yes. The shot chart has player, quarter and category filters."
+        "q": "Puis-je filtrer une carte de tirs par joueur ou par quart-temps ?",
+        "a": "Oui. La carte de tirs a des filtres par joueur, quart-temps et catégorie."
       },
       {
-        "q": "Can I watch the clip behind a dot?",
-        "a": "Yes. Click a dot on the court map and that clip plays in the Stats window, on a loop. Prev and next step through the other clips in its category, and Open in main video jumps the film to it."
+        "q": "Puis-je regarder le clip derrière un point ?",
+        "a": "Oui. Cliquez sur un point de la carte du terrain et ce clip se lance dans la fenêtre Stats, en boucle. Précédent et Suivant parcourent les autres clips de sa catégorie, et Ouvrir dans la vidéo principale y amène la vidéo."
       },
       {
-        "q": "Is it free?",
-        "a": "Yes. Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux without uploading your film."
+        "q": "Est-ce gratuit ?",
+        "a": "Oui. Basketball Video Analyzer est gratuit et open source, et tourne sous Windows, macOS et Linux sans envoyer vos vidéos."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux. Your film stays on your computer."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux. Vos vidéos restent sur votre ordinateur."
     }
   },
   "freeAlternative": {
     "meta": {
-      "title": "Free Basketball Video Breakdown Software",
-      "fullTitle": "Free Basketball Video Breakdown Software | An Honest Hudl Alternative",
-      "description": "Free, open-source basketball video breakdown software. Cut, tag, and export clips from your own game film. An honest comparison with Hudl, Premiere, and VLC."
+      "title": "Logiciel gratuit d'analyse vidéo de basket",
+      "fullTitle": "Logiciel gratuit d'analyse vidéo de basket | Une alternative honnête à Hudl",
+      "description": "Logiciel gratuit et open source d'analyse vidéo de basket. Découpez, classez et exportez vos clips. Comparaison honnête avec Hudl, Premiere et VLC."
     },
     "schema": {
-      "breadcrumb": "Basketball video breakdown software"
+      "breadcrumb": "Logiciel d'analyse vidéo de basket"
     },
-    "heading": "Free basketball video breakdown software",
-    "intro": "This isn't a Hudl replacement, and I won't pretend it is. Hudl is a whole platform. But plenty of coaches pay for that platform and only ever use it to cut clips out of their own film and share them. If that's most of what you do, this covers it for free.",
+    "heading": "Logiciel gratuit d'analyse vidéo de basket",
+    "intro": "Ce n'est pas un remplaçant de Hudl, et je ne vais pas prétendre le contraire. Hudl est une plateforme complète. Mais beaucoup d'entraîneurs paient cette plateforme et ne s'en servent que pour découper des clips dans leurs propres vidéos et les partager. Si c'est l'essentiel de ce que vous faites, cet outil le fait gratuitement.",
     "notHudl": {
-      "heading": "What Hudl does that this doesn't",
-      "body": "It's worth being clear about what you'd be giving up. Hudl hosts your video in the cloud, captures live games, syncs box-score stats to the film, runs a sharing platform with player accounts and messaging, and supports a whole athletic department. Those are real features. If you need them, pay for them. This tool doesn't try to do any of it."
+      "heading": "Ce que Hudl fait et que cet outil ne fait pas",
+      "body": "Mieux vaut être clair sur ce à quoi vous renonceriez. Hudl héberge vos vidéos dans le cloud, filme les matchs en direct, synchronise les statistiques avec la vidéo, propose une plateforme de partage avec comptes joueurs et messagerie, et gère tout un service sportif. Ce sont de vraies fonctions. Si vous en avez besoin, payez-les. Cet outil n'essaie d'en faire aucune."
     },
     "does": {
-      "heading": "What this does",
-      "body": "It does the breakdown loop and not much else. You load your own game file, mark clips with keyboard shortcuts, tag them into categories, and export the folders. It runs on your computer, the film never leaves it, there's no account, and it's free and open source."
+      "heading": "Ce que fait cet outil",
+      "body": "Il fait la boucle d'analyse, et pas grand-chose d'autre. Vous chargez votre propre fichier de match, marquez les clips avec des raccourcis clavier, les classez en catégories et exportez les dossiers. Il tourne sur votre ordinateur, la vidéo n'en sort jamais, il n'y a pas de compte, et il est gratuit et open source."
     },
     "shot": {
-      "alt": "The Select Project window listing three recent projects, each with its mp4 filename, a note the coach typed, and the dates it was created and last opened.",
-      "caption": "Three projects, three mp4s, all on one laptop. Uninstall the app and the video files are still where you put them."
+      "alt": "La fenêtre Sélectionner un projet avec trois projets récents, chacun avec le nom de son fichier mp4, une note saisie par l'entraîneur, et ses dates de création et de dernière ouverture.",
+      "caption": "Trois projets, trois mp4, tous sur un seul ordinateur. Désinstallez l'application et les fichiers vidéo restent là où vous les avez mis."
     },
     "compare": {
       "head": [
-        "This tool",
+        "Cet outil",
         "Hudl",
         "Premiere / VLC"
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "Paid subscription",
-          "Paid / free"
+          "Prix",
+          "Gratuit",
+          "Abonnement payant",
+          "Payant / gratuit"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Découper et classer les clips par catégorie",
+          "Oui",
+          "Oui",
+          "À la main"
         ],
         [
-          "Export organized folders",
-          "Yes",
-          "Yes",
-          "Manual"
+          "Exporter des dossiers organisés",
+          "Oui",
+          "Oui",
+          "À la main"
         ],
         [
-          "Cloud hosting & sharing platform",
-          "No",
-          "Yes",
-          "No"
+          "Hébergement cloud et plateforme de partage",
+          "Non",
+          "Oui",
+          "Non"
         ],
         [
-          "Live capture & synced stats",
-          "No",
-          "Yes",
-          "No"
+          "Captation en direct et stats synchronisées",
+          "Non",
+          "Oui",
+          "Non"
         ],
         [
-          "Works offline, film stays local",
-          "Yes",
-          "No",
-          "Yes"
+          "Marche hors ligne, la vidéo reste en local",
+          "Oui",
+          "Non",
+          "Oui"
         ]
       ]
     },
     "byHand": {
-      "heading": "Compared to doing it by hand",
-      "body": "Most coaches who'd use this aren't choosing between it and Premiere. They're choosing between it and doing the whole thing by hand in VLC, scrubbing to each play and renaming files. You can break a game down that way. You just lose the tagging and the category export, and most of your time goes to managing files. That's the part this is meant to take off your plate."
+      "heading": "Par rapport au travail à la main",
+      "body": "La plupart des entraîneurs qui utiliseraient cet outil ne choisissent pas entre lui et Premiere. Ils choisissent entre lui et tout faire à la main dans VLC, en avançant jusqu'à chaque action et en renommant des fichiers. On peut analyser un match comme ça. On perd juste le classement et l'export par catégorie, et la plupart du temps passe à gérer des fichiers. C'est cette partie que cet outil doit vous enlever."
     },
     "freeOptions": {
-      "heading": "The free options side by side",
-      "body": "If the budget is zero, these are the real choices. Kinovea is the best free tool for studying one movement closely, and LongoMatch's free plan is enough to try their tagging on a single game. For breaking down whole games week after week, this is the one built for it.",
+      "heading": "Les options gratuites côte à côte",
+      "body": "Si le budget est nul, voici les vrais choix. Kinovea est le meilleur outil gratuit pour étudier un mouvement de près, et l'offre gratuite de LongoMatch suffit pour essayer leur étiquetage sur un seul match. Pour analyser des matchs entiers semaine après semaine, c'est cet outil-ci qui est fait pour ça.",
       "head": [
-        "Tool",
-        "Cost",
-        "Runs on",
-        "Best at"
+        "Outil",
+        "Coût",
+        "Tourne sous",
+        "Point fort"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free, no limits",
-          "Windows, macOS (Apple Silicon and Intel), Linux",
-          "Cutting and tagging game film"
+          "Gratuit, sans limites",
+          "Windows, macOS (Apple Silicon et Intel), Linux",
+          "Découper et classer les vidéos de match"
         ],
         [
           "Kinovea",
-          "Free, no limits",
+          "Gratuit, sans limites",
           "Windows",
-          "Slow motion, side-by-side, measuring technique"
+          "Ralenti, comparaison côte à côte, mesure de la technique"
         ],
         [
           "LongoMatch Basic",
-          "Free: 1 project, 50 events per project",
+          "Gratuit : 1 projet, 50 événements par projet",
           "Windows, macOS",
-          "Tagging with a button dashboard; paid plans from €50 a year"
+          "Étiquetage avec un tableau de boutons ; offres payantes à partir de 50 € par an"
         ],
         [
-          "VLC by hand",
-          "Free",
-          "Everywhere",
-          "Watching and trimming, no tagging"
+          "VLC à la main",
+          "Gratuit",
+          "Partout",
+          "Regarder et couper, sans étiquetage"
         ]
       ],
-      "checked": "Checked on kinovea.org and longomatch.com on 16 November 2026."
+      "checked": "Vérifié sur kinovea.org et longomatch.com le 16 novembre 2026."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source, with no subscription, no per-seat pricing, and no paid tier. You download it and use it."
+        "q": "Basketball Video Analyzer est-il vraiment gratuit ?",
+        "a": "Oui. Il est gratuit et open source, sans abonnement, sans prix par utilisateur et sans offre payante. Vous le téléchargez et vous l'utilisez."
       },
       {
-        "q": "Does it replace Hudl?",
-        "a": "No. Hudl is a full platform with cloud hosting, live capture, synced stats, and team management. This tool only does the film-breakdown loop: cut, tag, and export clips from your own game file. If that's all you use Hudl for, it can replace that part for free."
+        "q": "Remplace-t-il Hudl ?",
+        "a": "Non. Hudl est une plateforme complète avec hébergement cloud, captation en direct, stats synchronisées et gestion d'équipe. Cet outil ne fait que la boucle d'analyse vidéo : découper, classer et exporter les clips de votre propre fichier de match. Si c'est tout ce que vous faites avec Hudl, il peut remplacer cette partie gratuitement."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. It runs on your computer and your video files never leave it. There's no account and no cloud."
+        "q": "Mes vidéos de match sont-elles envoyées quelque part ?",
+        "a": "Non. Il tourne sur votre ordinateur et vos fichiers vidéo n'en sortent jamais. Pas de compte, pas de cloud."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux. Téléchargez-le pour voir s'il couvre vos besoins."
     }
   },
   "hudlAlternatives": {
     "meta": {
-      "title": "Hudl Alternatives for Basketball",
-      "fullTitle": "Hudl Alternatives for Basketball Coaches | Free and Paid Options",
-      "description": "An honest roundup of Hudl alternatives for basketball film breakdown, from free open-source tools to paid analysis suites, and who each one actually fits."
+      "title": "Alternatives à Hudl pour le basket",
+      "fullTitle": "Alternatives à Hudl pour entraîneurs de basket | Gratuites et payantes",
+      "description": "Un tour d'horizon honnête des alternatives à Hudl pour l'analyse vidéo au basket, des outils gratuits aux suites payantes, et à qui chacune convient."
     },
     "schema": {
-      "breadcrumb": "Hudl alternatives"
+      "breadcrumb": "Alternatives à Hudl"
     },
-    "heading": "Hudl alternatives for basketball",
-    "intro": "Hudl is a full platform, and for a lot of programs it's the right answer. But plenty of coaches pay for it and only ever use it to cut and share clips from their own film. If that's you, or the budget isn't there, here are the tools worth knowing about, and who each one fits.",
+    "heading": "Les alternatives à Hudl pour le basket",
+    "intro": "Hudl est une plateforme complète, et pour beaucoup de clubs c'est la bonne réponse. Mais bien des entraîneurs la paient et ne s'en servent que pour découper et partager des clips de leurs propres vidéos. Si c'est votre cas, ou si le budget n'y est pas, voici les outils à connaître, et à qui chacun convient.",
     "bva": {
       "heading": "Basketball Video Analyzer",
-      "body": "Full disclosure first: this is the tool this site is built around, so take the pitch with that in mind. It's free and open source, runs on Windows, macOS, and Linux, and does the film-breakdown loop: load your game file, mark clips with keyboard shortcuts, tag them by category and player, draw on the film, and export organized folders. It also charts shots and shows basic stats. The film never leaves your computer. What it doesn't do is host video in the cloud, capture live games, or run a team-sharing platform. For more on where it stands against Hudl specifically, see the {link} write-up.",
-      "link": "free alternative to Hudl"
+      "body": "Transparence d'abord : c'est l'outil autour duquel ce site est construit, gardez-le en tête en lisant ce qui suit. Il est gratuit et open source, tourne sous Windows, macOS et Linux, et fait la boucle d'analyse vidéo : charger votre fichier de match, marquer les clips avec des raccourcis clavier, les classer par catégorie et par joueur, dessiner sur la vidéo et exporter des dossiers organisés. Il fait aussi des cartes de tirs et affiche des stats de base. La vidéo ne quitte jamais votre ordinateur. Il n'héberge pas de vidéo dans le cloud, ne filme pas les matchs en direct et ne propose pas de plateforme de partage d'équipe. Pour la comparaison avec Hudl en particulier, voyez l'article {link}.",
+      "link": "alternative gratuite à Hudl"
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips export as ordinary video files in ordinary folders, one folder per category."
+      "alt": "La bibliothèque de clips à côté de la vidéo en vue tableau, avec dix clips et la catégorie, la durée et le statut Garder, À revoir ou Écarter de chacun, sous Exporter les clips, Ouvrir le dossier des clips et Partager le projet.",
+      "caption": "Les clips s'exportent en fichiers vidéo ordinaires dans des dossiers ordinaires, un dossier par catégorie."
     },
     "kinovea": {
       "heading": "Kinovea",
-      "body": "Free and open source, Windows only. Kinovea is a general sports video tool built for motion study: frame-by-frame review, drawing, angle and distance measurement. It has no basketball-specific tagging or clip organization, so it fits technique and biomechanics work more than possession-by-possession breakdown."
+      "body": "Gratuit et open source, Windows uniquement. Kinovea est un outil vidéo sportif généraliste conçu pour l'étude du mouvement : lecture image par image, dessin, mesure d'angles et de distances. Il n'a ni étiquetage propre au basket ni organisation des clips : il convient mieux au travail technique et biomécanique qu'à l'analyse possession par possession."
     },
     "longomatch": {
       "heading": "LongoMatch",
-      "body": "A general sports-tagging tool with open-source roots. It uses a customizable button dashboard for coding events during or after a game, which works for basketball. The free Basic plan allows one project with 50 events, and paid plans start at €50 a year (checked on longomatch.com, 16 November 2026). It runs on Windows and macOS."
+      "body": "Un outil d'étiquetage multisport aux racines open source. Il utilise un tableau de boutons personnalisable pour coder les événements pendant ou après un match, ce qui marche pour le basket. L'offre gratuite Basic permet un projet de 50 événements, et les offres payantes commencent à 50 € par an (vérifié sur longomatch.com le 16 novembre 2026). Il tourne sous Windows et macOS."
     },
     "nacsport": {
       "heading": "Nacsport",
-      "body": "A paid, professional performance-analysis suite used across many sports. It's deep and well-regarded, with tiered plans aimed at serious analysts. If you're doing analysis as a real part of the job and want a mature paid tool short of Hudl's full platform, it's a common pick. Pricing is tiered; check their site for current numbers."
+      "body": "Une suite professionnelle et payante d'analyse de la performance, utilisée dans de nombreux sports. Elle est riche et réputée, avec des offres par paliers destinées aux analystes confirmés. Si l'analyse fait vraiment partie de votre travail et que vous voulez un outil payant mûr sans aller jusqu'à la plateforme complète de Hudl, c'est un choix courant. Les prix sont par paliers ; consultez leur site pour les tarifs actuels."
     },
     "vlc": {
-      "heading": "Doing it by hand in VLC",
-      "body": "Free, and the baseline most coaches actually compare against. You can scrub through a game in VLC, note timestamps, and trim clips by hand. It works. You just lose the tagging, the category export, and most of an evening to managing files. That file-shuffling is the part a dedicated tool takes off your plate."
+      "heading": "Tout faire à la main dans VLC",
+      "body": "Gratuit, et c'est la référence à laquelle la plupart des entraîneurs comparent vraiment. Dans VLC, vous pouvez parcourir un match, noter des minutages et couper des clips à la main. Ça marche. Vous perdez juste l'étiquetage, l'export par catégorie, et une bonne partie de la soirée à gérer des fichiers. C'est ce va-et-vient de fichiers qu'un outil dédié vous enlève."
     },
     "table": {
       "head": [
-        "Tool",
-        "Price",
-        "Basketball tagging",
-        "Platform"
+        "Outil",
+        "Prix",
+        "Étiquetage basket",
+        "Plateforme"
       ],
       "rows": [
         [
           "Basketball Video Analyzer",
-          "Free",
-          "Yes",
+          "Gratuit",
+          "Oui",
           "Win, macOS, Linux"
         ],
         [
           "Kinovea",
-          "Free",
-          "No (motion study)",
+          "Gratuit",
+          "Non (étude du mouvement)",
           "Windows"
         ],
         [
           "LongoMatch",
-          "Free Basic plan; paid from €50/yr",
-          "Yes (generic)",
+          "Offre Basic gratuite ; payant à partir de 50 €/an",
+          "Oui (générique)",
           "Windows, macOS"
         ],
         [
           "Nacsport",
-          "Paid, tiered",
-          "Yes (generic)",
+          "Payant, par paliers",
+          "Oui (générique)",
           "Windows"
         ],
         [
-          "VLC (by hand)",
-          "Free",
-          "No",
+          "VLC (à la main)",
+          "Gratuit",
+          "Non",
           "Win, macOS, Linux"
         ]
       ],
-      "note": "Kinovea and LongoMatch details checked on their own sites on 16 November 2026; Nacsport in July 2026. Pricing and platform support for the paid tools change, so confirm the current state on each tool's own site before you commit."
+      "note": "Détails de Kinovea et LongoMatch vérifiés sur leurs propres sites le 16 novembre 2026 ; Nacsport en juillet 2026. Les prix et les plateformes des outils payants changent : vérifiez l'état actuel sur le site de chaque outil avant de vous engager."
     },
     "cost": {
-      "heading": "What Hudl costs for basketball",
-      "body": "Hudl publishes its prices for US club basketball, per team, per year: Bronze is $400, Silver $1,000 and Gold $1,600. The plans differ mostly in video storage (50, 100 and 200 hours), and Hudl Assist, where Hudl tags the games for you, is an add-on on all three. A whole-club package has no listed price. High school programs buy per program rather than per team, from $1,500 a year for Silver+ to $4,000 for Platinum+, and that covers every sport.",
-      "source": "Prices in USD from Hudl's {club} and {highSchool} pages, checked 16 November 2026. Prices for clubs outside the US are not listed there.",
-      "clubLink": "club basketball pricing",
-      "highSchoolLink": "high school pricing"
+      "heading": "Combien coûte Hudl pour le basket",
+      "body": "Hudl publie ses prix pour le basket en club aux États-Unis, par équipe et par an : Bronze coûte 400 $, Silver 1 000 $ et Gold 1 600 $. Les offres se distinguent surtout par le stockage vidéo (50, 100 et 200 heures), et Hudl Assist, où Hudl étiquette les matchs pour vous, est une option sur les trois. Une offre pour tout un club n'a pas de prix affiché. Les lycées achètent par programme plutôt que par équipe, de 1 500 $ par an pour Silver+ à 4 000 $ pour Platinum+, et cela couvre tous les sports.",
+      "source": "Prix en USD tirés des pages {club} et {highSchool} de Hudl, vérifiés le 16 novembre 2026. Les prix pour les clubs hors des États-Unis n'y figurent pas.",
+      "clubLink": "tarifs basket en club",
+      "highSchoolLink": "tarifs lycées"
     },
     "stillHudl": {
-      "heading": "When Hudl is still the answer",
-      "body": "None of these replace Hudl if what you need is the platform: cloud hosting so your whole team can watch from anywhere, live capture, synced stats, recruiting exposure, and league-wide film exchange. Programs that rely on those should pay for Hudl. The tools above are for coaches whose real need is cutting, tagging, and sharing clips from their own film."
+      "heading": "Quand Hudl reste la bonne réponse",
+      "body": "Aucun de ces outils ne remplace Hudl si ce qu'il vous faut, c'est la plateforme : hébergement cloud pour que toute l'équipe regarde de n'importe où, captation en direct, stats synchronisées, visibilité pour le recrutement et échange de vidéos à l'échelle d'une ligue. Les clubs qui en dépendent devraient payer Hudl. Les outils ci-dessus s'adressent aux entraîneurs dont le vrai besoin est de découper, classer et partager des clips de leurs propres vidéos."
     },
     "faq": [
       {
-        "q": "Is there a free alternative to Hudl for basketball?",
-        "a": "Yes. Basketball Video Analyzer is free and open source and does the film-breakdown loop: cut, tag, draw on, and export clips from your own game film. Kinovea and VLC are also free, though neither does basketball-specific tagging."
+        "q": "Existe-t-il une alternative gratuite à Hudl pour le basket ?",
+        "a": "Oui. Basketball Video Analyzer est gratuit et open source et fait la boucle d'analyse vidéo : découper, classer, dessiner sur les clips et les exporter à partir de vos propres vidéos de match. Kinovea et VLC sont aussi gratuits, mais aucun ne propose d'étiquetage propre au basket."
       },
       {
-        "q": "How much does Hudl cost for basketball?",
-        "a": "For US club basketball, Hudl lists Bronze at $400, Silver at $1,000 and Gold at $1,600, per team, per year (checked on hudl.com on 16 November 2026). High school programs pay per program, from $1,500 to $4,000 a year. Basketball Video Analyzer is free."
+        "q": "Combien coûte Hudl pour le basket ?",
+        "a": "Pour le basket en club aux États-Unis, Hudl affiche Bronze à 400 $, Silver à 1 000 $ et Gold à 1 600 $, par équipe et par an (vérifié sur hudl.com le 16 novembre 2026). Les lycées paient par programme, de 1 500 $ à 4 000 $ par an. Basketball Video Analyzer est gratuit."
       },
       {
-        "q": "Can these tools replace Hudl completely?",
-        "a": "Not the whole platform. Hudl adds cloud hosting, live capture, synced stats, recruiting, and league film exchange. The alternatives here replace the part where you cut, tag, and share clips from your own film, which for many coaches is all they use Hudl for."
+        "q": "Ces outils peuvent-ils remplacer complètement Hudl ?",
+        "a": "Pas toute la plateforme. Hudl ajoute l'hébergement cloud, la captation en direct, les stats synchronisées, le recrutement et l'échange de vidéos entre clubs d'une ligue. Les alternatives présentées ici remplacent la partie où vous découpez, classez et partagez des clips de vos propres vidéos, et pour beaucoup d'entraîneurs, c'est tout ce qu'ils font avec Hudl."
       },
       {
-        "q": "What's the best free option for basketball film breakdown?",
-        "a": "For basketball-specific cutting and tagging, Basketball Video Analyzer. For general motion study, Kinovea. For doing it by hand with no install, VLC."
+        "q": "Quelle est la meilleure option gratuite pour l'analyse vidéo au basket ?",
+        "a": "Pour découper et classer spécifiquement du basket, Basketball Video Analyzer. Pour l'étude du mouvement en général, Kinovea. Pour tout faire à la main sans rien installer, VLC."
       }
     ],
     "cta": {
-      "heading": "Try the free one",
-      "body": "Free and open source, on Windows, macOS, and Linux. A quick download to see if it covers your breakdown workflow."
+      "heading": "Essayez l'outil gratuit",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux. Un téléchargement rapide pour voir s'il couvre votre méthode d'analyse."
     }
   },
   "vsInboundStudio": {
     "meta": {
       "title": "Basketball Video Analyzer vs Inbound Studio",
-      "fullTitle": "Basketball Video Analyzer vs Inbound Studio | Free vs Paid Film Breakdown",
-      "description": "Basketball Video Analyzer, a free open-source desktop tool, compared with Inbound Studio, a paid analysis app: what the subscription buys and who each fits."
+      "fullTitle": "Basketball Video Analyzer vs Inbound Studio | Analyse vidéo gratuite ou payante",
+      "description": "Basketball Video Analyzer, outil gratuit et open source, face à Inbound Studio, appli d'analyse payante : ce que l'abonnement apporte et pour qui."
     },
     "schema": {
       "breadcrumb": "vs Inbound Studio"
     },
     "heading": "Basketball Video Analyzer vs Inbound Studio",
-    "intro": "These two tools are more alike than most comparisons on this site. Both run on your own computer, both keep your film local, and both are built for cutting and tagging basketball game footage. Inbound Studio is a paid product; this one is free and open source. So the honest question is what the subscription buys you, and whether you need it.",
+    "intro": "Ces deux outils se ressemblent plus que la plupart des comparaisons de ce site. Tous deux tournent sur votre ordinateur, gardent vos vidéos en local et sont faits pour découper et classer des vidéos de matchs de basket. Inbound Studio est un produit payant ; celui-ci est gratuit et open source. La vraie question est donc ce que l'abonnement vous apporte, et si vous en avez besoin.",
     "inbound": {
-      "heading": "What Inbound Studio is",
-      "body": "Inbound Studio is professional-grade basketball analysis software for Mac and Windows, starting at €14.99/month. It runs on your laptop with a local offline database, and its pitch is putting elite scouting tools within reach of ordinary clubs. The workflow centers on a customizable tagging button panel, multiple games per project, and fast clip cutting. For clubs and academies it adds an admin panel, multi-device support, and team license packs. If you run a program and need several coaches tagging across devices under one license, that management layer is a real thing you'd be paying for, and it's worth the money."
+      "heading": "Ce qu'est Inbound Studio",
+      "body": "Inbound Studio est un logiciel d'analyse de basket de niveau professionnel pour Mac et Windows, à partir de 14,99 €/mois. Il tourne sur votre ordinateur avec une base de données locale hors ligne, et sa promesse est de mettre des outils de scouting d'élite à la portée des clubs ordinaires. Le travail s'organise autour d'un panneau de boutons d'étiquetage personnalisable, de plusieurs matchs par projet et d'une découpe rapide des clips. Pour les clubs et les centres de formation, il ajoute un panneau d'administration, la prise en charge de plusieurs appareils et des packs de licences d'équipe. Si vous dirigez un club et avez besoin que plusieurs entraîneurs étiquettent sur différents appareils sous une seule licence, cette couche de gestion est une vraie fonction que vous paieriez, et elle vaut son prix."
     },
     "thisTool": {
-      "heading": "What this tool is",
-      "body": "Basketball Video Analyzer does the same core loop for free: load your game file, mark clips with keyboard shortcuts, tag them into categories and by player, and export organized folders. On top of that it draws on the film (arrows, shapes, and text you can burn into exported clips), plays clips back fullscreen in a present mode, charts shots on a court, shows a stats dashboard, and ships in 11 languages. It runs on Windows, macOS, and Linux, the film never leaves your machine, and the source is public under the AGPL."
+      "heading": "Ce qu'est cet outil",
+      "body": "Basketball Video Analyzer fait gratuitement la même boucle de base : charger votre fichier de match, marquer les clips avec des raccourcis clavier, les classer par catégorie et par joueur, et exporter des dossiers organisés. En plus, il dessine sur la vidéo (flèches, formes et texte que vous pouvez incruster dans les clips exportés), projette les clips en plein écran en mode présentation, place les tirs sur un terrain, affiche un tableau de bord de stats, et existe en 11 langues. Il tourne sous Windows, macOS et Linux, la vidéo ne quitte jamais votre machine, et le code source est public sous licence AGPL."
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "You can hide both panels and cut in just this. The 14.99 a month buys the admin panel and the multi-device licenses, not this screen."
+      "alt": "L'application avec le panneau latéral et le panneau du bas masqués, ne laissant que la vidéo, la barre de lecture avec un repère d'entrée, la ligne de lecture indiquant 36:20 sur 1:25:39, et la ligne de marquage indiquant Point d'entrée 36:02 et Durée 0:18 entre les boutons Point d'entrée (Z) et Point de sortie (M).",
+      "caption": "Vous pouvez masquer les deux panneaux et découper avec seulement ceci. Les 14,99 par mois paient le panneau d'administration et les licences multi-appareils, pas cet écran."
     },
     "table": {
       "head": [
@@ -820,415 +820,415 @@
       ],
       "rows": [
         [
-          "Price",
-          "Free",
-          "From €14.99/month"
+          "Prix",
+          "Gratuit",
+          "À partir de 14,99 €/mois"
         ],
         [
-          "Cut & tag clips by category",
-          "Yes",
-          "Yes"
+          "Découper et classer les clips par catégorie",
+          "Oui",
+          "Oui"
         ],
         [
-          "Runs on your computer, film stays local",
-          "Yes",
-          "Yes"
+          "Tourne sur votre ordinateur, la vidéo reste en local",
+          "Oui",
+          "Oui"
         ],
         [
-          "Platforms",
+          "Plateformes",
           "Windows, macOS, Linux",
           "Windows, macOS"
         ],
         [
-          "Drawing on film (telestration)",
-          "Yes",
-          "Check their feature list"
+          "Dessin sur la vidéo (télestration)",
+          "Oui",
+          "Voir leur liste de fonctions"
         ],
         [
-          "Shot chart & stats",
-          "Yes",
-          "Check their feature list"
+          "Carte de tirs et stats",
+          "Oui",
+          "Voir leur liste de fonctions"
         ],
         [
-          "Club admin panel & multi-device",
-          "No",
-          "Yes"
+          "Panneau d'administration club et multi-appareils",
+          "Non",
+          "Oui"
         ],
         [
           "Open source",
-          "Yes (AGPL)",
-          "No"
+          "Oui (AGPL)",
+          "Non"
         ]
       ],
-      "note": "Inbound Studio pricing and features checked July 2026 from their website. A couple of rows say \"check their feature list\" where I couldn't confirm the current state from the outside, and I'd rather say that than guess."
+      "note": "Prix et fonctions d'Inbound Studio vérifiés en juillet 2026 sur leur site. Deux lignes disent « voir leur liste de fonctions » là où je n'ai pas pu confirmer l'état actuel de l'extérieur, et je préfère le dire plutôt que deviner."
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you're a coach breaking down your own film, cutting and tagging clips, drawing up plays, and showing them back, this tool covers that and costs nothing. If you're running a club or academy with several coaches who need to tag across devices under managed licenses with an admin panel, that's what Inbound Studio sells, and paying for it is a reasonable call. Try the free one first. If you hit a wall that only the management layer solves, you'll know exactly what you're buying."
+      "heading": "Lequel vous convient",
+      "body": "Si vous êtes un entraîneur qui analyse ses propres vidéos, découpe et classe des clips, dessine des systèmes et les montre ensuite, cet outil couvre tout cela et ne coûte rien. Si vous dirigez un club ou un centre de formation avec plusieurs entraîneurs qui doivent étiqueter sur différents appareils, avec des licences gérées et un panneau d'administration, c'est ce que vend Inbound Studio, et le payer est un choix raisonnable. Essayez d'abord l'outil gratuit. Si vous butez sur une limite que seule la couche de gestion résout, vous saurez exactement ce que vous achetez."
     },
     "faq": [
       {
-        "q": "Is Basketball Video Analyzer really free?",
-        "a": "Yes. It's free and open source under the AGPL, with no subscription and no per-seat pricing. Inbound Studio starts at €14.99/month."
+        "q": "Basketball Video Analyzer est-il vraiment gratuit ?",
+        "a": "Oui. Il est gratuit et open source sous licence AGPL, sans abonnement ni prix par utilisateur. Inbound Studio commence à 14,99 €/mois."
       },
       {
-        "q": "Do I need Inbound Studio if I use this?",
-        "a": "Not for the core work. Both cut and tag clips from your own local film. Inbound Studio adds club-oriented management (an admin panel, multi-device support, team licenses) that this free tool doesn't have. If you need that layer, it's worth paying for; if you don't, this covers the breakdown loop for free."
+        "q": "Ai-je besoin d'Inbound Studio si j'utilise cet outil ?",
+        "a": "Pas pour le travail de base. Les deux découpent et classent des clips à partir de vos propres vidéos locales. Inbound Studio ajoute une gestion pensée pour les clubs (un panneau d'administration, plusieurs appareils, des licences d'équipe) que cet outil gratuit n'a pas. Si vous avez besoin de cette couche, elle vaut d'être payée ; sinon, cet outil couvre gratuitement la boucle d'analyse."
       },
       {
-        "q": "Does my game film get uploaded anywhere?",
-        "a": "No. Both tools run on your computer and keep the film local. There's no account and no cloud with Basketball Video Analyzer."
+        "q": "Mes vidéos de match sont-elles envoyées quelque part ?",
+        "a": "Non. Les deux outils tournent sur votre ordinateur et gardent la vidéo en local. Avec Basketball Video Analyzer, il n'y a ni compte ni cloud."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS, and Linux. Worth a download to see if it covers what you need before you pay for anything."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux. Téléchargez-le pour voir s'il couvre vos besoins avant de payer quoi que ce soit."
     }
   },
   "vsKinovea": {
     "meta": {
       "title": "Basketball Video Analyzer vs Kinovea",
-      "fullTitle": "Basketball Video Analyzer vs Kinovea | Two Free Tools, Two Jobs",
-      "description": "Kinovea and Basketball Video Analyzer are both free and open source. Kinovea measures movement on Windows; this one cuts and tags game film on Windows, Mac and Linux."
+      "fullTitle": "Basketball Video Analyzer vs Kinovea | Deux outils gratuits, deux usages",
+      "description": "Kinovea et Basketball Video Analyzer sont gratuits et open source. Kinovea mesure un mouvement sous Windows ; l'autre découpe des matchs entiers."
     },
     "schema": {
       "breadcrumb": "vs Kinovea"
     },
     "h1": "Basketball Video Analyzer vs Kinovea",
-    "intro": "Both are free, both are open source, and coaches find both when they search for free video analysis. They answer different questions. Kinovea is for looking closely at one movement: a jump shot, a defensive slide, a landing. This app is for working through a whole game and coming out the other side with clips sorted by what happened.",
+    "intro": "Les deux sont gratuits, les deux sont open source, et les entraîneurs tombent sur les deux en cherchant un logiciel d'analyse vidéo gratuit. Ils répondent à des questions différentes. Kinovea sert à observer de près un seul mouvement : un tir en suspension, un pas glissé défensif, une réception. Cette application sert à traverser un match entier et à en ressortir avec des clips triés selon ce qui s'est passé.",
     "about": {
-      "heading": "What Kinovea is",
+      "heading": "Ce qu'est Kinovea",
       "body": [
-        "Kinovea is a free, open-source program under the GPL v2 license. Its own description is a set of tools to capture, slow down, compare, annotate, track and measure motion in videos. You can play two videos side by side and sync them on a common moment, measure angles, distances and times by hand or with semi-automatic tracking, draw lines, arrows and shapes on the frame, and export the measurements as CSV. The current version is 2025.2. It runs on Windows 7 to 11, and its download page says it does not run on Apple Silicon Macs, even through Parallels.",
-        "Kinovea's feature list does not mention tagging clips into categories or cutting a game into files. A shooting coach fixing a release point will not miss either: side-by-side comparison and an angle tool are what that job needs."
+        "Kinovea est un programme gratuit et open source sous licence GPL v2. Il se décrit lui-même comme un ensemble d'outils pour capturer, ralentir, comparer, annoter, suivre et mesurer le mouvement dans les vidéos. Vous pouvez lire deux vidéos côte à côte et les synchroniser sur un moment commun, mesurer des angles, des distances et des temps à la main ou avec un suivi semi-automatique, tracer des lignes, des flèches et des formes sur l'image, et exporter les mesures en CSV. La version actuelle est la 2025.2. Il tourne sous Windows 7 à 11, et sa page de téléchargement indique qu'il ne fonctionne pas sur les Mac Apple Silicon, même via Parallels.",
+        "La liste de fonctions de Kinovea ne mentionne ni le classement des clips en catégories ni la découpe d'un match en fichiers. Un entraîneur de tir qui corrige un point de lâcher ne s'en plaindra pas : la comparaison côte à côte et un outil d'angle sont ce dont ce travail a besoin."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Ce qu'est cet outil",
       "body": [
-        "Basketball Video Analyzer is built around the game, not the single rep. Load the film, press Z and M to mark the start and end of each play, tag it with categories and players, and export the clips as video files in one folder per category. Each clip can carry a spot on the court, so Stats draws a court map you can click to play each clip, and you can draw on paused video and have the drawing burned into the exported clip. It runs on Windows, macOS and Linux and is open source under the AGPL."
+        "Basketball Video Analyzer est construit autour du match, pas de la répétition isolée. Chargez la vidéo, appuyez sur Z et M pour marquer le début et la fin de chaque action, classez-la avec des catégories et des joueurs, et exportez les clips en fichiers vidéo, un dossier par catégorie. Chaque clip peut porter un emplacement sur le terrain : Stats dessine alors une carte du terrain où un clic lance chaque clip. Vous pouvez aussi dessiner sur la vidéo en pause et incruster le dessin dans le clip exporté. Il tourne sous Windows, macOS et Linux et il est open source sous licence AGPL."
       ]
     },
     "shot": {
-      "alt": "The app with the side panel and the bottom panel both hidden, leaving the video, the scrub bar with an In marker, the transport row reading 36:20 of 1:25:39, and the mark row reading Mark In 36:02 and Duration 0:18 between the Mark In (Z) and Mark Out (M) buttons.",
-      "caption": "Z marks the start of a play and M the end, so a game turns into a list of clips as you watch it."
+      "alt": "L'application avec le panneau latéral et le panneau du bas masqués, ne laissant que la vidéo, la barre de lecture avec un repère d'entrée, la ligne de lecture indiquant 36:20 sur 1:25:39, et la ligne de marquage indiquant Point d'entrée 36:02 et Durée 0:18 entre les boutons Point d'entrée (Z) et Point de sortie (M).",
+      "caption": "Z marque le début d'une action et M la fin : un match devient une liste de clips pendant que vous le regardez."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Kinovea",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Free"
+          "label": "Prix",
+          "us": "Gratuit",
+          "them": "Gratuit"
         },
         {
-          "label": "License",
+          "label": "Licence",
           "us": "AGPL",
           "them": "GPL v2"
         },
         {
-          "label": "Platforms",
+          "label": "Plateformes",
           "us": "Windows, macOS, Linux",
           "them": "Windows"
         },
         {
-          "label": "Cut a game into tagged clips",
-          "us": "Yes",
-          "them": "Not in its feature list"
+          "label": "Découper un match en clips classés",
+          "us": "Oui",
+          "them": "Absent de sa liste de fonctions"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Dessin sur la vidéo",
+          "us": "Oui",
+          "them": "Oui"
         },
         {
-          "label": "Angle and distance measurement",
-          "us": "No",
-          "them": "Yes"
+          "label": "Mesure d'angles et de distances",
+          "us": "Non",
+          "them": "Oui"
         },
         {
-          "label": "Side-by-side comparison",
-          "us": "No",
-          "them": "Yes"
+          "label": "Comparaison côte à côte",
+          "us": "Non",
+          "them": "Oui"
         },
         {
-          "label": "Shot chart and clip stats",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "No"
+          "label": "Carte de tirs et stats des clips",
+          "us": "Oui, et un clic sur un point lance le clip",
+          "them": "Non"
         }
       ]
     },
     "sources": {
-      "text": "Kinovea details from {site}, its {features} and its {download}, checked 16 November 2026.",
+      "text": "Détails de Kinovea tirés de {site}, de sa {features} et de sa {download}, vérifiés le 16 novembre 2026.",
       "site": "kinovea.org",
-      "features": "feature list",
-      "download": "download page"
+      "features": "liste de fonctions",
+      "download": "page de téléchargement"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you coach technique and want to slow a movement down, measure it and compare it with last month's, use Kinovea. If you break down games and scout opponents, and want a folder of pick-and-roll clips by Monday, use this one. They cost nothing, so plenty of coaches keep both."
+      "heading": "Lequel vous convient",
+      "body": "Si vous travaillez la technique et voulez ralentir un mouvement, le mesurer et le comparer avec celui du mois dernier, prenez Kinovea. Si vous analysez des matchs et faites le scouting des adversaires, et voulez un dossier de clips de pick and roll pour lundi, prenez celui-ci. Ils ne coûtent rien, et beaucoup d'entraîneurs gardent les deux."
     },
     "faq": [
       {
-        "q": "Is Kinovea good for basketball film breakdown?",
-        "a": "Kinovea is built for studying one movement: slow motion, side-by-side comparison, and angle and distance measurement. Its feature list does not mention tagging a game into clips. For breaking down whole games, Basketball Video Analyzer cuts and tags clips by category and player."
+        "q": "Kinovea est-il bon pour l'analyse vidéo de matchs de basket ?",
+        "a": "Kinovea est fait pour étudier un seul mouvement : ralenti, comparaison côte à côte, et mesure d'angles et de distances. Sa liste de fonctions ne mentionne pas la découpe d'un match en clips classés. Pour analyser des matchs entiers, Basketball Video Analyzer découpe et classe les clips par catégorie et par joueur."
       },
       {
-        "q": "Does Kinovea run on a Mac?",
-        "a": "Kinovea's download page lists Windows 7 to 11 and says it does not run on Apple Silicon Macs, even through Parallels (checked 16 November 2026). Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Kinovea tourne-t-il sur Mac ?",
+        "a": "La page de téléchargement de Kinovea indique Windows 7 à 11 et précise qu'il ne fonctionne pas sur les Mac Apple Silicon, même via Parallels (vérifié le 16 novembre 2026). Basketball Video Analyzer tourne sous Windows, macOS et Linux."
       },
       {
-        "q": "Are both free?",
-        "a": "Yes. Kinovea is free and open source under the GPL v2. Basketball Video Analyzer is free and open source under the AGPL."
+        "q": "Les deux sont-ils gratuits ?",
+        "a": "Oui. Kinovea est gratuit et open source sous licence GPL v2. Basketball Video Analyzer est gratuit et open source sous licence AGPL."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux."
     }
   },
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local and Free vs Cloud Stats",
-      "description": "Hoopsalytics uploads your games, has analysts tag them and links every stat to video. Basketball Video Analyzer is free and keeps the film on your computer."
+      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local et gratuit ou stats dans le cloud",
+      "description": "Hoopsalytics reçoit vos matchs, les fait coder et relie chaque stat à la vidéo. Basketball Video Analyzer est gratuit et garde la vidéo chez vous."
     },
     "schema": {
       "breadcrumb": "vs Hoopsalytics"
     },
     "h1": "Basketball Video Analyzer vs Hoopsalytics",
-    "intro": "Hoopsalytics is a basketball stats service: you upload the game, its analysts score it, and every stat opens the clip behind it. This app is a free desktop tool where you do the tagging yourself and the film never leaves your computer. The question is whether you want the work done for you, and whether your players need to watch from their phones.",
+    "intro": "Hoopsalytics est un service de statistiques de basket : vous envoyez le match, ses analystes le codent, et chaque stat ouvre le clip correspondant. Cette application est un outil de bureau gratuit où vous faites l'étiquetage vous-même, et la vidéo ne quitte jamais votre ordinateur. La question est de savoir si vous voulez qu'on fasse le travail pour vous, et si vos joueurs doivent pouvoir regarder sur leur téléphone.",
     "about": {
-      "heading": "What Hoopsalytics is",
+      "heading": "Ce qu'est Hoopsalytics",
       "body": [
-        "Hoopsalytics links every stat to the video of the play, and its shot location data feeds interactive shot charts. When you ask for a price quote you choose between having its analysts score your games, which it recommends, or scoring and tagging them yourself. Games are uploaded to its cloud, hosted through Vimeo, with no storage limit, and players, parents and staff can all get access and watch on a phone, tablet or computer. It has a free iPhone and iPad app that records and uploads games.",
-        "Hoopsalytics does not publish its prices. You fill in a form and get a quote by email. It is free to start with no credit card, and it offers a 30-day money-back guarantee on purchases."
+        "Hoopsalytics relie chaque stat à la vidéo de l'action, et ses données d'emplacement des tirs alimentent des cartes de tirs interactives. Quand vous demandez un devis, vous choisissez entre faire coder vos matchs par ses analystes, ce qu'il recommande, ou les coder et les étiqueter vous-même. Les matchs sont envoyés dans son cloud, hébergés via Vimeo, sans limite de stockage, et les joueurs, les parents et le staff peuvent tous y accéder et regarder sur un téléphone, une tablette ou un ordinateur. Il a une application gratuite pour iPhone et iPad qui filme et envoie les matchs.",
+        "Hoopsalytics ne publie pas ses prix. Vous remplissez un formulaire et recevez un devis par e-mail. On peut commencer gratuitement sans carte bancaire, et il propose une garantie satisfait ou remboursé de 30 jours sur les achats."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Ce qu'est cet outil",
       "body": [
-        "Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux. You load a game file, mark each play with the keyboard, and tag it by category, player and quarter. Each clip can carry a spot on the court, which puts it on the court map in Stats, and Stats also counts clips by category, quarter and player. Clips export as ordinary video files, the clip list as CSV, JSON or Sportscode XML. Nothing uploads, so there is no account and no storage to pay for. There is also no sharing platform: you send files the way you already do."
+        "Basketball Video Analyzer est gratuit et open source, et tourne sous Windows, macOS et Linux. Vous chargez un fichier de match, marquez chaque action au clavier et la classez par catégorie, joueur et quart-temps. Chaque clip peut porter un emplacement sur le terrain, ce qui le place sur la carte du terrain de Stats, et Stats compte aussi les clips par catégorie, quart-temps et joueur. Les clips s'exportent en fichiers vidéo ordinaires, la liste des clips en CSV, JSON ou XML Sportscode. Rien n'est envoyé : pas de compte, pas de stockage à payer. Il n'y a pas non plus de plateforme de partage : vous envoyez les fichiers comme vous le faites déjà."
       ]
     },
     "shot": {
-      "alt": "The clip library beside the video in table view, listing ten clips with each one's category, length and Keep, Review or Discard status, under Export Clips, Open Clips Folder and Share project.",
-      "caption": "Clips leave as ordinary video files, one folder per category, ready for whatever you use to send them."
+      "alt": "La bibliothèque de clips à côté de la vidéo en vue tableau, avec dix clips et la catégorie, la durée et le statut Garder, À revoir ou Écarter de chacun, sous Exporter les clips, Ouvrir le dossier des clips et Partager le projet.",
+      "caption": "Les clips sortent en fichiers vidéo ordinaires, un dossier par catégorie, prêts pour l'outil qui vous sert à les envoyer."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Hoopsalytics",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "Quote by email; free to start"
+          "label": "Prix",
+          "us": "Gratuit",
+          "them": "Devis par e-mail ; démarrage gratuit"
         },
         {
-          "label": "Where the film lives",
-          "us": "Your computer",
-          "them": "Uploaded to its cloud"
+          "label": "Où est la vidéo",
+          "us": "Sur votre ordinateur",
+          "them": "Envoyée dans son cloud"
         },
         {
-          "label": "Who tags the game",
-          "us": "You",
-          "them": "Its analysts, or you"
+          "label": "Qui code le match",
+          "us": "Vous",
+          "them": "Ses analystes, ou vous"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Yes"
+          "label": "Carte de tirs",
+          "us": "Oui, et un clic sur un point lance le clip",
+          "them": "Oui"
         },
         {
-          "label": "Box-score stats linked to video",
-          "us": "No, clip counts only",
-          "them": "Yes"
+          "label": "Feuille de stats liée à la vidéo",
+          "us": "Non, seulement le nombre de clips",
+          "them": "Oui"
         },
         {
-          "label": "Players watch on their phones",
-          "us": "No",
-          "them": "Yes"
+          "label": "Les joueurs regardent sur leur téléphone",
+          "us": "Non",
+          "them": "Oui"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Not on the pages checked"
+          "label": "Dessin sur la vidéo",
+          "us": "Oui",
+          "them": "Pas sur les pages vérifiées"
         },
         {
           "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "us": "Oui (AGPL)",
+          "them": "Non"
         }
       ]
     },
     "sources": {
-      "text": "Hoopsalytics details from its {home}, {pricing} and {faq}, checked 16 November 2026.",
-      "home": "home page",
-      "pricing": "pricing page",
+      "text": "Détails de Hoopsalytics tirés de sa {home}, de sa {pricing} et de sa {faq}, vérifiés le 16 novembre 2026.",
+      "home": "page d'accueil",
+      "pricing": "page de tarifs",
       "faq": "FAQ"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you want full stats without spending your evenings tagging, and your players and their families should watch from anywhere, ask Hoopsalytics for a quote. If you would rather tag the plays you care about yourself, keep the film on your own machine and pay nothing, this tool does that."
+      "heading": "Lequel vous convient",
+      "body": "Si vous voulez des stats complètes sans passer vos soirées à étiqueter, et que vos joueurs et leurs familles doivent pouvoir regarder de n'importe où, demandez un devis à Hoopsalytics. Si vous préférez étiqueter vous-même les actions qui vous intéressent, garder la vidéo sur votre machine et ne rien payer, cet outil fait cela."
     },
     "faq": [
       {
-        "q": "How much does Hoopsalytics cost?",
-        "a": "Hoopsalytics does not publish prices; its pricing page asks for your details and sends a quote by email. It is free to start and offers a 30-day money-back guarantee (checked 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Combien coûte Hoopsalytics ?",
+        "a": "Hoopsalytics ne publie pas ses prix ; sa page de tarifs demande vos coordonnées et envoie un devis par e-mail. On peut commencer gratuitement, avec une garantie satisfait ou remboursé de 30 jours (vérifié le 16 novembre 2026). Basketball Video Analyzer est gratuit."
       },
       {
-        "q": "Does my game film get uploaded?",
-        "a": "With Hoopsalytics, yes: games are uploaded and hosted online so players and staff can watch them. With Basketball Video Analyzer, no: the film and the clips stay on your computer."
+        "q": "Mes vidéos de match sont-elles envoyées en ligne ?",
+        "a": "Avec Hoopsalytics, oui : les matchs sont envoyés et hébergés en ligne pour que les joueurs et le staff puissent les regarder. Avec Basketball Video Analyzer, non : la vidéo et les clips restent sur votre ordinateur."
       },
       {
-        "q": "Who tags the games?",
-        "a": "Hoopsalytics offers to have its analysts score your games, or you can tag them yourself. In Basketball Video Analyzer you tag the plays yourself with keyboard shortcuts."
+        "q": "Qui code les matchs ?",
+        "a": "Hoopsalytics propose de faire coder vos matchs par ses analystes, ou vous pouvez les étiqueter vous-même. Dans Basketball Video Analyzer, vous étiquetez vous-même les actions avec des raccourcis clavier."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux."
     }
   },
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer vs Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Free vs €12 to €72 a Month",
-      "description": "Once Sport Analyser is a paid desktop tagger with live tagging and automatic player tracking. Basketball Video Analyzer is free and covers the after-the-game breakdown."
+      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Gratuit ou de 12 à 72 € par mois",
+      "description": "Once Sport Analyser est payant, avec codage en direct et suivi automatique des joueurs. Basketball Video Analyzer est gratuit et couvre l'après-match."
     },
     "schema": {
       "breadcrumb": "vs Once Sport Analyser"
     },
     "h1": "Basketball Video Analyzer vs Once Sport Analyser",
-    "intro": "These two are close in shape. Both are desktop apps, both tag plays with keyboard shortcuts, and both draw on the video. Once Sport Analyser adds live tagging during the game and automatic player tracking, and charges a monthly subscription. This one is free and does the breakdown after the final whistle.",
+    "intro": "Ces deux-là ont une forme proche. Ce sont deux applications de bureau, les deux étiquettent les actions avec des raccourcis clavier et les deux dessinent sur la vidéo. Once Sport Analyser ajoute l'étiquetage en direct pendant le match et le suivi automatique des joueurs, et demande un abonnement mensuel. Celui-ci est gratuit et fait l'analyse après le coup de sifflet final.",
     "about": {
-      "heading": "What Once Sport Analyser is",
+      "heading": "Ce qu'est Once Sport Analyser",
       "body": [
-        "Once Sport Analyser is a desktop app for Windows and macOS from Once, which also sells a telestrator, a tactics board and an automatic camera. Its basketball page describes automated court tracking and basketball tagging panels. You can tag actions live from a stream or a camera with a capture card, tag with hotkeys, and use automatic player tracking that Once describes as AI keyframing.",
-        "Analyser comes in three plans: Basic at €12 a month, Pro at €36 and Elite at €72. The pricing page ticks the Coach Board Pro add-on by default, which shows them as €14, €38 and €74. Paying yearly is cheaper, and you can cancel any time. There is a 14-day free trial of the Elite plan with no credit card."
+        "Once Sport Analyser est une application de bureau pour Windows et macOS éditée par Once, qui vend aussi un télestrateur, un tableau tactique et une caméra automatique. Sa page basket décrit un suivi automatisé du terrain et des panneaux d'étiquetage dédiés au basket. Vous pouvez étiqueter des actions en direct depuis un flux ou une caméra avec une carte d'acquisition, étiqueter avec des raccourcis, et utiliser un suivi automatique des joueurs que Once décrit comme des images clés par IA.",
+        "Analyser existe en trois offres : Basic à 12 € par mois, Pro à 36 € et Elite à 72 €. La page de tarifs coche par défaut l'option Coach Board Pro, qui les affiche à 14 €, 38 € et 74 €. Le paiement annuel revient moins cher, et vous pouvez résilier à tout moment. Il y a un essai gratuit de 14 jours de l'offre Elite, sans carte bancaire."
       ]
     },
     "ours": {
-      "heading": "What this tool is",
+      "heading": "Ce qu'est cet outil",
       "body": [
-        "Basketball Video Analyzer is free and open source, on Windows, macOS and Linux. You load a recorded game, mark plays with Z and M, and tag them into your own category tree, by player and by quarter. You can draw arrows and shapes on paused video and burn them into the exported clip, mark where each shot came from on the court map, and play a filtered set back to back in present mode for a team session. It has no live tagging and no automatic tracking."
+        "Basketball Video Analyzer est gratuit et open source, sous Windows, macOS et Linux. Vous chargez un match enregistré, marquez les actions avec Z et M, et les classez dans votre propre arborescence de catégories, par joueur et par quart-temps. Vous pouvez dessiner des flèches et des formes sur la vidéo en pause et les incruster dans le clip exporté, marquer d'où est parti chaque tir sur la carte du terrain, et enchaîner une sélection filtrée en mode présentation pour une séance avec l'équipe. Il n'a ni étiquetage en direct ni suivi automatique."
       ]
     },
     "shot": {
-      "alt": "The category list in the Settings window. Man-to-Man, Press and Zone Defense indented under Defense in blue, then Offense in plum with Fast Break, Isolation, Pick & Roll and Post Up, then Rebounding in green with Defensive Rebound and Offensive Rebound.",
-      "caption": "Your own category tree, saved as a preset and reused game after game."
+      "alt": "La liste des catégories dans la fenêtre Réglages. Individuelle, Press et Défense de zone en retrait sous Défense, en bleu, puis Attaque en prune avec Contre-attaque, Isolation, Pick and roll et Jeu au poste, puis Rebonds en vert avec Rebond défensif et Rebond offensif.",
+      "caption": "Votre propre arborescence de catégories, enregistrée comme modèle et réutilisée de match en match."
     },
     "table": {
       "us": "Basketball Video Analyzer",
       "them": "Once Sport Analyser",
       "rows": [
         {
-          "label": "Price",
-          "us": "Free",
-          "them": "€12 to €72 a month"
+          "label": "Prix",
+          "us": "Gratuit",
+          "them": "De 12 à 72 € par mois"
         },
         {
-          "label": "Platforms",
+          "label": "Plateformes",
           "us": "Windows, macOS, Linux",
           "them": "Windows, macOS"
         },
         {
-          "label": "Keyboard tagging",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Étiquetage au clavier",
+          "us": "Oui",
+          "them": "Oui"
         },
         {
-          "label": "Drawing on video",
-          "us": "Yes",
-          "them": "Yes"
+          "label": "Dessin sur la vidéo",
+          "us": "Oui",
+          "them": "Oui"
         },
         {
-          "label": "Live tagging during the game",
-          "us": "No",
-          "them": "Yes"
+          "label": "Étiquetage en direct pendant le match",
+          "us": "Non",
+          "them": "Oui"
         },
         {
-          "label": "Automatic player tracking",
-          "us": "No",
-          "them": "Yes"
+          "label": "Suivi automatique des joueurs",
+          "us": "Non",
+          "them": "Oui"
         },
         {
-          "label": "Shot chart",
-          "us": "Yes, and clicking a dot plays the clip",
-          "them": "Not on the pages checked"
+          "label": "Carte de tirs",
+          "us": "Oui, et un clic sur un point lance le clip",
+          "them": "Pas sur les pages vérifiées"
         },
         {
           "label": "Open source",
-          "us": "Yes (AGPL)",
-          "them": "No"
+          "us": "Oui (AGPL)",
+          "them": "Non"
         }
       ]
     },
     "sources": {
-      "text": "Once details from its {pricing}, {basketball}, {analyser} and {trial}, checked 16 November 2026. Prices are the monthly euro prices shown there.",
-      "pricing": "pricing page",
-      "basketball": "basketball page",
-      "analyser": "Analyser page",
-      "trial": "free trial page"
+      "text": "Détails de Once tirés de sa {pricing}, de sa {basketball}, de sa {analyser} et de sa {trial}, vérifiés le 16 novembre 2026. Les prix sont les prix mensuels en euros qui y sont affichés.",
+      "pricing": "page de tarifs",
+      "basketball": "page basket",
+      "analyser": "page Analyser",
+      "trial": "page d'essai gratuit"
     },
     "fit": {
-      "heading": "Which one fits you",
-      "body": "If you have an analyst tagging from the bench during games, or you want tracking drawn for you, Once is built for that and the trial costs nothing to find out. If you break down the recorded game afterwards and want clips, drawings and a shot chart without a subscription, start with this one."
+      "heading": "Lequel vous convient",
+      "body": "Si un analyste étiquette depuis le banc pendant les matchs, ou si vous voulez que le suivi soit tracé pour vous, Once est fait pour ça, et l'essai ne coûte rien pour le vérifier. Si vous analysez le match enregistré après coup et voulez des clips, des dessins et une carte de tirs sans abonnement, commencez par celui-ci."
     },
     "faq": [
       {
-        "q": "How much does Once Sport Analyser cost?",
-        "a": "Once lists Analyser Basic at €12 a month, Pro at €36 and Elite at €72, or €14, €38 and €74 with the Coach Board Pro add-on, with a 14-day free trial (checked on once.de on 16 November 2026). Basketball Video Analyzer is free."
+        "q": "Combien coûte Once Sport Analyser ?",
+        "a": "Once affiche Analyser Basic à 12 € par mois, Pro à 36 € et Elite à 72 €, ou 14 €, 38 € et 74 € avec l'option Coach Board Pro, avec un essai gratuit de 14 jours (vérifié sur once.de le 16 novembre 2026). Basketball Video Analyzer est gratuit."
       },
       {
-        "q": "Can Basketball Video Analyzer tag live during a game?",
-        "a": "No. It works on recorded game files. Once Sport Analyser can tag live from a stream or a camera with a capture card."
+        "q": "Basketball Video Analyzer peut-il étiqueter en direct pendant un match ?",
+        "a": "Non. Il travaille sur des fichiers de matchs enregistrés. Once Sport Analyser peut étiqueter en direct depuis un flux ou une caméra avec une carte d'acquisition."
       },
       {
-        "q": "Do both run on a Mac?",
-        "a": "Yes. Once Sport Analyser is available for Windows and macOS. Basketball Video Analyzer runs on Windows, macOS and Linux."
+        "q": "Les deux tournent-ils sur Mac ?",
+        "a": "Oui. Once Sport Analyser est disponible pour Windows et macOS. Basketball Video Analyzer tourne sous Windows, macOS et Linux."
       }
     ],
     "cta": {
-      "heading": "Try it free",
-      "body": "Free and open source, on Windows, macOS and Linux."
+      "heading": "Essayez-le gratuitement",
+      "body": "Gratuit et open source, sous Windows, macOS et Linux."
     }
   },
   "privacy": {
     "meta": {
-      "title": "Privacy",
-      "description": "What this site and the Basketball Video Analyzer app collect: cookieless visit counts on the site, and nothing from the app unless you send feedback."
+      "title": "Confidentialité",
+      "description": "Ce que collectent ce site et l'application Basketball Video Analyzer : des visites comptées sans cookies, et rien de l'application sans retour de votre part."
     },
-    "h1": "Privacy",
-    "intro": "This site sets no cookies and stores nothing in your browser. Updated 16 November 2026.",
+    "h1": "Confidentialité",
+    "intro": "Ce site ne pose aucun cookie et ne stocke rien dans votre navigateur. Mis à jour le 16 novembre 2026.",
     "site": {
-      "heading": "On this website",
-      "body": "Two tools count visits, and neither stores anything in your browser.",
-      "vercel": "{name} records the page, the referring site, your country, and your browser and device type. It recognises a visit by a hash of the request that is thrown away after 24 hours. {link}.",
+      "heading": "Sur ce site",
+      "body": "Deux outils comptent les visites, et aucun ne stocke quoi que ce soit dans votre navigateur.",
+      "vercel": "{name} enregistre la page, le site d'origine, votre pays, ainsi que votre navigateur et votre type d'appareil. Il reconnaît une visite grâce à un hachage de la requête, effacé au bout de 24 heures. {link}.",
       "vercelName": "Vercel Web Analytics",
-      "vercelLink": "Vercel's details",
-      "google": "{name} runs with storage turned off (consent mode, every type denied), so it sets no cookies and cannot tell one visit from the next. Google still receives each request, with its IP address and browser details, and counts page views and clicks on the download button from them.",
+      "vercelLink": "Les détails de Vercel",
+      "google": "{name} tourne avec le stockage désactivé (mode consentement, tous les types refusés) : il ne pose donc aucun cookie et ne peut pas distinguer une visite de la suivante. Google reçoit quand même chaque requête, avec son adresse IP et les détails du navigateur, et en tire le nombre de pages vues et de clics sur le bouton de téléchargement.",
       "googleName": "Google Analytics",
-      "hosting": "The site is hosted on Vercel behind Cloudflare, which keep the usual server logs (IP address, time, page) to run and protect the service."
+      "hosting": "Le site est hébergé chez Vercel derrière Cloudflare, qui conservent les journaux serveur habituels (adresse IP, heure, page) pour faire fonctionner et protéger le service."
     },
     "app": {
-      "heading": "In the app",
-      "body": "The app has no account and no tracking. Your videos, clips and projects stay in folders on your computer. It connects to the internet only when it checks for an update, when you import a YouTube or Vimeo video, and when you send feedback.",
-      "feedback": "Feedback becomes a public issue on the app's GitHub repository, with your title and message plus the app version and operating system. Do not put anything in it you would not post publicly."
+      "heading": "Dans l'application",
+      "body": "L'application n'a ni compte ni pistage. Vos vidéos, clips et projets restent dans des dossiers sur votre ordinateur. Elle ne se connecte à Internet que pour vérifier les mises à jour, quand vous importez une vidéo YouTube ou Vimeo, et quand vous envoyez un retour.",
+      "feedback": "Un retour devient une issue publique sur le dépôt GitHub de l'application, avec votre titre et votre message, plus la version de l'application et le système d'exploitation. N'y mettez rien que vous ne publieriez pas en public."
     },
     "questions": {
       "heading": "Questions",
-      "body": "Open an issue on {link}.",
+      "body": "Ouvrez une issue sur {link}.",
       "link": "GitHub"
     }
   },
   "notFound": {
-    "title": "Page Not Found",
-    "label": "Page not found",
-    "body": "This page doesn't exist. Maybe you're looking for the main site?",
-    "home": "Back to home",
-    "report": "If you think this is a mistake, {link}.",
-    "reportLink": "report it on GitHub"
+    "title": "Page introuvable",
+    "label": "Page introuvable",
+    "body": "Cette page n'existe pas. Vous cherchiez peut-être le site principal ?",
+    "home": "Retour à l'accueil",
+    "report": "Si vous pensez que c'est une erreur, {link}.",
+    "reportLink": "signalez-la sur GitHub"
   }
 }
