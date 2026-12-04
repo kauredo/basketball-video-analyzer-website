@@ -37,7 +37,7 @@ const current = route === 'notFound' ? 'true' : 'page';
           aria-current={l.current ? current : undefined}
           class:list={[
             'flex items-center justify-between gap-4 min-h-11 px-4 text-[0.9375rem] transition-colors duration-[120ms] hover:bg-warm-200',
-            l.current ? 'font-bold text-warm-900' : 'text-warm-700 hover:text-warm-900',
+            l.current ? 'font-bold text-warm-900' : 'text-warm-700 hover:text-warm-900 font-[system-ui,sans-serif]',
           ]}
         >
           <span>{l.name}</span>

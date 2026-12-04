@@ -70,7 +70,7 @@ const project = [
       <ul class="langs">
         {languages.map((l) => (
           <li>
-            <a href={l.href} lang={l.hreflang} hreflang={l.hreflang} aria-current={l.current ? current : undefined} class:list={{ 'font-bold text-warm-900': l.current }}>{l.name}</a>
+            <a href={l.href} lang={l.hreflang} hreflang={l.hreflang} aria-current={l.current ? current : undefined} class:list={{ 'font-bold text-warm-900': l.current, 'font-[system-ui,sans-serif]': !l.current }}>{l.name}</a>
           </li>
         ))}
       </ul>
