@@ -1,7 +1,7 @@
 ---
 import lockup from '@/assets/brand/lockup-paper.svg';
 import { t, split, guideLinks, langLinks } from '@/i18n';
-import { path, type Lang, type RouteId } from '@/i18n/routes';
+import { path, htmlLang, type Lang, type RouteId } from '@/i18n/routes';
 
 interface Props {
   lang: Lang;
@@ -58,7 +58,7 @@ const project = [
             <span>{f.statsApp}</span>
           </li>
           <li class="wide">
-            <a href="https://hallstream.com/?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link" {...ext}>Hallstream</a>
+            <a href={`https://hallstream.com/${lang === 'en' ? '' : lang + '/'}?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=cross-link`} hreflang={htmlLang[lang]} {...ext}>Hallstream</a>
             <span>{f.hallstream}</span>
           </li>
           {project.map(({ label, ...attrs }) => <li><a {...attrs}>{label}</a></li>)}
