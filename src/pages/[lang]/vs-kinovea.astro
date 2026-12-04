@@ -1,0 +1,9 @@
+---
+import VsKinovea from '@/views/VsKinovea.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<VsKinovea lang={lang} />

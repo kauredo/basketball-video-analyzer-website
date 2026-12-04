@@ -1,0 +1,9 @@
+---
+import Home from '@/views/Home.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<Home lang={lang} />

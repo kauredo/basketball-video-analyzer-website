@@ -69,10 +69,10 @@ export function otherPlatforms(platform: Platform): Array<"windows" | "macos" | 
   return all.filter(p => p !== platform);
 }
 
-/** The lines under the button label. The Mac build names its chip on a line of its own. */
-export function platformSublabel(platform: Platform, version: string, size: string): string[] {
+/** The lines under the button label. The Mac build names its chip (`chip`) on a line of its own. */
+export function platformSublabel(platform: Platform, version: string, size: string, chip: string): string[] {
   const line = `${version} · ${size}`;
-  return platform === "macos" ? ["Apple Silicon (M1 or newer)", line] : [line];
+  return platform === "macos" ? [chip, line] : [line];
 }
 
 export function formatFileSize(bytes: number): string {
@@ -134,7 +134,16 @@ export type Desktop = "windows" | "macos" | "linux";
 export type DownloadVariant = "plain" | "hero" | "band";
 
 const DESKTOPS: Desktop[] = ["windows", "macos", "linux"];
-const listFormat = new Intl.ListFormat("en", { type: "conjunction" });
+
+/** The download block's words, from the `download` section of a catalog in src/i18n/. */
+export interface DownloadStrings {
+  /** "Download for {platform}". */
+  button: string;
+  plain: string;
+  appleSilicon: string;
+  intel: string;
+  alsoFor: string;
+}
 
 /** A link the download block renders, with what analytics records for it. */
 export interface DownloadLink {
@@ -155,12 +164,15 @@ export interface DownloadPlan {
   others: DownloadLink[];
 }
 
-/** What the download block shows for this variant, platform and release. */
+/** What the download block shows for this variant, platform and release, in `s`'s language. */
 export function getDownloadPlan(
   variant: DownloadVariant,
   platform: Platform,
   release: ReleaseInfo,
+  s: DownloadStrings,
+  locale = "en",
 ): DownloadPlan {
+  const listFormat = new Intl.ListFormat(locale, { type: "conjunction" });
   if (platform === "mobile") {
     return {
       phone: true,
@@ -180,7 +192,7 @@ export function getDownloadPlan(
   // A desktop the release has no file for, or the server render: the button
   // goes to the releases page.
   const lines = recommended
-    ? platformSublabel(platform, release.version, formatFileSize(recommended.size))
+    ? platformSublabel(platform, release.version, formatFileSize(recommended.size), s.appleSilicon)
     : variant === "hero"
       ? [listFormat.format(DESKTOPS.map(getPlatformDisplayName)), release.version]
       : [release.version];
@@ -190,18 +202,18 @@ export function getDownloadPlan(
     phone: false,
     button: {
       href: recommended?.url ?? RELEASES_URL,
-      label: recommended ? `Download for ${getDownloadLabel(platform)}` : "Download",
+      label: recommended ? s.button.replace("{platform}", getDownloadLabel(platform)) : s.plain,
       platform,
       fileType: recommended?.fileType ?? "release-page",
       lines,
     },
     intel: intelMac && {
       href: intelMac.url,
-      label: "Intel Mac? Download the Intel build",
+      label: s.intel,
       platform: "macos-x64",
       fileType: intelMac.fileType,
     },
-    othersPrefix: recommended ? "Also for " : "",
+    othersPrefix: recommended ? `${s.alsoFor} ` : "",
     others: (recommended ? otherPlatforms(platform) : DESKTOPS).map(p => {
       const asset = getRecommendedDownload(release.platforms, p);
       return {

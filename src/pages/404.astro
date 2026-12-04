@@ -1,34 +1,5 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import Mark from '@/components/ui/Mark.astro';
+import NotFound from '@/views/NotFound.astro';
 ---
 
-<BaseLayout title="Page Not Found" noindex>
-  <section aria-label="Page not found" class="min-h-[70vh] flex items-center">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <Mark class="w-20 h-20 mx-auto mb-8 text-warm-900" />
-
-      <h1 class="font-display text-6xl font-bold text-warm-900 mb-4">404</h1>
-      <p class="text-lg text-warm-700 mb-8 max-w-md mx-auto">
-        This page doesn't exist. Maybe you're looking for the main site?
-      </p>
-
-      <a
-        href="/"
-        class="inline-flex items-center gap-2 px-6 py-3 bg-warm-900 text-warm-50 font-medium hover:bg-warm-800 transition-colors"
-      >
-        Back to home
-      </a>
-
-      <p class="mt-8 text-sm text-warm-700">
-        If you think this is a mistake,
-        <a
-          href="https://github.com/kauredo/basketball-video-analyzer/issues"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-warm-900 underline decoration-warm-400 underline-offset-[3px] hover:decoration-warm-900"
-        >report it on GitHub</a>.
-      </p>
-    </div>
-  </section>
-</BaseLayout>
+<NotFound lang="en" />

@@ -1,0 +1,9 @@
+---
+import VsHoopsalytics from '@/views/VsHoopsalytics.astro';
+import { langPaths, type Lang } from '@/i18n/routes';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<VsHoopsalytics lang={lang} />

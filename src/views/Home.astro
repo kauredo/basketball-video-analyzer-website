@@ -1,0 +1,188 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { DownloadButton } from '@/components/features/DownloadButton';
+import HeroWorkspace from '@/components/home/HeroWorkspace.astro';
+import FeatureTracks from '@/components/home/FeatureTracks.astro';
+import PresentBand from '@/components/home/PresentBand.astro';
+import ClosingBand from '@/components/home/ClosingBand.astro';
+import type { Guide } from '@/data/guides';
+import { t, fill, guideLinks } from '@/i18n';
+import { htmlLang, path, type Lang } from '@/i18n/routes';
+import { getCachedLatestRelease } from '@/utils/cache';
+import { fallbackReleaseData, RELEASES_URL } from '@/utils/fallback';
+import { jsonLd } from '@/utils/jsonLd';
+
+import videoCuttingImg from '@/assets/screenshots/video-cutting-interface.png';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const h = t(lang).home;
+const guides = guideLinks(lang);
+
+const release = await getCachedLatestRelease() ?? fallbackReleaseData;
+
+// Set to a YouTube video ID (e.g. 'dQw4w9WgXcQ') to enable the demo video section
+const DEMO_VIDEO_ID = '';
+
+// Search engines need absolute URLs; Astro hashes the screenshot file names at build time.
+const absolute = (image: { src: string }) => new URL(image.src, Astro.site).href;
+
+// The app itself is described here only, not on every page.
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Basketball Video Analyzer',
+  description: h.schema.description,
+  url: new URL(path('home', lang), Astro.site).href,
+  applicationCategory: 'SportsApplication',
+  operatingSystem: 'Windows, macOS (Apple Silicon and Intel), Linux',
+  softwareVersion: release.version,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  isAccessibleForFree: true,
+  license: 'https://www.gnu.org/licenses/agpl-3.0.html',
+  downloadUrl: RELEASES_URL,
+  installUrl: new URL(path('home', lang) + '#download', Astro.site).href,
+  screenshot: absolute(videoCuttingImg),
+  inLanguage: ['en', 'pt', 'es', 'fr', 'it', 'de', 'el', 'lt', 'sl', 'sr', 'tr'],
+  featureList: h.schema.featureList,
+  creator: { '@type': 'Person', name: 'kauredo', url: 'https://github.com/kauredo' },
+  softwareHelp: { '@type': 'WebPage', url: 'https://github.com/kauredo/basketball-video-analyzer/issues' },
+};
+
+// Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
+// Six answers fill the three-column grid as 3 + 3.
+const faq = h.faq.items;
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: htmlLang[lang],
+  mainEntity: faq.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+};
+
+const requirements = h.faq.needs;
+
+const howToGuides = guides.filter((g) => g.group === 'guide');
+const comparisons = guides.filter((g): g is (typeof guides)[number] & Extract<Guide, { group: 'compare' }> => g.group === 'compare');
+// The roundup first, then each comparison named in full, so every link says where it goes.
+const compareLinks = [
+  ...guides.filter((g) => g.group === 'roundup').map((g) => ({ ...g, text: g.label })),
+  ...comparisons.map((g) => ({ ...g, text: fill(h.guides.vs, { tool: g.short }) })),
+];
+---
+
+<BaseLayout
+  lang={lang}
+  route="home"
+  title={h.meta.title}
+  fullTitle={h.meta.fullTitle}
+  description={h.meta.description}
+>
+
+  <section class="max-w-[76rem] mx-auto px-4 sm:px-10 pt-4 sm:pt-5">
+    <!-- The text comes first in the source, so crawlers and screen readers
+         meet the H1 before the drawing's labels; order-last keeps the drawing
+         first on screen at every width. -->
+    <div class="flex flex-col xl:flex-row xl:items-start xl:gap-8">
+      <div class="order-last flex-1 min-w-0 max-w-[40rem] pt-7 xl:pt-6">
+        <h1 class="font-display font-bold text-[2rem] md:text-[2.25rem] leading-[1.08] tracking-[-0.02em] text-warm-900">
+          {h.h1}
+        </h1>
+        <p class="mt-4 text-[1.0625rem] leading-[1.55] text-warm-800">
+          {h.intro}
+        </p>
+        <DownloadButton release={release} lang={lang} strings={t(lang).download} client:idle variant="hero" className="mt-6" />
+      </div>
+      <HeroWorkspace lang={lang} />
+    </div>
+  </section>
+
+  <FeatureTracks lang={lang} />
+
+  {DEMO_VIDEO_ID && (
+    <section aria-label={h.video.label} class="py-16 sm:py-24 bg-warm-100 border-t border-warm-300">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-warm-900 mb-4">
+          {h.video.heading}
+        </h2>
+        <p class="text-warm-700 mb-10 max-w-lg mx-auto">
+          {h.video.body}
+        </p>
+        <div class="relative w-full overflow-hidden border border-warm-400" style="padding-bottom: 56.25%">
+          <iframe
+            class="absolute inset-0 w-full h-full"
+            src={`https://www.youtube.com/embed/${DEMO_VIDEO_ID}`}
+            title={h.video.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <PresentBand lang={lang} />
+
+  <section id="guides" class="border-t border-warm-300 scroll-mt-16 sm:scroll-mt-20">
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:py-[4.5rem]">
+      <h2 class="font-display font-bold text-[1.75rem] leading-tight mb-6">{h.guides.heading}</h2>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 border-t border-warm-900">
+        {howToGuides.map((g) => (
+          <li class="border-b border-warm-300">
+            <a href={g.href} class="group block py-4 pr-2 transition-colors duration-[120ms] hover:bg-warm-200">
+              <span class="block font-display font-medium text-[1.0625rem] text-warm-900 group-hover:underline underline-offset-[3px]">{g.label}</span>
+              <span class="block mt-1 text-sm leading-normal text-warm-700">{g.blurb}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <h3 class="mt-10 mb-4 font-display font-bold text-[1.0625rem]">{h.guides.compares}</h3>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+        {compareLinks.map((g) => (
+          <li>
+            <a href={g.href} class="plat text-warm-900">{g.text}</a>
+            <span class="block mt-0.5 text-sm leading-normal text-warm-700">{g.blurb}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-heading" class="bg-warm-100 border-t border-warm-300 scroll-mt-16 sm:scroll-mt-20">
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10 py-12 md:py-[4.5rem]">
+      <h2 id="faq-heading" class="font-display font-bold text-[1.75rem] leading-tight mb-6">{h.faq.heading}</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 border-t border-warm-900 pt-6">
+        {faq.map(({ q, a }) => (
+          <div>
+            <h3 class="font-display font-bold text-[1.0625rem] mb-2">{q}</h3>
+            <p class="text-[0.9375rem] leading-[1.55] text-warm-700">{a}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-12 border-t border-warm-400 pt-5">
+        <h3 class="font-display font-bold text-[1.0625rem] mb-4">{h.faq.requirements}</h3>
+        <dl class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-4 text-sm leading-normal">
+          {requirements.map(({ os, need }) => (
+            <div>
+              <dt class="font-bold text-warm-900">{os}</dt>
+              <dd class="mt-0.5 text-warm-700">{need}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={jsonLd(faqSchema)} />
+
+  <ClosingBand release={release} lang={lang} />
+
+  <script type="application/ld+json" set:html={jsonLd(softwareSchema)} />
+
+</BaseLayout>

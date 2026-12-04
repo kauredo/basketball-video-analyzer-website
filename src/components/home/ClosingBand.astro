@@ -2,21 +2,24 @@
 import { DownloadButton } from '@/components/features/DownloadButton';
 import Mark from '@/components/ui/Mark.astro';
 import type { ReleaseInfo } from '@/types/github';
+import { t } from '@/i18n';
+import type { Lang } from '@/i18n/routes';
 
-interface Props { release: ReleaseInfo }
-const { release } = Astro.props;
+interface Props { release: ReleaseInfo; lang: Lang }
+const { release, lang } = Astro.props;
+const c = t(lang).home.closing;
 ---
 
 <section id="download" class="ground-ink bg-warm-900 text-warm-50 scroll-mt-16 sm:scroll-mt-20">
   <div class="band max-w-[76rem] mx-auto px-4 sm:px-10">
     <div class="grid grid-cols-1 lg:grid-cols-7 gap-8 lg:items-end">
       <div class="lg:col-span-4">
-        <h2 class="font-display font-bold text-[2rem] lg:text-[2.75rem] leading-[1.05] tracking-[-0.02em] text-warm-50">Free, and the code is public.</h2>
-        <p class="mt-2 mb-6 font-display font-medium text-[1.375rem] text-warm-400">Your film stays on your computer.</p>
+        <h2 class="font-display font-bold text-[2rem] lg:text-[2.75rem] leading-[1.05] tracking-[-0.02em] text-warm-50">{c.heading}</h2>
+        <p class="mt-2 mb-6 font-display font-medium text-[1.375rem] text-warm-400">{c.sub}</p>
         <p class="text-[1.0625rem] leading-relaxed text-warm-400 max-w-[36rem]">
-          There is no account and no paid version, and the code is on GitHub under the AGPL. If something breaks or you want a feature, open an issue there.
+          {c.body}
         </p>
-        <DownloadButton release={release} client:idle variant="band" className="mt-8" />
+        <DownloadButton release={release} lang={lang} strings={t(lang).download} client:idle variant="band" className="mt-8" />
       </div>
 
       <!-- The mark, its board level with the heading, and the net's knots

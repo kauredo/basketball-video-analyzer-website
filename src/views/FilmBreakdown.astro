@@ -1,0 +1,172 @@
+---
+import { pageDates } from '@/data/pageDates';
+import { jsonLd } from '@/utils/jsonLd';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { DownloadButton } from '@/components/features/DownloadButton';
+import RelatedGuides from '@/components/ui/RelatedGuides.astro';
+import ProductShot from '@/components/ui/ProductShot.astro';
+import cuttingImg from '@/assets/screenshots/video-cutting-interface.png';
+import scoreboardImg from '@/assets/screenshots/scoreboard-review.png';
+import { getCachedLatestRelease } from '@/utils/cache';
+import { fallbackReleaseData } from '@/utils/fallback';
+import { t, split } from '@/i18n';
+import { htmlLang, path, type Lang } from '@/i18n/routes';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const p = t(lang).filmBreakdown;
+const [statsBefore, statsAfter] = split(p.pass3.stats, 'link');
+
+const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
+
+const url = new URL(path('filmBreakdown', lang), Astro.site).href;
+const dates = pageDates[path('filmBreakdown', lang)];
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": p.schema.headline,
+      "description": p.schema.description,
+      "url": url,
+      "datePublished": dates.published,
+      "dateModified": dates.modified,
+      "author": {
+        "@type": "Person",
+        "name": "kauredo",
+        "url": "https://github.com/kauredo"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Basketball Video Analyzer",
+        "url": "https://basketballvideoanalyzer.com"
+      },
+      "inLanguage": htmlLang[lang]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": t(lang).meta.home,
+          "item": new URL(path('home', lang), Astro.site).href
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": p.schema.breadcrumb,
+          "item": url
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  lang={lang}
+  route="filmBreakdown"
+  title={p.meta.title}
+  fullTitle={p.meta.fullTitle}
+  description={p.meta.description}
+  type="article"
+>
+  <article class="py-20 sm:py-28">
+    <!-- The prose column sits on the site's own content edge rather than
+         centred in the viewport, so a guide's H1 starts where the wordmark
+         above it does. max-w-xl still sets the measure. -->
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10">
+      <div class="max-w-xl">
+      <h1 class="font-display text-4xl sm:text-5xl font-bold text-warm-900 leading-[1.1] mb-6">
+        {p.h1}
+      </h1>
+      <p class="text-lg sm:text-xl text-warm-700 mb-12">
+        {p.intro}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.pass1.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.pass1.body}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.pass2.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.pass2.body}
+      </p>
+      <ul class="space-y-2 mb-5 text-warm-700">
+        {p.pass2.keys.map((k) => (
+          <li class="flex gap-3"><kbd class="self-start font-mono text-sm whitespace-nowrap bg-warm-100 border border-warm-300 px-2 py-0.5 text-warm-900">{k.key}</kbd> {k.text}</li>
+        ))}
+      </ul>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.pass2.configurable}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.pass2.tagging}
+      </p>
+
+      <ProductShot
+        src={cuttingImg}
+        alt={p.pass2.shot.alt}
+        caption={p.pass2.shot.caption}
+      />
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.scoreboard.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.scoreboard.body}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.scoreboard.body2}
+      </p>
+
+      <ProductShot
+        src={scoreboardImg}
+        alt={p.scoreboard.shot.alt}
+        caption={p.scoreboard.shot.caption}
+      />
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.categories.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.categories.body}
+      </p>
+      <ul class="space-y-1 mb-5 text-warm-700 font-mono text-sm">
+        {p.categories.examples.map((line) => <li>{line}</li>)}
+      </ul>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.categories.body2}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.pass3.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.pass3.body}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {statsBefore}<a href="https://www.basketballstatsapp.com/?utm_source=basketballvideoanalyzer&amp;utm_medium=website&amp;utm_campaign=film-breakdown" class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">{p.pass3.statsLink}</a>{statsAfter}
+      </p>
+
+      <div class="mt-12 pt-8 border-t border-warm-300">
+        <h2 class="font-display text-2xl font-bold text-warm-900 mb-4">{p.cta.heading}</h2>
+        <p class="text-warm-700 mb-6 max-w-lg">
+          {p.cta.body}
+        </p>
+        <DownloadButton release={release} lang={lang} strings={t(lang).download} client:idle />
+      </div>
+      </div>
+    </div>
+  </article>
+
+  <RelatedGuides lang={lang} containerClass="max-w-[76rem]" current="filmBreakdown" />
+
+  <script type="application/ld+json" set:html={jsonLd(schema)} />
+</BaseLayout>

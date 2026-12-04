@@ -1,0 +1,57 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Mark from '@/components/ui/Mark.astro';
+import { t, split } from '@/i18n';
+import { otherLangs, path, type Lang } from '@/i18n/routes';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const n = t(lang).notFound;
+const [reportBefore, reportAfter] = split(n.report, 'link');
+---
+
+<BaseLayout lang={lang} route="notFound" title={n.title}>
+  {
+    lang === 'en' && (
+      // Vercel answers every missing URL with /404.html and its 404 status. Under
+      // /pt/, /es/ and the rest it swaps in that language's page, so the reader
+      // gets their language and the status stays.
+      <script is:inline define:vars={{ codes: otherLangs }}>
+        var code = location.pathname.split('/')[1];
+        if (codes.indexOf(code) >= 0) {
+          document.documentElement.style.visibility = 'hidden';
+          fetch('/' + code + '/404/')
+            .then(function (r) { return r.ok ? r.text() : Promise.reject(r.status); })
+            .then(function (html) { document.open(); document.write(html); document.close(); })
+            .catch(function () { document.documentElement.style.visibility = ''; });
+        }
+      </script>
+    )
+  }
+  <section aria-label={n.label} class="min-h-[70vh] flex items-center">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <Mark class="w-20 h-20 mx-auto mb-8 text-warm-900" />
+
+      <h1 class="font-display text-6xl font-bold text-warm-900 mb-4">404</h1>
+      <p class="text-lg text-warm-700 mb-8 max-w-md mx-auto">
+        {n.body}
+      </p>
+
+      <a
+        href={path('home', lang)}
+        class="inline-flex items-center gap-2 px-6 py-3 bg-warm-900 text-warm-50 font-medium hover:bg-warm-800 transition-colors"
+      >
+        {n.home}
+      </a>
+
+      <p class="mt-8 text-sm text-warm-700">
+        {reportBefore}<a
+          href="https://github.com/kauredo/basketball-video-analyzer/issues"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-warm-900 underline decoration-warm-400 underline-offset-[3px] hover:decoration-warm-900"
+        >{n.reportLink}</a>{reportAfter}
+      </p>
+    </div>
+  </section>
+</BaseLayout>

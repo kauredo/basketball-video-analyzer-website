@@ -1,15 +1,26 @@
 import { Fragment, useEffect, useState } from "react";
-import { detectPlatform, getDownloadPlan, type Desktop, type DownloadLink, type DownloadVariant } from "@/utils/platform";
+import { detectPlatform, getDownloadPlan, type Desktop, type DownloadLink, type DownloadStrings, type DownloadVariant } from "@/utils/platform";
+import { htmlLang, localize, type Lang } from "@/i18n/routes";
 import type { ReleaseInfo, Platform } from "@/types/github";
+
+/** The `download` section of the page's catalog. Only this section ships to the browser. */
+export interface DownloadButtonStrings extends DownloadStrings {
+  phone: string;
+  phoneButton: string;
+  free: string;
+  github: string;
+  fileTypes: Record<Desktop, string>;
+}
 
 interface DownloadButtonProps {
   release: ReleaseInfo;
+  lang: Lang;
+  strings: DownloadButtonStrings;
   className?: string;
   variant?: DownloadVariant;
 }
 
 const GITHUB_URL = "https://github.com/kauredo/basketball-video-analyzer";
-const listFormat = new Intl.ListFormat("en", { type: "conjunction" });
 
 function track({ platform, fileType }: DownloadLink, version: string) {
   if (typeof window !== "undefined" && "gtag" in window) {
@@ -23,8 +34,9 @@ function track({ platform, fileType }: DownloadLink, version: string) {
   }
 }
 
-/** Joins platform links the way English joins a list, so the commas come from Intl. */
-function PlatformLinks({ links, version }: { links: DownloadLink[]; version: string }) {
+/** Joins platform links the way the page's language joins a list, so the commas come from Intl. */
+function PlatformLinks({ links, version, locale }: { links: DownloadLink[]; version: string; locale: string }) {
+  const listFormat = new Intl.ListFormat(locale, { type: "conjunction" });
   let next = 0;
   return (
     <>
@@ -57,14 +69,15 @@ function ArrowIcon() {
   );
 }
 
-export function DownloadButton({ release, className = "", variant = "plain" }: DownloadButtonProps) {
+export function DownloadButton({ release, lang, strings: s, className = "", variant = "plain" }: DownloadButtonProps) {
   const [userPlatform, setUserPlatform] = useState<Platform>("unknown");
 
   useEffect(() => {
     setUserPlatform(detectPlatform());
   }, []);
 
-  const plan = getDownloadPlan(variant, userPlatform, release);
+  const locale = htmlLang[lang];
+  const plan = getDownloadPlan(variant, userPlatform, release, s, locale);
   const onInk = variant === "band";
 
   const button = plan.button && (
@@ -105,17 +118,17 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
   const others = (
     <>
       {plan.othersPrefix}
-      <PlatformLinks links={plan.others} version={release.version} />
+      <PlatformLinks links={plan.others} version={release.version} locale={locale} />
     </>
   );
 
-  const phoneSentence = "It runs on a laptop or desktop, not on a phone.";
+  const phoneSentence = s.phone;
   // A phone has nothing to install, so its button goes to the homepage's
   // download list, where the coach can pick the file for their laptop.
   const phoneButton = (
-    <a href="/#download" className="download-btn min-h-11 font-display font-bold text-[1.0625rem]">
+    <a href={localize("/#download", lang)} className="download-btn min-h-11 font-display font-bold text-[1.0625rem]">
       <DownloadIcon />
-      Get it for your laptop
+      {s.phoneButton}
     </a>
   );
 
@@ -149,18 +162,14 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
           {intelLink}
           <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm leading-normal text-warm-700">
             <span>{others}</span>
-            <span>Free &amp; open source</span>
+            <span>{s.free}</span>
           </p>
         </div>
       );
 
     case "band":
       if (plan.phone) {
-        const fileTypes: Record<Desktop, string> = {
-          windows: ".exe",
-          macos: ".dmg, Apple Silicon or Intel",
-          linux: ".deb or .rpm",
-        };
+        const fileTypes = s.fileTypes;
         return (
           <div className={`flex flex-col ${className}`}>
             {plan.others.map((link) => (
@@ -178,7 +187,7 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
               </a>
             ))}
             <p className="mt-4 flex items-center justify-between text-[0.9375rem]">
-              <a href={GITHUB_URL} className="plat inline-flex items-center min-h-11 text-warm-50">View on GitHub</a>
+              <a href={GITHUB_URL} className="plat inline-flex items-center min-h-11 text-warm-50">{s.github}</a>
               <span className="font-mono text-[0.8125rem] text-warm-500">{release.version}</span>
             </p>
           </div>
@@ -192,7 +201,7 @@ export function DownloadButton({ release, className = "", variant = "plain" }: D
               href={GITHUB_URL}
               className="flex items-center justify-center px-[1.125rem] py-3 border border-ink-rule-2 text-warm-50 font-display font-medium text-base transition-colors duration-[120ms] hover:bg-ink-raised"
             >
-              View on GitHub
+              {s.github}
             </a>
           </div>
           {intelLink}

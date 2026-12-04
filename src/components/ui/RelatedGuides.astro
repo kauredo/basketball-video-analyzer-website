@@ -1,21 +1,25 @@
 ---
 // Cross-links between the guide pages so they aren't orphaned and share
-// internal link equity. Pass the current page's path to omit it from the list.
-import { guides } from '../../data/guides';
+// internal link equity. Pass the current page's route to omit it from the list.
+import { t, guideLinks } from '@/i18n';
+import type { Lang, RouteId } from '@/i18n/routes';
 
 interface Props {
-  current?: string;
+  lang: Lang;
+  current?: RouteId;
   title?: string;
   /** Width of the enclosing page's own column, so this nav lines up with it. */
   containerClass?: string;
 }
 
-const { current, title = 'More guides', containerClass = 'max-w-3xl' } = Astro.props;
+const { lang, current, containerClass = 'max-w-3xl' } = Astro.props;
+const s = t(lang).related;
+const { title = s.title } = Astro.props;
 
-const others = guides.filter((g) => g.href !== current);
+const others = guideLinks(lang).filter((g) => g.route !== current);
 ---
 
-<nav aria-label="Related guides" class="py-16 sm:py-20 bg-warm-100">
+<nav aria-label={s.label} class="py-16 sm:py-20 bg-warm-100">
   <div class={`${containerClass} mx-auto px-4 sm:px-10`}>
     <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mb-8">{title}</h2>
     <ul class="space-y-3">

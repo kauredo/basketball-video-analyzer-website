@@ -3,11 +3,17 @@ import '../styles/global.css';
 import Navbar from '../components/ui/Navbar.astro';
 import Footer from '../components/ui/Footer.astro';
 import { pageDates } from '../data/pageDates';
+import { t, fill } from '@/i18n';
+import { langs, routes, path, htmlLang, ogLocale, type Lang, type RouteId } from '@/i18n/routes';
+import { jsonLd } from '@/utils/jsonLd';
 
 import dmSansLatin from '@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2?url';
 import spaceGroteskLatin from '@fontsource-variable/space-grotesk/files/space-grotesk-latin-wght-normal.woff2?url';
 
 export interface Props {
+  lang: Lang;
+  /** This page in src/i18n/routes.ts: its canonical, hreflang and index rule. */
+  route: RouteId;
   title: string;
   fullTitle?: string;
   description?: string;
@@ -15,29 +21,50 @@ export interface Props {
   image?: string;
   imageAlt?: string;
   type?: 'website' | 'article';
-  /** Keeps a page out of the index. Set on 404, which has no business ranking. */
-  noindex?: boolean;
 }
 
+const { lang, route } = Astro.props;
+const m = t(lang).meta;
 const {
   title,
   fullTitle,
-  description = 'Free basketball video analysis tool. Cut, organize, and export game footage. Built by a coach, for coaches.',
+  description = m.description,
   // Dated, because Facebook, LinkedIn and X cache a card by its URL.
   image = '/images/og-image-2026-11.jpg',
-  imageAlt = 'The Basketball Video Analyzer logo and name over a timeline with a rust playhead, and the address basketballvideoanalyzer.com',
+  imageAlt = m.imageAlt,
   type = 'website',
-  noindex = false,
 } = Astro.props;
 
-const pageTitle = fullTitle || `${title} | Basketball Video Analyzer`;
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// Keeps a page out of the index. The 404s have no business ranking.
+const noindex = !routes[route].indexed;
+const here = path(route, lang);
+const pageTitle = fullTitle || fill(m.titleSuffix, { title });
+const canonicalURL = new URL(here, Astro.site);
+const alternate = (l: Lang) => new URL(path(route, l), Astro.site).href;
 const socialImage = new URL(image, Astro.site);
-const dates = type === 'article' ? pageDates[Astro.url.pathname] : undefined;
+const dates = type === 'article' ? pageDates[here] : undefined;
+
+const website = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'Basketball Video Analyzer',
+      url: 'https://basketballvideoanalyzer.com',
+      description: m.website,
+      inLanguage: langs.map((l) => htmlLang[l]),
+      publisher: {
+        '@type': 'Person',
+        name: 'kauredo',
+        url: 'https://github.com/kauredo',
+      },
+    },
+  ],
+};
 ---
 
 <!doctype html>
-<html lang="en" class="motion-safe:scroll-smooth">
+<html lang={htmlLang[lang]} class="motion-safe:scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -46,11 +73,13 @@ const dates = type === 'article' ? pageDates[Astro.url.pathname] : undefined;
     <title>{pageTitle}</title>
     <meta name="title" content={pageTitle} />
     <meta name="description" content={description} />
-    <meta name="keywords" content="basketball video analysis, basketball film breakdown, basketball coaching software, basketball clip organizer, game film editor, basketball scouting tool, free video analysis, open source sports software, basketball play categorizer, basketball video cutter" />
+    <meta name="keywords" content={m.keywords} />
     <meta name="author" content="kauredo" />
     <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
-    <meta name="language" content="en" />
+    <meta name="language" content={htmlLang[lang]} />
     <link rel="canonical" href={canonicalURL} />
+    {langs.map((l) => <link rel="alternate" hreflang={htmlLang[l]} href={alternate(l)} />)}
+    <link rel="alternate" hreflang="x-default" href={alternate('en')} />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content={type} />
@@ -62,6 +91,8 @@ const dates = type === 'article' ? pageDates[Astro.url.pathname] : undefined;
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={imageAlt} />
     <meta property="og:site_name" content="Basketball Video Analyzer" />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    {langs.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
     {dates && <meta property="article:published_time" content={dates.published} />}
     {dates && <meta property="article:modified_time" content={dates.modified} />}
 
@@ -81,24 +112,7 @@ const dates = type === 'article' ? pageDates[Astro.url.pathname] : undefined;
     <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "WebSite",
-            "name": "Basketball Video Analyzer",
-            "url": "https://basketballvideoanalyzer.com",
-            "description": "Free basketball video analysis tool built by a coach, for coaches.",
-            "publisher": {
-              "@type": "Person",
-              "name": "kauredo",
-              "url": "https://github.com/kauredo"
-            }
-          }
-        ]
-      }
-    </script>
+    <script type="application/ld+json" set:html={jsonLd(website)} />
 
     <!-- Preload critical fonts to avoid CSS→font waterfall -->
     <link rel="preload" href={dmSansLatin} as="font" type="font/woff2" crossorigin />
@@ -151,13 +165,13 @@ const dates = type === 'article' ? pageDates[Astro.url.pathname] : undefined;
   </head>
 
   <body>
-    <Navbar />
+    <Navbar lang={lang} route={route} />
 
     <main>
       <slot />
     </main>
 
-    <Footer />
+    <Footer lang={lang} route={route} />
 
     <script>
       import { inject } from "@vercel/analytics";
