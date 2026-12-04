@@ -41,6 +41,22 @@ The interface ships in 11 languages: English, Portuguese, Spanish, French, Itali
 - [Compared with Once Sport Analyser](https://basketballvideoanalyzer.com/vs-once/): Once adds live tagging and tracking for €12 to €72 a month; this does the after-game breakdown free.
 - [Shot charts from game film](https://basketballvideoanalyzer.com/shot-chart/): Click each shot's spot as you clip it, then filter the chart by player, quarter or play.
 
+## Site languages
+
+This site has the same pages in 11 languages. English is at the root, and every other language puts its code in front of the path, so the Spanish scouting guide is https://basketballvideoanalyzer.com/es/scouting/.
+
+- English: https://basketballvideoanalyzer.com/
+- Português: https://basketballvideoanalyzer.com/pt/
+- Español: https://basketballvideoanalyzer.com/es/
+- Français: https://basketballvideoanalyzer.com/fr/
+- Deutsch: https://basketballvideoanalyzer.com/de/
+- Italiano: https://basketballvideoanalyzer.com/it/
+- Slovenščina: https://basketballvideoanalyzer.com/sl/
+- Srpski: https://basketballvideoanalyzer.com/sr/
+- Lietuvių: https://basketballvideoanalyzer.com/lt/
+- Türkçe: https://basketballvideoanalyzer.com/tr/
+- Ελληνικά: https://basketballvideoanalyzer.com/el/
+
 ## Links
 
 - Website: https://basketballvideoanalyzer.com
