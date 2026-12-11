@@ -1204,7 +1204,7 @@
     "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 11 Aralık 2026.",
     "site": {
       "heading": "Bu web sitesinde",
-      "body": "Ziyaretleri iki araç sayar ve hiçbiri tarayıcınızda bir şey saklamaz.",
+      "body": "Ziyaretleri iki harici araç sayar ve hiçbiri tarayıcınızda bir şey saklamaz.",
       "vercel": "{name} sayfayı, yönlendiren siteyi, ülkenizi, tarayıcınızı ve cihaz türünüzü kaydeder. Bir ziyareti, 24 saat sonra atılan bir istek özetiyle (hash) tanır. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Vercel'in açıklaması",

@@ -1204,7 +1204,7 @@
     "intro": "Ta stran ne nastavlja piškotkov in v vašem brskalniku ne shranjuje ničesar. Posodobljeno 11. decembra 2026.",
     "site": {
       "heading": "Na tej spletni strani",
-      "body": "Obiske štejeta dve orodji in nobeno ne shranjuje ničesar v vašem brskalniku.",
+      "body": "Obiske štejeta dve zunanji orodji in nobeno ne shranjuje ničesar v vašem brskalniku.",
       "vercel": "{name} zabeleži stran, napotitveno spletno mesto, vašo državo ter vrsto brskalnika in naprave. Obisk prepozna po zgoščeni vrednosti zahteve, ki se po 24 urah zavrže. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Podrobnosti pri Vercelu",

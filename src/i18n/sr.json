@@ -1204,7 +1204,7 @@
     "intro": "Ovaj sajt ne postavlja kolačiće i ništa ne čuva u vašem pregledaču. Ažurirano 11. decembra 2026.",
     "site": {
       "heading": "Na ovom sajtu",
-      "body": "Dva alata broje posete, i nijedan ne čuva ništa u vašem pregledaču.",
+      "body": "Dva spoljna alata broje posete, i nijedan ne čuva ništa u vašem pregledaču.",
       "vercel": "{name} beleži stranicu, sajt sa kog ste došli, vašu zemlju i vrstu pregledača i uređaja. Posetu prepoznaje po hešu zahteva, koji se odbacuje posle 24 sata. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Detalji o Vercelu",

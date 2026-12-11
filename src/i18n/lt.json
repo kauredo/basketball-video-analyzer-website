@@ -1204,7 +1204,7 @@
     "intro": "Ši svetainė nenaudoja slapukų ir nieko nesaugo jūsų naršyklėje. Atnaujinta 2026 m. gruodžio 11 d.",
     "site": {
       "heading": "Šioje svetainėje",
-      "body": "Apsilankymus skaičiuoja du įrankiai, ir nė vienas nieko nesaugo jūsų naršyklėje.",
+      "body": "Apsilankymus skaičiuoja du išoriniai įrankiai, ir nė vienas nieko nesaugo jūsų naršyklėje.",
       "vercel": "{name} fiksuoja puslapį, iš kurios svetainės atėjote, jūsų šalį, naršyklės ir įrenginio tipą. Apsilankymą jis atpažįsta pagal užklausos maišos reikšmę, kuri ištrinama po 24 valandų. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Vercel informacija",

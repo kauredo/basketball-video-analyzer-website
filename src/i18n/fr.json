@@ -1204,7 +1204,7 @@
     "intro": "Ce site ne pose aucun cookie et ne stocke rien dans votre navigateur. Mis à jour le 11 décembre 2026.",
     "site": {
       "heading": "Sur ce site",
-      "body": "Deux outils comptent les visites, et aucun ne stocke quoi que ce soit dans votre navigateur.",
+      "body": "Deux outils externes comptent les visites, et aucun ne stocke quoi que ce soit dans votre navigateur.",
       "vercel": "{name} enregistre la page, le site d'origine, votre pays, ainsi que votre navigateur et votre type d'appareil. Il reconnaît une visite grâce à un hachage de la requête, effacé au bout de 24 heures. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Les détails de Vercel",

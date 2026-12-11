@@ -1204,7 +1204,7 @@
     "intro": "Questo sito non usa cookie e non salva niente nel tuo browser. Aggiornato il 11 dicembre 2026.",
     "site": {
       "heading": "Su questo sito",
-      "body": "Due strumenti contano le visite, e nessuno dei due salva qualcosa nel tuo browser.",
+      "body": "Due strumenti esterni contano le visite, e nessuno dei due salva qualcosa nel tuo browser.",
       "vercel": "{name} registra la pagina, il sito di provenienza, il tuo paese, e il tipo di browser e di dispositivo. Riconosce una visita da un hash della richiesta che viene eliminato dopo 24 ore. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "I dettagli di Vercel",

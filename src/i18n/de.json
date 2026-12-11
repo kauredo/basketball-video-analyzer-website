@@ -1204,7 +1204,7 @@
     "intro": "Diese Website setzt keine Cookies und speichert nichts in deinem Browser. Aktualisiert am 11. Dezember 2026.",
     "site": {
       "heading": "Auf dieser Website",
-      "body": "Zwei Tools zählen Besuche, und keins von beiden speichert etwas in deinem Browser.",
+      "body": "Zwei externe Tools zählen Besuche, und keins von beiden speichert etwas in deinem Browser.",
       "vercel": "{name} erfasst die Seite, die verweisende Website, dein Land sowie deinen Browser- und Gerätetyp. Einen Besuch erkennt es an einem Hash der Anfrage, der nach 24 Stunden verworfen wird. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Details bei Vercel",

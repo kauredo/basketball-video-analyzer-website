@@ -1204,7 +1204,7 @@
     "intro": "This site sets no cookies and stores nothing in your browser. Updated 11 December 2026.",
     "site": {
       "heading": "On this website",
-      "body": "Two tools count visits, and neither stores anything in your browser.",
+      "body": "Two outside tools count visits, and neither stores anything in your browser.",
       "vercel": "{name} records the page, the referring site, your country, and your browser and device type. It recognises a visit by a hash of the request that is thrown away after 24 hours. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Vercel's details",

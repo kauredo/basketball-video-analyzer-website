@@ -1204,7 +1204,7 @@
     "intro": "Esta web no usa cookies ni guarda nada en tu navegador. Actualizado el 11 de diciembre de 2026.",
     "site": {
       "heading": "En esta web",
-      "body": "Dos herramientas cuentan las visitas, y ninguna guarda nada en tu navegador.",
+      "body": "Dos herramientas externas cuentan las visitas, y ninguna guarda nada en tu navegador.",
       "vercel": "{name} registra la página, la web de procedencia, tu país y el tipo de navegador y de dispositivo. Reconoce una visita por un hash de la petición que se descarta a las 24 horas. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Los detalles de Vercel",
