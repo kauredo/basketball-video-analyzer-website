@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Besplatan alat za video analizu košarke",
-      "fullTitle": "Basketball Video Analyzer | Besplatna video analiza za trenere",
-      "description": "Besplatna video analiza košarke otvorenog koda za trenere. Isecite i označite klipove prečicama, crtajte po snimku i izvezite ih. Windows, macOS i Linux."
+      "fullTitle": "Besplatan softver za video analizu košarke",
+      "description": "Analizirajte košarkaške utakmice na svom laptopu. Označite akcije sa dva tastera, razvrstajte ih po igraču i četvrtini i izvezite klipove. Besplatno za Windows, Mac i Linux."
     },
     "schema": {
       "description": "Besplatna desktop aplikacija otvorenog koda za sečenje, označavanje i izvoz snimaka košarkaških utakmica. Napravio ju je trener, za trenere.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ili Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer ili Hoopsalytics | Lokalno i besplatno",
-      "description": "Hoopsalytics otprema utakmice, njegovi analitičari ih označavaju i vezuju statistiku za snimak. Basketball Video Analyzer je besplatan i snimak čuva kod vas."
+      "fullTitle": "Hoopsalytics: cena, funkcije i besplatna alternativa",
+      "description": "Hoopsalytics šalje cenu imejlom, a njegovi analitičari mogu da označe vaše utakmice. Basketball Video Analyzer je besplatan i snimak ostaje na vašem računaru."
     },
     "schema": {
       "breadcrumb": "ili Hoopsalytics"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer ili Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer ili Once Sport Analyser | Besplatno",
-      "description": "Once Sport Analyser je plaćen, sa označavanjem uživo i automatskim praćenjem igrača. Basketball Video Analyzer je besplatan i pokriva analizu posle utakmice."
+      "fullTitle": "Once Sport Analyser: cena, probni period i besplatna alternativa",
+      "description": "Once Sport Analyser košta od 12 do 72 € mesečno, ima besplatnu probu od 14 dana i označava uživo. Basketball Video Analyzer je besplatan i radi sa snimljenim utakmicama."
     },
     "schema": {
       "breadcrumb": "ili Once Sport Analyser"
