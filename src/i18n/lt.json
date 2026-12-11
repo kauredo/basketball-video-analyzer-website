@@ -1201,7 +1201,7 @@
       "description": "Ką renka ši svetainė ir Basketball Video Analyzer programa: svetainėje apsilankymų skaičius be slapukų, o programa nieko, nebent siunčiate atsiliepimą."
     },
     "h1": "Privatumas",
-    "intro": "Ši svetainė nenaudoja slapukų ir nieko nesaugo jūsų naršyklėje. Atnaujinta 2026 m. lapkričio 16 d.",
+    "intro": "Ši svetainė nenaudoja slapukų ir nieko nesaugo jūsų naršyklėje. Atnaujinta 2026 m. gruodžio 11 d.",
     "site": {
       "heading": "Šioje svetainėje",
       "body": "Apsilankymus skaičiuoja du įrankiai, ir nė vienas nieko nesaugo jūsų naršyklėje.",
@@ -1210,7 +1210,8 @@
       "vercelLink": "Vercel informacija",
       "google": "{name} veikia su išjungta saugykla (sutikimo režimas, visi tipai atmesti), todėl nenaudoja slapukų ir negali atskirti vieno apsilankymo nuo kito. Google vis tiek gauna kiekvieną užklausą su IP adresu ir naršyklės duomenimis ir pagal juos skaičiuoja puslapių peržiūras bei atsisiuntimo mygtuko paspaudimus.",
       "googleName": "Google Analytics",
-      "hosting": "Svetainė talpinama Vercel už Cloudflare, kurios saugo įprastus serverio žurnalus (IP adresą, laiką, puslapį), kad paslauga veiktų ir būtų apsaugota."
+      "hosting": "Svetainė talpinama Vercel už Cloudflare, kurios saugo įprastus serverio žurnalus (IP adresą, laiką, puslapį), kad paslauga veiktų ir būtų apsaugota.",
+      "count": "Serveris taip pat įtraukia kiekvieną atidarytą puslapį į mūsų pačių dienos skaičiavimą. Jis saugo puslapį ir dienos sumą, nieko apie jus: jokio adreso, slapuko ar naršyklės duomenų. Jei apsilankymas ateina iš dirbtinio intelekto asistento, pavyzdžiui, ChatGPT, įrašomas ir asistento pavadinimas."
     },
     "app": {
       "heading": "Programoje",

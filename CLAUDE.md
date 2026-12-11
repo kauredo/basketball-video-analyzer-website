@@ -6,6 +6,7 @@ Astro 5 static site for the free desktop app. The app lives in `../app` (its own
 - Every URL ends in a slash (`trailingSlash: "always"`, plan 001). Internal links and JSON-LD URLs use the slash form.
 - 11 languages (README, Languages). Copy lives in `src/i18n/<code>.json`, never inline in a view; every catalog keeps en.json's keys and `{placeholders}`. `src/i18n/routes.ts` is the one list of pages, and each page is a view in `src/views/` rendered by `src/pages/<slug>.astro` and `src/pages/[lang]/<slug>.astro`. Internal links go through `path()` or `localize()` so they stay in the page's language.
 - `src/data/guides.ts` is the one list of guide pages. Add a page there, in `routes.ts` and in `public/llms.txt`.
+- `middleware.ts` (Vercel Routing Middleware) posts one record per real page load (domain, path, and an AI assistant's host when it referred the visit) to the owner's analytics hub. It needs `PAGE_BEACON_URL` and `AI_BEACON_SECRET` on the Vercel project and does nothing without them. The privacy page's `site.count` paragraph describes it; change both together.
 - A tagged app release pings the Vercel deploy hook, which rebuilds the site with the new version. A push to `main` deploys too.
 - `docs/design-system.md` says who the site is for; `docs/DESIGN.md` holds the tokens (Scorebook: paper and ink, rust on paper and orange on ink, 1px rules). Match them.
 - Copy is read by coaches and by answer engines. Plain sentences, no em dashes, no invented numbers or competitor prices without a source and a date.

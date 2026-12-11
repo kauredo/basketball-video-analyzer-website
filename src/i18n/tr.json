@@ -1201,7 +1201,7 @@
       "description": "Bu site ve Basketball Video Analyzer uygulaması ne toplar: sitede çerezsiz ziyaret sayımı, uygulamada geri bildirim göndermedikçe hiçbir şey."
     },
     "h1": "Gizlilik",
-    "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 16 Kasım 2026.",
+    "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 11 Aralık 2026.",
     "site": {
       "heading": "Bu web sitesinde",
       "body": "Ziyaretleri iki araç sayar ve hiçbiri tarayıcınızda bir şey saklamaz.",
@@ -1210,7 +1210,8 @@
       "vercelLink": "Vercel'in açıklaması",
       "google": "{name} depolama kapalıyken çalışır (onay modu, tüm türler reddedilmiş), bu yüzden çerez koymaz ve bir ziyareti diğerinden ayırt edemez. Google yine de her isteği IP adresi ve tarayıcı bilgileriyle alır ve bunlardan sayfa görüntülemelerini ve indirme düğmesine tıklamaları sayar.",
       "googleName": "Google Analytics",
-      "hosting": "Site Cloudflare arkasında Vercel'de barındırılır; ikisi de hizmeti çalıştırmak ve korumak için olağan sunucu kayıtlarını (IP adresi, saat, sayfa) tutar."
+      "hosting": "Site Cloudflare arkasında Vercel'de barındırılır; ikisi de hizmeti çalıştırmak ve korumak için olağan sunucu kayıtlarını (IP adresi, saat, sayfa) tutar.",
+      "count": "Sunucu ayrıca açtığınız her sayfayı kendi günlük sayımımıza ekler. Sayfayı ve günün toplamını tutar, sizinle ilgili hiçbir şeyi tutmaz: adres, çerez veya tarayıcı bilgisi yok. ChatGPT gibi bir yapay zekâ asistanından gelen ziyaretlerde asistanın adı da kaydedilir."
     },
     "app": {
       "heading": "Uygulamada",

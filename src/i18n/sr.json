@@ -1201,7 +1201,7 @@
       "description": "Šta ovaj sajt i aplikacija Basketball Video Analyzer prikupljaju: brojanje poseta bez kolačića, a iz aplikacije ništa ako ne pošaljete povratnu informaciju."
     },
     "h1": "Privatnost",
-    "intro": "Ovaj sajt ne postavlja kolačiće i ništa ne čuva u vašem pregledaču. Ažurirano 16. novembra 2026.",
+    "intro": "Ovaj sajt ne postavlja kolačiće i ništa ne čuva u vašem pregledaču. Ažurirano 11. decembra 2026.",
     "site": {
       "heading": "Na ovom sajtu",
       "body": "Dva alata broje posete, i nijedan ne čuva ništa u vašem pregledaču.",
@@ -1210,7 +1210,8 @@
       "vercelLink": "Detalji o Vercelu",
       "google": "{name} radi sa isključenim skladištenjem (consent mode, svaka vrsta odbijena), pa ne postavlja kolačiće i ne može da razlikuje jednu posetu od druge. Google ipak prima svaki zahtev, sa IP adresom i podacima o pregledaču, i iz njih broji prikaze stranica i klikove na dugme za preuzimanje.",
       "googleName": "Google Analytics",
-      "hosting": "Sajt je hostovan na Vercelu iza Cloudflarea, koji čuvaju uobičajene serverske logove (IP adresa, vreme, stranica) da bi servis radio i bio zaštićen."
+      "hosting": "Sajt je hostovan na Vercelu iza Cloudflarea, koji čuvaju uobičajene serverske logove (IP adresa, vreme, stranica) da bi servis radio i bio zaštićen.",
+      "count": "Server takođe dodaje svaku stranicu koju otvorite u naše dnevno brojanje. Čuva stranicu i ukupan broj za taj dan, i ništa o vama: ni adresu, ni kolačić, ni podatke o pregledaču. Poseta koja dolazi od AI asistenta, kao što je ChatGPT, beleži i ime asistenta."
     },
     "app": {
       "heading": "U aplikaciji",

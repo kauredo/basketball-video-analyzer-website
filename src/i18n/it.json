@@ -1201,7 +1201,7 @@
       "description": "Cosa raccolgono questo sito e l'app Basketball Video Analyzer: conteggi delle visite senza cookie sul sito, e niente dall'app a meno che tu non invii un feedback."
     },
     "h1": "Privacy",
-    "intro": "Questo sito non usa cookie e non salva niente nel tuo browser. Aggiornato il 16 novembre 2026.",
+    "intro": "Questo sito non usa cookie e non salva niente nel tuo browser. Aggiornato il 11 dicembre 2026.",
     "site": {
       "heading": "Su questo sito",
       "body": "Due strumenti contano le visite, e nessuno dei due salva qualcosa nel tuo browser.",
@@ -1210,7 +1210,8 @@
       "vercelLink": "I dettagli di Vercel",
       "google": "{name} funziona con l'archiviazione disattivata (modalità di consenso, tutti i tipi negati), quindi non usa cookie e non distingue una visita dall'altra. Google riceve comunque ogni richiesta, con l'indirizzo IP e i dati del browser, e da queste conta le pagine viste e i clic sul pulsante di download.",
       "googleName": "Google Analytics",
-      "hosting": "Il sito è ospitato su Vercel dietro Cloudflare, che tengono i normali log del server (indirizzo IP, ora, pagina) per far funzionare e proteggere il servizio."
+      "hosting": "Il sito è ospitato su Vercel dietro Cloudflare, che tengono i normali log del server (indirizzo IP, ora, pagina) per far funzionare e proteggere il servizio.",
+      "count": "Il server aggiunge anche ogni pagina che apri al nostro conteggio giornaliero. Tiene la pagina e il totale del giorno, e niente su di te: nessun indirizzo, nessun cookie, nessun dato del browser. Una visita che arriva da un assistente AI, come ChatGPT, registra anche il nome dell’assistente."
     },
     "app": {
       "heading": "Nell'app",
