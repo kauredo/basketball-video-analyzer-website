@@ -1211,7 +1211,7 @@
       "google": "{name} funciona con el almacenamiento desactivado (modo de consentimiento, todos los tipos denegados), así que no usa cookies y no puede distinguir una visita de la siguiente. Google sigue recibiendo cada petición, con su dirección IP y los datos del navegador, y a partir de ellas cuenta las páginas vistas y los clics en el botón de descarga.",
       "googleName": "Google Analytics",
       "hosting": "La web está alojada en Vercel detrás de Cloudflare, que guardan los registros de servidor habituales (dirección IP, hora, página) para hacer funcionar y proteger el servicio.",
-      "count": "El servidor también suma cada página que abres a nuestro propio recuento diario. Guarda la página y el total del día, y nada sobre ti: ni dirección, ni cookie, ni datos del navegador. Una visita que llega desde un asistente de IA, como ChatGPT, también registra el nombre del asistente."
+      "count": "El servidor también suma cada página que abres a nuestro propio recuento diario. Guarda la página y el total del día, y nada sobre ti: ni dirección, ni cookie, ni datos del navegador. Una visita que llega desde un asistente de IA, como ChatGPT, también registra el nombre del asistente. Cuando el bot de un asistente de IA abre una página, el recuento registra la página y el nombre del bot, y nada sobre ninguna persona."
     },
     "app": {
       "heading": "En la app",

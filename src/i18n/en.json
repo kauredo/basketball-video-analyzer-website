@@ -1211,7 +1211,7 @@
       "google": "{name} runs with storage turned off (consent mode, every type denied), so it sets no cookies and cannot tell one visit from the next. Google still receives each request, with its IP address and browser details, and counts page views and clicks on the download button from them.",
       "googleName": "Google Analytics",
       "hosting": "The site is hosted on Vercel behind Cloudflare, which keep the usual server logs (IP address, time, page) to run and protect the service.",
-      "count": "The server also adds each page you open to our own daily count. It keeps the page and the day’s total, and nothing about you: no address, no cookie, no browser details. A visit that comes from an AI assistant, such as ChatGPT, also records the assistant’s name."
+      "count": "The server also adds each page you open to our own daily count. It keeps the page and the day’s total, and nothing about you: no address, no cookie, no browser details. A visit that comes from an AI assistant, such as ChatGPT, also records the assistant’s name. When an AI assistant’s bot opens a page, the count records the page and the bot’s name, and nothing about a person."
     },
     "app": {
       "heading": "In the app",
