@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Nemokama krepšinio vaizdo analizės programa",
-      "fullTitle": "Basketball Video Analyzer | Nemokama vaizdo analizė treneriams",
-      "description": "Nemokama atvirojo kodo krepšinio vaizdo analizė treneriams. Karpykite ir žymėkite klipus klavišais, pieškite ant vaizdo, eksportuokite. Windows, macOS, Linux."
+      "fullTitle": "Nemokama krepšinio vaizdo analizės programa",
+      "description": "Analizuokite krepšinio rungtynes savo kompiuteryje. Pažymėkite epizodus dviem klavišais, priskirkite žaidėjui ir kėliniui, eksportuokite klipus. Nemokama Windows, Mac ir Linux."
     },
     "schema": {
       "description": "Nemokama atvirojo kodo programa kompiuteriui krepšinio rungtynių vaizdo įrašams karpyti, žymėti ir eksportuoti. Sukūrė treneris treneriams.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ir Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer ir Hoopsalytics | Nemokama ar debesis",
-      "description": "Hoopsalytics įkelia jūsų rungtynes, jas pažymi analitikai, o statistika susieta su vaizdu. Basketball Video Analyzer nemokama, įrašai lieka jūsų kompiuteryje."
+      "fullTitle": "Hoopsalytics: kaina, funkcijos ir nemokama alternatyva",
+      "description": "Hoopsalytics kainą siunčia el. paštu, o jo analitikai gali pažymėti jūsų rungtynes. Basketball Video Analyzer nemokama, vaizdas lieka jūsų kompiuteryje."
     },
     "schema": {
       "breadcrumb": "ir Hoopsalytics"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer ir Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer ir Once Sport Analyser | Nemokamai ar 12–72 €",
-      "description": "Once Sport Analyser yra mokama programa su žymėjimu tiesiogiai ir žaidėjų sekimu. Basketball Video Analyzer nemokama ir skirta analizei po rungtynių."
+      "fullTitle": "Once Sport Analyser: kaina, bandymas ir nemokama alternatyva",
+      "description": "Once Sport Analyser kainuoja 12–72 € per mėnesį, turi 14 dienų nemokamą bandymą ir žymi tiesiogiai. Basketball Video Analyzer nemokama ir dirba su įrašytomis rungtynėmis."
     },
     "schema": {
       "breadcrumb": "ir Once Sport Analyser"

@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Δωρεάν εργαλείο ανάλυσης βίντεο μπάσκετ",
-      "fullTitle": "Basketball Video Analyzer | Δωρεάν ανάλυση βίντεο μπάσκετ",
-      "description": "Δωρεάν ανάλυση βίντεο μπάσκετ ανοιχτού κώδικα για προπονητές. Κόψτε κλιπ με συντομεύσεις, σχεδιάστε πάνω στο βίντεο, εξαγάγετε. Windows, macOS, Linux."
+      "fullTitle": "Δωρεάν λογισμικό ανάλυσης βίντεο μπάσκετ",
+      "description": "Αναλύστε αγώνες μπάσκετ στο λάπτοπ σας. Σημειώστε φάσεις με δύο πλήκτρα, ταξινομήστε τες ανά παίκτη και περίοδο και εξαγάγετε κλιπ. Δωρεάν για Windows, Mac και Linux."
     },
     "schema": {
       "description": "Δωρεάν εφαρμογή υπολογιστή ανοιχτού κώδικα για κοπή, σήμανση και εξαγωγή βίντεο αγώνων μπάσκετ. Φτιαγμένη από προπονητή, για προπονητές.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ή Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer ή Hoopsalytics | Σύγκριση",
-      "description": "Το Hoopsalytics ανεβάζει τους αγώνες σας, αναλυτές τους σημαίνουν και κάθε στατιστικό ανοίγει βίντεο. Αυτό είναι δωρεάν και μένει στον υπολογιστή σας."
+      "fullTitle": "Hoopsalytics: τιμή, λειτουργίες και δωρεάν εναλλακτική",
+      "description": "Το Hoopsalytics στέλνει τιμή με email και οι αναλυτές του μπορούν να σημειώσουν τους αγώνες σας. Το Basketball Video Analyzer είναι δωρεάν και το βίντεο μένει σε εσάς."
     },
     "schema": {
       "breadcrumb": "σε σύγκριση με το Hoopsalytics"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer ή Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer ή Once | Δωρεάν ή €12 έως €72/μήνα",
-      "description": "Το Once Sport Analyser σημαίνει επί πληρωμή, και ζωντανά, με αυτόματη παρακολούθηση παικτών. Το Basketball Video Analyzer κάνει δωρεάν την ανάλυση μετά."
+      "fullTitle": "Once Sport Analyser: τιμή, δοκιμή και δωρεάν εναλλακτική",
+      "description": "Το Once Sport Analyser κοστίζει €12 έως €72 τον μήνα, έχει δωρεάν δοκιμή 14 ημερών και σημειώνει ζωντανά. Το Basketball Video Analyzer είναι δωρεάν για βιντεοσκοπημένους αγώνες."
     },
     "schema": {
       "breadcrumb": "σε σύγκριση με το Once Sport Analyser"

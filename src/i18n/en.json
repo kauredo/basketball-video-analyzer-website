@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Free Basketball Video Analysis Tool",
-      "fullTitle": "Basketball Video Analyzer | Free Video Analysis Software for Coaches",
-      "description": "Free, open-source basketball video analysis for coaches. Cut and tag clips with keyboard shortcuts, draw on the film, and export them. Windows, macOS and Linux."
+      "fullTitle": "Free Basketball Video Analysis Software for Coaches",
+      "description": "Break down basketball game film on your laptop. Mark plays with two keys, tag them by player and quarter, and export clips. Free for Windows, Mac and Linux."
     },
     "schema": {
       "description": "A free, open-source desktop app for cutting, tagging and exporting basketball game film. Built by a coach, for coaches.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local and Free vs Cloud Stats",
-      "description": "Hoopsalytics uploads your games, has analysts tag them and links every stat to video. Basketball Video Analyzer is free and keeps the film on your computer."
+      "fullTitle": "Hoopsalytics Pricing, Features and a Free Alternative",
+      "description": "Hoopsalytics quotes prices by email and can have its analysts tag your games. Basketball Video Analyzer is free, and the film stays on your computer."
     },
     "schema": {
       "breadcrumb": "vs Hoopsalytics"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer vs Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Free vs €12 to €72 a Month",
-      "description": "Once Sport Analyser is a paid desktop tagger with live tagging and automatic player tracking. Basketball Video Analyzer is free and covers the after-the-game breakdown."
+      "fullTitle": "Once Sport Analyser: Price, Trial and a Free Alternative",
+      "description": "Once Sport Analyser costs €12 to €72 a month, has a 14-day free trial and tags games live. Basketball Video Analyzer is free and works on recorded games."
     },
     "schema": {
       "breadcrumb": "vs Once Sport Analyser"

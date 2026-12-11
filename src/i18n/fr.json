@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Logiciel gratuit d'analyse vidéo de basket",
-      "fullTitle": "Basketball Video Analyzer | Analyse vidéo gratuite pour entraîneurs",
-      "description": "Analyse vidéo de basket gratuite et open source. Découpez et classez vos clips au clavier, dessinez sur l'image, exportez. Windows, macOS et Linux."
+      "fullTitle": "Logiciel gratuit d'analyse vidéo de basket",
+      "description": "Analysez vos matchs de basket sur votre ordinateur. Marquez les actions avec deux touches, classez-les par joueur et quart-temps, exportez les clips. Gratuit sur Windows, Mac et Linux."
     },
     "schema": {
       "description": "Une application de bureau gratuite et open source pour découper, classer et exporter les vidéos de matchs de basket. Conçue par un entraîneur, pour les entraîneurs.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer vs Hoopsalytics | Local et gratuit ou stats dans le cloud",
-      "description": "Hoopsalytics reçoit vos matchs, les fait coder et relie chaque stat à la vidéo. Basketball Video Analyzer est gratuit et garde la vidéo chez vous."
+      "fullTitle": "Hoopsalytics : prix, fonctionnalités et alternative gratuite",
+      "description": "Hoopsalytics envoie ses prix par e-mail et peut faire coder vos matchs par ses analystes. Basketball Video Analyzer est gratuit et la vidéo reste sur votre ordinateur."
     },
     "schema": {
       "breadcrumb": "vs Hoopsalytics"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer vs Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer vs Once Sport Analyser | Gratuit ou de 12 à 72 € par mois",
-      "description": "Once Sport Analyser est payant, avec codage en direct et suivi automatique des joueurs. Basketball Video Analyzer est gratuit et couvre l'après-match."
+      "fullTitle": "Once Sport Analyser : prix, essai et alternative gratuite",
+      "description": "Once Sport Analyser coûte de 12 à 72 € par mois, propose 14 jours d'essai gratuit et code en direct. Basketball Video Analyzer est gratuit et traite les matchs enregistrés."
     },
     "schema": {
       "breadcrumb": "vs Once Sport Analyser"

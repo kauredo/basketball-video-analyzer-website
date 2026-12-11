@@ -106,8 +106,8 @@
   "home": {
     "meta": {
       "title": "Ücretsiz Basketbol Video Analiz Programı",
-      "fullTitle": "Basketball Video Analyzer | Ücretsiz Basketbol Video Analizi",
-      "description": "Antrenörler için ücretsiz, açık kaynak basketbol video analizi. Kısayollarla klip kesin, etiketleyin, üzerine çizin, dışa aktarın. Windows, macOS, Linux."
+      "fullTitle": "Ücretsiz Basketbol Video Analiz Yazılımı",
+      "description": "Basketbol maçlarını kendi bilgisayarınızda analiz edin. Pozisyonları iki tuşla işaretleyin, oyuncu ve çeyreğe göre etiketleyin, klipleri dışa aktarın. Windows, Mac ve Linux için ücretsiz."
     },
     "schema": {
       "description": "Basketbol maç videolarını kesmek, etiketlemek ve dışa aktarmak için ücretsiz, açık kaynak bir masaüstü uygulaması. Bir antrenör tarafından, antrenörler için yapıldı.",
@@ -991,8 +991,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ve Hoopsalytics",
-      "fullTitle": "Basketball Video Analyzer ve Hoopsalytics | Yerel ve Ücretsiz mi, Bulut mu",
-      "description": "Hoopsalytics maçlarınızı yükler, analistlerine etiketletir, her istatistiği videoya bağlar. Basketball Video Analyzer ücretsiz, video sizde kalır."
+      "fullTitle": "Hoopsalytics: Fiyat, Özellikler ve Ücretsiz Alternatif",
+      "description": "Hoopsalytics fiyatı e-postayla bildirir ve maçlarınızı analistlerine etiketletebilir. Basketball Video Analyzer ücretsizdir, video bilgisayarınızda kalır."
     },
     "schema": {
       "breadcrumb": "Hoopsalytics karşılaştırması"
@@ -1094,8 +1094,8 @@
   "vsOnce": {
     "meta": {
       "title": "Basketball Video Analyzer ve Once Sport Analyser",
-      "fullTitle": "Basketball Video Analyzer ve Once Sport Analyser | Ücretsiz mi, Aylık 12-72 € mu",
-      "description": "Once Sport Analyser, canlı etiketleme ve oyuncu takibi sunan ücretli bir masaüstü aracı. Basketball Video Analyzer maç sonrası analiz için ücretsiz."
+      "fullTitle": "Once Sport Analyser: Fiyat, Deneme ve Ücretsiz Alternatif",
+      "description": "Once Sport Analyser aylık 12-72 €, 14 günlük ücretsiz denemesi var ve canlı etiketleme yapar. Basketball Video Analyzer ücretsizdir ve kayıtlı maçlarla çalışır."
     },
     "schema": {
       "breadcrumb": "Once Sport Analyser karşılaştırması"
