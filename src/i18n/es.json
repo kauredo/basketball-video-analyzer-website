@@ -1201,16 +1201,17 @@
       "description": "Qué recogen esta web y la app Basketball Video Analyzer: visitas contadas sin cookies en la web, y nada de la app salvo que envíes comentarios."
     },
     "h1": "Privacidad",
-    "intro": "Esta web no usa cookies ni guarda nada en tu navegador. Actualizado el 16 de noviembre de 2026.",
+    "intro": "Esta web no usa cookies ni guarda nada en tu navegador. Actualizado el 11 de diciembre de 2026.",
     "site": {
       "heading": "En esta web",
-      "body": "Dos herramientas cuentan las visitas, y ninguna guarda nada en tu navegador.",
+      "body": "Dos herramientas externas cuentan las visitas, y ninguna guarda nada en tu navegador.",
       "vercel": "{name} registra la página, la web de procedencia, tu país y el tipo de navegador y de dispositivo. Reconoce una visita por un hash de la petición que se descarta a las 24 horas. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Los detalles de Vercel",
       "google": "{name} funciona con el almacenamiento desactivado (modo de consentimiento, todos los tipos denegados), así que no usa cookies y no puede distinguir una visita de la siguiente. Google sigue recibiendo cada petición, con su dirección IP y los datos del navegador, y a partir de ellas cuenta las páginas vistas y los clics en el botón de descarga.",
       "googleName": "Google Analytics",
-      "hosting": "La web está alojada en Vercel detrás de Cloudflare, que guardan los registros de servidor habituales (dirección IP, hora, página) para hacer funcionar y proteger el servicio."
+      "hosting": "La web está alojada en Vercel detrás de Cloudflare, que guardan los registros de servidor habituales (dirección IP, hora, página) para hacer funcionar y proteger el servicio.",
+      "count": "El servidor también suma cada página que abres a nuestro propio recuento diario. Guarda la página y el total del día, y nada sobre ti: ni dirección, ni cookie, ni datos del navegador. Una visita que llega desde un asistente de IA, como ChatGPT, también registra el nombre del asistente."
     },
     "app": {
       "heading": "En la app",

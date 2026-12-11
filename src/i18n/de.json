@@ -1201,16 +1201,17 @@
       "description": "Was diese Website und die App Basketball Video Analyzer erfassen: Besuchszahlen ohne Cookies auf der Website, aus der App nichts, außer du sendest Feedback."
     },
     "h1": "Datenschutz",
-    "intro": "Diese Website setzt keine Cookies und speichert nichts in deinem Browser. Aktualisiert am 16. November 2026.",
+    "intro": "Diese Website setzt keine Cookies und speichert nichts in deinem Browser. Aktualisiert am 11. Dezember 2026.",
     "site": {
       "heading": "Auf dieser Website",
-      "body": "Zwei Tools zählen Besuche, und keins von beiden speichert etwas in deinem Browser.",
+      "body": "Zwei externe Tools zählen Besuche, und keins von beiden speichert etwas in deinem Browser.",
       "vercel": "{name} erfasst die Seite, die verweisende Website, dein Land sowie deinen Browser- und Gerätetyp. Einen Besuch erkennt es an einem Hash der Anfrage, der nach 24 Stunden verworfen wird. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Details bei Vercel",
       "google": "{name} läuft mit abgeschaltetem Speicher (Consent Mode, alle Typen abgelehnt), setzt also keine Cookies und kann einen Besuch nicht vom nächsten unterscheiden. Google erhält trotzdem jede Anfrage, mit IP-Adresse und Browserdetails, und zählt daraus Seitenaufrufe und Klicks auf den Download-Button.",
       "googleName": "Google Analytics",
-      "hosting": "Die Website wird bei Vercel hinter Cloudflare gehostet, die die üblichen Server-Logs (IP-Adresse, Uhrzeit, Seite) speichern, um den Dienst zu betreiben und zu schützen."
+      "hosting": "Die Website wird bei Vercel hinter Cloudflare gehostet, die die üblichen Server-Logs (IP-Adresse, Uhrzeit, Seite) speichern, um den Dienst zu betreiben und zu schützen.",
+      "count": "Der Server zählt außerdem jede Seite, die du öffnest, in unserer eigenen Tagesstatistik. Er speichert die Seite und die Tagessumme, und nichts über dich: keine Adresse, kein Cookie, keine Browserdetails. Bei einem Besuch über einen KI-Assistenten wie ChatGPT speichert er auch den Namen des Assistenten."
     },
     "app": {
       "heading": "In der App",

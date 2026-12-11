@@ -1201,16 +1201,17 @@
       "description": "Kaj zbirata ta stran in aplikacija Basketball Video Analyzer: štetje obiskov brez piškotkov, iz aplikacije pa nič, razen povratnih informacij."
     },
     "h1": "Zasebnost",
-    "intro": "Ta stran ne nastavlja piškotkov in v vašem brskalniku ne shranjuje ničesar. Posodobljeno 16. novembra 2026.",
+    "intro": "Ta stran ne nastavlja piškotkov in v vašem brskalniku ne shranjuje ničesar. Posodobljeno 11. decembra 2026.",
     "site": {
       "heading": "Na tej spletni strani",
-      "body": "Obiske štejeta dve orodji in nobeno ne shranjuje ničesar v vašem brskalniku.",
+      "body": "Obiske štejeta dve zunanji orodji in nobeno ne shranjuje ničesar v vašem brskalniku.",
       "vercel": "{name} zabeleži stran, napotitveno spletno mesto, vašo državo ter vrsto brskalnika in naprave. Obisk prepozna po zgoščeni vrednosti zahteve, ki se po 24 urah zavrže. {link}.",
       "vercelName": "Vercel Web Analytics",
       "vercelLink": "Podrobnosti pri Vercelu",
       "google": "{name} deluje z izklopljeno shrambo (način privolitve, vse vrste zavrnjene), zato ne nastavlja piškotkov in ne loči enega obiska od drugega. Google vseeno prejme vsako zahtevo z naslovom IP in podatki o brskalniku ter iz njih šteje oglede strani in klike na gumb za prenos.",
       "googleName": "Google Analytics",
-      "hosting": "Stran gostuje pri Vercelu za Cloudflarom, ki hranita običajne strežniške dnevnike (naslov IP, čas, stran) za delovanje in zaščito storitve."
+      "hosting": "Stran gostuje pri Vercelu za Cloudflarom, ki hranita običajne strežniške dnevnike (naslov IP, čas, stran) za delovanje in zaščito storitve.",
+      "count": "Strežnik vsako stran, ki jo odprete, prišteje tudi k našemu dnevnemu štetju. Hrani stran in dnevni seštevek, o vas pa nič: ne naslova, ne piškotka, ne podatkov o brskalniku. Pri obisku, ki pride od pomočnika AI, kot je ChatGPT, zabeleži tudi ime pomočnika."
     },
     "app": {
       "heading": "V aplikaciji",
