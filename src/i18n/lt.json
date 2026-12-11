@@ -1211,7 +1211,7 @@
       "google": "{name} veikia su išjungta saugykla (sutikimo režimas, visi tipai atmesti), todėl nenaudoja slapukų ir negali atskirti vieno apsilankymo nuo kito. Google vis tiek gauna kiekvieną užklausą su IP adresu ir naršyklės duomenimis ir pagal juos skaičiuoja puslapių peržiūras bei atsisiuntimo mygtuko paspaudimus.",
       "googleName": "Google Analytics",
       "hosting": "Svetainė talpinama Vercel už Cloudflare, kurios saugo įprastus serverio žurnalus (IP adresą, laiką, puslapį), kad paslauga veiktų ir būtų apsaugota.",
-      "count": "Serveris taip pat įtraukia kiekvieną atidarytą puslapį į mūsų pačių dienos skaičiavimą. Jis saugo puslapį ir dienos sumą, nieko apie jus: jokio adreso, slapuko ar naršyklės duomenų. Jei apsilankymas ateina iš dirbtinio intelekto asistento, pavyzdžiui, ChatGPT, įrašomas ir asistento pavadinimas."
+      "count": "Serveris taip pat įtraukia kiekvieną atidarytą puslapį į mūsų pačių dienos skaičiavimą. Jis saugo puslapį ir dienos sumą, nieko apie jus: jokio adreso, slapuko ar naršyklės duomenų. Jei apsilankymas ateina iš dirbtinio intelekto asistento, pavyzdžiui, ChatGPT, įrašomas ir asistento pavadinimas. Kai dirbtinio intelekto asistento robotas atidaro puslapį, įrašomas puslapis ir roboto pavadinimas, nieko apie žmogų."
     },
     "app": {
       "heading": "Programoje",

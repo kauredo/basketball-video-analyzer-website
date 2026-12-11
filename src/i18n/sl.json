@@ -1211,7 +1211,7 @@
       "google": "{name} deluje z izklopljeno shrambo (način privolitve, vse vrste zavrnjene), zato ne nastavlja piškotkov in ne loči enega obiska od drugega. Google vseeno prejme vsako zahtevo z naslovom IP in podatki o brskalniku ter iz njih šteje oglede strani in klike na gumb za prenos.",
       "googleName": "Google Analytics",
       "hosting": "Stran gostuje pri Vercelu za Cloudflarom, ki hranita običajne strežniške dnevnike (naslov IP, čas, stran) za delovanje in zaščito storitve.",
-      "count": "Strežnik vsako stran, ki jo odprete, prišteje tudi k našemu dnevnemu štetju. Hrani stran in dnevni seštevek, o vas pa nič: ne naslova, ne piškotka, ne podatkov o brskalniku. Pri obisku, ki pride od pomočnika AI, kot je ChatGPT, zabeleži tudi ime pomočnika."
+      "count": "Strežnik vsako stran, ki jo odprete, prišteje tudi k našemu dnevnemu štetju. Hrani stran in dnevni seštevek, o vas pa nič: ne naslova, ne piškotka, ne podatkov o brskalniku. Pri obisku, ki pride od pomočnika AI, kot je ChatGPT, zabeleži tudi ime pomočnika. Ko stran odpre bot pomočnika AI, štetje zabeleži stran in ime bota, o osebi pa nič."
     },
     "app": {
       "heading": "V aplikaciji",
