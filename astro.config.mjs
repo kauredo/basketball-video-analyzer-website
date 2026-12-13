@@ -1,7 +1,7 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import tailwind from "@astrojs/tailwind";
-import react from "@astrojs/react";
+import preact from "@astrojs/preact";
 import sitemap from "@astrojs/sitemap";
 import { pageDates } from "./src/data/pageDates.ts";
 import { langs, htmlLang } from "./src/i18n/routes.ts";
@@ -18,7 +18,9 @@ export default defineConfig({
     tailwind({
       configFile: "./tailwind.config.cjs",
     }),
-    react(),
+    // preact/compat renders DownloadButton.tsx (written against React's API)
+    // and a page with the island loads 28 KB of JS where React's loaded 198 KB.
+    preact({ compat: true }),
     sitemap({
       // English at /, every other language under /<code>/. The sitemap writes
       // the hreflang alternates for all eleven from this map.
@@ -49,15 +51,6 @@ export default defineConfig({
       // (13 pages, English and [lang]) made two overlapping chunks, and every
       // page blocked on both.
       cssCodeSplit: false,
-      // Rollup options for better tree shaking
-      rollupOptions: {
-        output: {
-          manualChunks: {
-            // Separate vendor chunks for better caching
-            vendor: ['react', 'react-dom'],
-          },
-        },
-      },
     },
   },
 });

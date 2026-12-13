@@ -9,7 +9,11 @@
       "@/components/*": ["src/components/*"],
       "@/layouts/*": ["src/layouts/*"],
       "@/utils/*": ["src/utils/*"],
-      "@/types/*": ["src/types/*"]
-    }
+      "@/types/*": ["src/types/*"],
+      "react": ["./node_modules/preact/compat/"],
+      "react-dom": ["./node_modules/preact/compat/"]
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact"
   }
 }
