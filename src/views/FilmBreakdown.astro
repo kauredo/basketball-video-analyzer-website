@@ -5,6 +5,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import { DownloadButton } from '@/components/features/DownloadButton';
 import RelatedGuides from '@/components/ui/RelatedGuides.astro';
 import ProductShot from '@/components/ui/ProductShot.astro';
+import PageFaq from '@/components/ui/PageFaq.astro';
 import cuttingImg from '@/assets/screenshots/video-cutting-interface.png';
 import scoreboardImg from '@/assets/screenshots/scoreboard-review.png';
 import { getCachedLatestRelease } from '@/utils/cache';
@@ -19,11 +20,24 @@ const [statsBefore, statsAfter] = split(p.pass3.stats, 'link');
 
 const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
 
+// Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
+const faq = p.faq;
+
 const url = new URL(path('filmBreakdown', lang), Astro.site).href;
 const dates = pageDates[path('filmBreakdown', lang)];
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "FAQPage",
+      "url": url,
+      "mainEntity": faq.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a },
+      })),
+      "inLanguage": htmlLang[lang]
+    },
     {
       "@type": "Article",
       "headline": p.schema.headline,
@@ -154,6 +168,8 @@ const schema = {
       <p class="text-warm-700 leading-relaxed mb-5">
         {statsBefore}<a href="https://www.basketballstatsapp.com/?utm_source=basketballvideoanalyzer&amp;utm_medium=website&amp;utm_campaign=film-breakdown" class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900">{p.pass3.statsLink}</a>{statsAfter}
       </p>
+
+      <PageFaq lang={lang} faq={p.faq} />
 
       <div class="mt-12 pt-8 border-t border-warm-300">
         <h2 class="font-display text-2xl font-bold text-warm-900 mb-4">{p.cta.heading}</h2>

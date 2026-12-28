@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "Kaip greitai analizuoti rungtynių įrašą",
-      "fullTitle": "Kaip greitai analizuoti rungtynių įrašą | Basketball Video Analyzer",
+      "fullTitle": "Kaip analizuoti ir išskaidyti krepšinio rungtynių įrašą",
       "description": "Paprasta eiga krepšinio klipams iš rungtynių įrašo karpyti, žymėti ir eksportuoti, su visu klavišų sąrašu. Nemokama ir atvirojo kodo."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "Jei iš tų pačių rungtynių norite ir skaičių, statistika yra atskiras darbas. {link}, to paties kūrėjo programa, renka ją tiesiogiai nuo suolo telefonu ar planšete.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "Kaip kompiuteryje pažymėti epizodus ir iškirpti klipus iš krepšinio rungtynių įrašo?",
+        "a": "Basketball Video Analyzer programoje sukurkite projektą, atverkite rungtynių failą ir paspauskite tarpą, kad paleistumėte. Paspauskite Z ten, kur epizodas prasideda, ir M ten, kur baigiasi, pasirinkite kategorijas bei žaidėjus ir išsaugokite klipą. Baigę eksportuokite ir gausite po aplanką kiekvienai kategorijai. Programa nemokama Windows, macOS ir Linux sistemose."
+      },
+      {
+        "q": "Kaip nemokamai analizuoti krepšinio rungtynių įrašą?",
+        "a": "Pažymėkite epizodus Basketball Video Analyzer programoje ir atverkite Statistiką. Ji suskaičiuoja klipus pagal kategoriją, kėlinį ir žaidėją bei nubraižo metimų žemėlapį iš metimų, kurių vietą pažymėjote. Viską galite išsaugoti kaip žvalgybos ataskaitą PDF formatu. Programa nemokama, atvirojo kodo ir veikia be interneto su jūsų kompiuteryje esančiais vaizdo failais."
+      }
+    ],
     "cta": {
       "heading": "Išbandykite šią eigą",
       "body": "Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Jūsų įrašai lieka jūsų kompiuteryje."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ir Hoopsalytics",
-      "fullTitle": "Hoopsalytics: kaina, funkcijos ir nemokama alternatyva",
-      "description": "Hoopsalytics kainą siunčia el. paštu, o jo analitikai gali pažymėti jūsų rungtynes. Basketball Video Analyzer nemokama, vaizdas lieka jūsų kompiuteryje."
+      "fullTitle": "Hoopsalytics alternatyvos ir kainos mažam klubui",
+      "description": "Hoopsalytics alternatyvos mažam klubui, kiek jos kainuoja, ir nemokama programa, su kuria vaizdas lieka jūsų kompiuteryje."
     },
     "schema": {
       "breadcrumb": "ir Hoopsalytics"
@@ -1072,6 +1082,14 @@
       "heading": "Kuri tinka jums",
       "body": "Jei norite pilnos statistikos neleisdami vakarų žymėjimui, o jūsų žaidėjai ir jų šeimos turi žiūrėti iš bet kur, paprašykite Hoopsalytics pasiūlymo. Jei geriau patys pažymėtumėte jums svarbius epizodus, laikytumėte įrašus savo kompiuteryje ir nieko nemokėtumėte, tai daro šis įrankis."
     },
+    "others": {
+      "heading": "Kitos Hoopsalytics alternatyvos mažam klubui",
+      "sportstories": "{name} paslaugos komanda pati pažymi kiekvieną epizodą jūsų įkeltame vaizde ir grąžina rungtynių statistiką, metimų žemėlapius ir geriausių momentų klipus. Krepšinis kainuoja $10 už rungtynes AAU ir klubų komandoms, $12 mokyklų ir FIBA iki 18 metų komandoms bei $15 universitetų, profesionalų ir suaugusiųjų komandoms, dar $5 per mėnesį už komandą.",
+      "sportsvisio": "{name} dirbtiniu intelektu iš įkelto rungtynių vaizdo padaro statistiką ir geriausių momentų klipus. Skelbiamos kainos galioja JAV rinkai: Base kainuoja $149 per mėnesį su 5 rungtynėmis, o Coach $750 per sezoną su 20. Papildomos rungtynės apmokamos atskirai. Yra ir nemokamas bandomasis laikotarpis.",
+      "longomatch": "{name} yra žymėjimo programa, skirta Windows ir macOS, kurioje rungtynes koduojate patys. Nemokamas Basic planas leidžia vieną projektą su 50 įvykių, o Coach planas kainuoja 5 € per mėnesį arba 50 € per metus.",
+      "basketballStats": "{name}, sukurta to paties kūrėjo kaip ir ši programa, gyvai fiksuoja statistiką telefone ar planšetėje o vaizdo failų nekarpo. Starter planas nemokamas, su pilna penkių naujausių rungtynių statistika, o Coach pradine kaina kainuoja $59.99 per metus.",
+      "checked": "Kiekvienas pavadinimas veda į gamintojo puslapį, iš kurio paimti duomenys, patikrinti 2026 m. gruodžio 28 d."
+    },
     "faq": [
       {
         "q": "Kiek kainuoja Hoopsalytics?",
@@ -1084,6 +1102,10 @@
       {
         "q": "Kas žymi rungtynes?",
         "a": "Hoopsalytics siūlo, kad jūsų rungtynes užfiksuotų jos analitikai, arba galite jas žymėti patys. Basketball Video Analyzer programoje epizodus žymite patys klaviatūros klavišais."
+      },
+      {
+        "q": "Kokios yra Hoopsalytics alternatyvos mažam klubui?",
+        "a": "SportStories komanda pažymi jūsų vaizdą nuo $10 už rungtynes ir $5 per mėnesį už komandą, SportsVisio tai daro dirbtiniu intelektu nuo $149 per mėnesį JAV, o LongoMatch yra programa, kurioje žymite patys, su ribotu nemokamu planu. Basketball Stats App, sukurta šios programos kūrėjo, gyvai fiksuoja statistiką rungtynių metu. Basketball Video Analyzer nemokama Windows, macOS ir Linux sistemose, o vaizdą žymite patys (kainos patikrintos 2026 m. gruodžio 28 d.)."
       }
     ],
     "cta": {

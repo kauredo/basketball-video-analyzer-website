@@ -13,7 +13,7 @@ npm run build     # the only gate; there is no lint or typecheck script
 npm run preview
 ```
 
-Five small test files cover the release-asset parser, platform detection, the page-date table, the guide list and the language catalogs: `node --experimental-strip-types --test src/utils/assets.test.ts src/utils/platform.test.ts src/data/pageDates.test.ts src/data/guides.test.ts src/i18n/catalogs.test.ts`.
+Six small test files cover the release-asset parser, platform detection, the page-date table, the guide list, the language catalogs and the analytics snippet: `node --experimental-strip-types --test src/utils/assets.test.ts src/utils/platform.test.ts src/data/pageDates.test.ts src/data/guides.test.ts src/i18n/catalogs.test.ts src/utils/gtag.test.ts`.
 
 After a build, `node scripts/check-i18n.mjs` checks every page in `dist/` for its `<html lang>`, one canonical, hreflang links for all eleven languages plus x-default, and links that stay in the page's language.
 

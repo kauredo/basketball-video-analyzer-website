@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "Spielvideos schnell analysieren",
-      "fullTitle": "Basketball-Spielvideos schnell analysieren | Basketball Video Analyzer",
+      "fullTitle": "Basketball-Spielvideo analysieren und Szenen schneiden",
       "description": "Ein einfacher Ablauf zum Schneiden, Taggen und Exportieren von Basketball-Clips aus Spielaufnahmen, mit allen Tastenkürzeln. Kostenlos und Open Source."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "Wenn du aus demselben Spiel auch die Zahlen willst, ist die Statistik eine eigene Aufgabe. {link} vom selben Entwickler erfasst sie live von der Bank auf Handy oder Tablet.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "Wie tagge ich Spielzüge und schneide Clips aus einem Basketball-Spielvideo auf meinem Computer?",
+        "a": "Leg in Basketball Video Analyzer ein Projekt an, öffne die Spieldatei und starte die Wiedergabe mit der Leertaste. Drück Z, wo ein Spielzug beginnt, und M, wo er endet, wähle Kategorien und Spieler und speichere den Clip. Wenn du fertig bist, exportiere, und du bekommst einen Ordner pro Kategorie. Die App ist unter Windows, macOS und Linux kostenlos."
+      },
+      {
+        "q": "Wie kann ich Basketball-Spielvideos kostenlos analysieren?",
+        "a": "Tagge die Spielzüge in Basketball Video Analyzer und öffne dann die Statistik. Sie zählt deine Clips nach Kategorie, Viertel und Spieler und zeichnet eine Wurfkarte aus den Würfen, deren Position du markiert hast. Alles zusammen kannst du als Scouting-Bericht im PDF-Format speichern. Die App ist kostenlos, Open Source und arbeitet offline mit Videodateien auf deinem Rechner."
+      }
+    ],
     "cta": {
       "heading": "Probier den Ablauf aus",
       "body": "Basketball Video Analyzer ist kostenlos und Open Source, für Windows, macOS und Linux. Deine Videos bleiben auf deinem Computer."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer vs. Hoopsalytics",
-      "fullTitle": "Hoopsalytics: Preise, Funktionen und kostenlose Alternative",
-      "description": "Hoopsalytics nennt Preise per E-Mail und lässt deine Spiele auf Wunsch von Analysten taggen. Basketball Video Analyzer ist kostenlos, das Video bleibt auf deinem Rechner."
+      "fullTitle": "Hoopsalytics-Alternativen und Preise für kleine Vereine",
+      "description": "Alternativen zu Hoopsalytics für kleine Vereine, was sie kosten, und eine kostenlose App, bei der das Video auf deinem Rechner bleibt."
     },
     "schema": {
       "breadcrumb": "vs. Hoopsalytics"
@@ -1072,6 +1082,14 @@
       "heading": "Was zu dir passt",
       "body": "Wenn du vollständige Statistiken willst, ohne deine Abende mit Taggen zu verbringen, und deine Spieler und ihre Familien von überall schauen sollen, frag bei Hoopsalytics ein Angebot an. Wenn du die Spielzüge, die dir wichtig sind, lieber selbst taggst, das Video auf deinem eigenen Rechner behältst und nichts zahlst, macht dieses Tool genau das."
     },
+    "others": {
+      "heading": "Weitere Hoopsalytics-Alternativen für kleine Vereine",
+      "sportstories": "Bei {name} taggt das Team des Anbieters jeden Spielzug in dem Video, das du hochlädst, und du bekommst Box-Scores, Wurfkarten und Highlight-Clips zurück. Basketball kostet $10 pro Spiel für AAU- und Vereinsteams, $12 für Middle School, High School und U18 FIBA und $15 für College-, Profi- und Erwachsenenteams, dazu $5 im Monat pro Team.",
+      "sportsvisio": "{name} macht mit KI aus dem hochgeladenen Spielvideo einen Box-Score und Highlight-Clips. Die veröffentlichten Preise gelten für den US-Markt: Base kostet $149 im Monat mit 5 Spielen, Coach $750 pro Saison mit 20. Weitere Spiele werden einzeln bezahlt. Es gibt auch eine kostenlose Testphase.",
+      "longomatch": "{name} ist ein Tagging-Programm für Windows und macOS, in dem du das Spiel selbst codierst. Der kostenlose Basic-Tarif erlaubt ein Projekt mit 50 Ereignissen, der Coach-Tarif kostet 5 € im Monat oder 50 € im Jahr.",
+      "basketballStats": "{name}, vom selben Entwickler wie diese App, erfasst Statistiken live auf Handy oder Tablet und schneidet keine Videodateien. Der Starter-Tarif ist kostenlos, mit vollständiger Statistik für deine fünf neuesten Spiele, Coach kostet zum Startpreis $59.99 im Jahr.",
+      "checked": "Jeder Name führt zur Seite des Anbieters, von der die Angaben stammen, geprüft am 28. Dezember 2026."
+    },
     "faq": [
       {
         "q": "Was kostet Hoopsalytics?",
@@ -1084,6 +1102,10 @@
       {
         "q": "Wer taggt die Spiele?",
         "a": "Hoopsalytics bietet an, deine Spiele von seinen Analysten auswerten zu lassen, oder du taggst sie selbst. In Basketball Video Analyzer taggst du die Spielzüge selbst per Tastenkürzel."
+      },
+      {
+        "q": "Welche Alternativen zu Hoopsalytics gibt es für kleine Vereine?",
+        "a": "Bei SportStories taggt das Team des Anbieters dein Video ab $10 pro Spiel plus $5 im Monat pro Team, SportsVisio macht das mit KI ab $149 im Monat in den USA, und LongoMatch ist ein Programm, in dem du selbst taggst, mit einem begrenzten Gratistarif. Basketball Stats App, vom Entwickler dieser App, erfasst Statistiken live während des Spiels. Basketball Video Analyzer ist unter Windows, macOS und Linux kostenlos, und du taggst das Video selbst (Preise geprüft am 28. Dezember 2026)."
       }
     ],
     "cta": {

@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "Maç Videosu Hızlıca Nasıl Analiz Edilir",
-      "fullTitle": "Basketbol Maç Videosu Hızlı Analiz | Basketball Video Analyzer",
+      "fullTitle": "Basketbol Maç Videosu Nasıl Analiz Edilir ve Bölünür",
       "description": "Maç kaydından basketbol kliplerini kesmek, etiketlemek ve dışa aktarmak için basit bir akış ve tüm klavye kısayolları. Ücretsiz ve açık kaynak."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "Aynı maçın sayılarını da istiyorsanız istatistik ayrı bir iş. Aynı geliştiricinin {link} uygulaması, istatistikleri yedek kulübesinden telefon veya tabletle canlı kaydeder.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "Bilgisayarımda basketbol maç videosundan oyunları nasıl etiketleyip klip keserim?",
+        "a": "Basketball Video Analyzer'da bir proje oluşturun, maç dosyasını açın ve oynatmak için Boşluk tuşuna basın. Oyunun başladığı yerde Z'ye, bittiği yerde M'ye basın, kategorileri ve oyuncuları seçip klibi kaydedin. İşiniz bitince dışa aktarın; her kategori için bir klasör alırsınız. Uygulama Windows, macOS ve Linux'ta ücretsizdir."
+      },
+      {
+        "q": "Basketbol maç videosunu ücretsiz nasıl analiz edebilirim?",
+        "a": "Oyunları Basketball Video Analyzer'da etiketleyin, sonra İstatistik'i açın. Klipleri kategoriye, periyoda ve oyuncuya göre sayar ve yerini işaretlediğiniz şutlardan bir şut haritası çizer. Hepsini PDF scouting raporu olarak kaydedebilirsiniz. Uygulama ücretsiz ve açık kaynaktır, bilgisayarınızdaki video dosyalarıyla internetsiz çalışır."
+      }
+    ],
     "cta": {
       "heading": "Bu akışı deneyin",
       "body": "Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Videolarınız bilgisayarınızda kalır."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ve Hoopsalytics",
-      "fullTitle": "Hoopsalytics: Fiyat, Özellikler ve Ücretsiz Alternatif",
-      "description": "Hoopsalytics fiyatı e-postayla bildirir ve maçlarınızı analistlerine etiketletebilir. Basketball Video Analyzer ücretsizdir, video bilgisayarınızda kalır."
+      "fullTitle": "Küçük Kulüpler İçin Hoopsalytics Alternatifleri ve Fiyatlar",
+      "description": "Küçük bir kulüp için Hoopsalytics alternatifleri, her birinin fiyatı ve videoyu bilgisayarınızda tutan ücretsiz bir uygulama."
     },
     "schema": {
       "breadcrumb": "Hoopsalytics karşılaştırması"
@@ -1072,6 +1082,14 @@
       "heading": "Hangisi size uyar",
       "body": "Akşamlarınızı etiketlemeye harcamadan eksiksiz istatistik istiyorsanız ve oyuncularınızla aileleri her yerden izleyebilmeliyse Hoopsalytics'ten teklif isteyin. Önemsediğiniz oyunları kendiniz etiketlemeyi, videoyu kendi bilgisayarınızda tutmayı ve hiçbir şey ödememeyi tercih ediyorsanız bu araç bunu yapar."
     },
+    "others": {
+      "heading": "Küçük bir kulüp için diğer Hoopsalytics alternatifleri",
+      "sportstories": "{name} hizmetinde, yüklediğiniz videodaki her oyunu şirketin kendi ekibi etiketler ve size maç istatistikleri, şut haritaları ve öne çıkan an klipleri gönderir. Basketbolda maç başı AAU ve kulüp takımları için $10, ortaokul, lise ve FIBA 18 yaş altı takımları için $12, üniversite, profesyonel ve yetişkin takımları için $15; ayrıca takım başına aylık $5 ödenir.",
+      "sportsvisio": "{name}, yüklediğiniz maç videosunu yapay zekâ ile istatistik tablosuna ve öne çıkan an kliplerine dönüştürür. Yayımlanan fiyatlar ABD pazarı içindir: Base 5 maç dahil aylık $149, Coach ise 20 maç dahil sezonluk $750. Fazla maçlar tek tek ücretlendirilir. Ücretsiz deneme de sunuluyor.",
+      "longomatch": "{name}, maçı kendinizin kodladığı, Windows ve macOS için bir etiketleme programıdır. Ücretsiz Basic planı 50 olaylık tek bir projeye izin verir; Coach planı aylık 5 € veya yıllık 50 €.",
+      "basketballStats": "Bu uygulamayla aynı geliştiricinin yaptığı {name}, istatistikleri telefonda veya tablette canlı kaydeder ve video dosyalarını kesmez. Starter planı ücretsizdir ve en yeni beş maçınızın tam istatistiklerini içerir; Coach lansman fiyatıyla yıllık $59.99.",
+      "checked": "Her ad, bilgilerin alındığı üretici sayfasına bağlanır; 28 Aralık 2026'da kontrol edildi."
+    },
     "faq": [
       {
         "q": "Hoopsalytics ne kadar?",
@@ -1084,6 +1102,10 @@
       {
         "q": "Maçları kim etiketler?",
         "a": "Hoopsalytics maçlarınızı analistlerinin işlemesini teklif eder, isterseniz kendiniz de etiketleyebilirsiniz. Basketball Video Analyzer'da oyunları klavye kısayollarıyla kendiniz etiketlersiniz."
+      },
+      {
+        "q": "Küçük bir kulüp için Hoopsalytics alternatifleri nelerdir?",
+        "a": "SportStories ekibi videonuzu maç başı $10 ve takım başına aylık $5'tan başlayan fiyatla etiketler, SportsVisio bunu ABD'de aylık $149'dan başlayan fiyatla yapay zekâyla yapar, LongoMatch ise kendiniz etiketlediğiniz, sınırlı ücretsiz planı olan bir programdır. Bu uygulamanın geliştiricisinden Basketball Stats App, maç sırasında canlı istatistik tutar. Basketball Video Analyzer Windows, macOS ve Linux'ta ücretsizdir ve videoyu siz etiketlersiniz (fiyatlar 28 Aralık 2026'da kontrol edildi)."
       }
     ],
     "cta": {

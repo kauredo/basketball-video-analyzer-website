@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "Kako hitro analizirati posnetek tekme",
-      "fullTitle": "Hitra analiza posnetka košarkarske tekme | Basketball Video Analyzer",
+      "fullTitle": "Kako analizirati in razrezati video košarkarske tekme",
       "description": "Preprost postopek za rezanje, označevanje in izvoz košarkarskih posnetkov s posnetka tekme, s celotnim seznamom tipkovnih bližnjic. Brezplačno in odprtokodno."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "Če želite s iste tekme tudi številke, je statistika ločeno delo. {link} istega razvijalca jih beleži v živo s klopi na telefonu ali tablici.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "Kako na računalniku označim akcije in izrežem posnetke iz videa košarkarske tekme?",
+        "a": "V Basketball Video Analyzer ustvarite projekt, odprite datoteko tekme in za predvajanje pritisnite preslednico. Pritisnite Z, kjer se akcija začne, in M, kjer se konča, izberite kategorije in igralce ter shranite posnetek. Ko končate, izvozite in dobite mapo za vsako kategorijo. Aplikacija je brezplačna v sistemih Windows, macOS in Linux."
+      },
+      {
+        "q": "Kako lahko brezplačno analiziram video košarkarske tekme?",
+        "a": "Označite akcije v Basketball Video Analyzer in odprite Statistiko. Ta prešteje posnetke po kategoriji, četrtini in igralcu ter nariše karto metov iz metov, katerim ste označili mesto. Vse skupaj lahko shranite kot skavtsko poročilo v PDF. Aplikacija je brezplačna in odprtokodna ter deluje brez povezave z video datotekami na vašem računalniku."
+      }
+    ],
     "cta": {
       "heading": "Preizkusite postopek",
       "body": "Basketball Video Analyzer je brezplačen in odprtokoden, za Windows, macOS in Linux. Vaši posnetki ostanejo na vašem računalniku."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer ali Hoopsalytics",
-      "fullTitle": "Hoopsalytics: cena, funkcije in brezplačna alternativa",
-      "description": "Hoopsalytics pošlje ceno po e-pošti, njegovi analitiki pa lahko označijo vaše tekme. Basketball Video Analyzer je brezplačen, video pa ostane na vašem računalniku."
+      "fullTitle": "Alternative za Hoopsalytics in cene za majhne klube",
+      "description": "Alternative za Hoopsalytics za majhen klub, koliko stanejo, in brezplačna aplikacija, pri kateri video ostane na vašem računalniku."
     },
     "schema": {
       "breadcrumb": "ali Hoopsalytics"
@@ -1072,6 +1082,14 @@
       "heading": "Katero vam ustreza",
       "body": "Če želite celotno statistiko, ne da bi večere porabili za označevanje, in naj vaši igralci in njihove družine gledajo od koder koli, zaprosite Hoopsalytics za ponudbo. Če raje sami označite akcije, ki so vam pomembne, posnetke obdržite na svojem računalniku in nič ne plačate, to orodje naredi prav to."
     },
+    "others": {
+      "heading": "Druge alternative za Hoopsalytics za majhen klub",
+      "sportstories": "Pri {name} vsako akcijo v naloženem videu označi ekipa ponudnika, vi pa dobite statistiko tekme, karte metov in posnetke najboljših akcij. Košarka stane $10 na tekmo za ekipe AAU in klubske ekipe, $12 za osnovne in srednje šole ter FIBA do 18 let in $15 za univerzitetne, profesionalne in članske ekipe, poleg tega pa $5 na mesec na ekipo.",
+      "sportsvisio": "{name} z umetno inteligenco iz naloženega videa tekme naredi statistiko in posnetke najboljših akcij. Objavljene cene veljajo za trg ZDA: Base stane $149 na mesec s 5 vključenimi tekmami, Coach pa $750 na sezono z 20. Dodatne tekme se plačajo posamično. Na voljo je tudi brezplačen preizkus.",
+      "longomatch": "{name} je program za označevanje za Windows in macOS, v katerem tekmo kodirate sami. Brezplačni paket Basic dovoli en projekt s 50 dogodki, paket Coach pa stane 5 € na mesec ali 50 € na leto.",
+      "basketballStats": "{name}, od istega razvijalca kot ta aplikacija, beleži statistiko v živo na telefonu ali tablici in ne reže video datotek. Paket Starter je brezplačen, s celotno statistiko za vaših pet zadnjih tekem, Coach pa po uvodni ceni stane $59.99 na leto.",
+      "checked": "Vsako ime vodi na ponudnikovo stran, s katere so podatki, preverjeni 28. decembra 2026."
+    },
     "faq": [
       {
         "q": "Koliko stane Hoopsalytics?",
@@ -1084,6 +1102,10 @@
       {
         "q": "Kdo označi tekme?",
         "a": "Hoopsalytics ponuja, da vaše tekme obdelajo njihovi analitiki, lahko pa jih označite sami. V Basketball Video Analyzer akcije označite sami s tipkovnimi bližnjicami."
+      },
+      {
+        "q": "Katere so alternative za Hoopsalytics za majhen klub?",
+        "a": "Pri SportStories vaš video označi ekipa ponudnika od $10 na tekmo in $5 na mesec na ekipo, SportsVisio to naredi z umetno inteligenco od $149 na mesec v ZDA, LongoMatch pa je program, v katerem označujete sami, z omejenim brezplačnim paketom. Basketball Stats App, od razvijalca te aplikacije, beleži statistiko v živo med tekmo. Basketball Video Analyzer je brezplačen v sistemih Windows, macOS in Linux, video pa označite sami (cene preverjene 28. decembra 2026)."
       }
     ],
     "cta": {
