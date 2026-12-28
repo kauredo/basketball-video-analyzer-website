@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Basketball-Spielvideos auf deinem eigenen Laptop analysieren.",
-    "intro": "Ich bin Basketballtrainer. Ich hatte es satt, mich in VLC durch Spielaufnahmen zu spulen, also habe ich diese kostenlose Videoanalyse-Software gebaut. Spielzüge markieren, Clips ordnen, Ordner exportieren. Das war's.",
+    "intro": "Ich bin Basketballtrainer. Ich hatte es satt, mich in VLC durch Spielaufnahmen zu spulen, also habe ich diese kostenlose Software für Basketball-Videoanalyse gebaut. Spielzüge markieren, Clips ordnen, Ordner exportieren. Das war's.",
     "video": {
       "label": "Demovideo",
       "heading": "So sieht es aus",
@@ -137,7 +137,6 @@
       "tag": "Taggen",
       "study": "Analyse",
       "scout": "Scouting",
-      "selectProject": "Projekt auswählen",
       "stats": "Statistik",
       "settings": "Einstellungen",
       "markIn": "Anfang setzen (Z)",
@@ -146,8 +145,7 @@
       "hint": "Drücke {key} am Ende der Aktion.",
       "markOut": "Ende setzen (M)",
       "clear": "Markierungen löschen (Esc)",
-      "captionWide": "Der Videobereich, die Zeitleiste und die Markier-Buttons. Z setzt den Anfang eines Clips, M das Ende.",
-      "captionNarrow": "Das Video und die Markier-Buttons. Z setzt den Anfang eines Clips, M das Ende."
+      "captionWide": "Der Videobereich, die Zeitleiste und die Markier-Buttons. Z setzt den Anfang eines Clips, M das Ende."
     },
     "features": {
       "heading": "Was es kann",

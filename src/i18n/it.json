@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analizza i video delle partite di basket sul tuo portatile.",
-    "intro": "Sono un allenatore di basket. Ero stanco di scorrere i video delle partite in VLC, così ho creato questo strumento gratuito di analisi video. Segna le azioni, organizza le clip, esporta le cartelle. Tutto qui.",
+    "intro": "Sono un allenatore di basket. Ero stanco di scorrere i video delle partite in VLC, così ho creato questo software gratuito per l'analisi video del basket. Segna le azioni, organizza le clip, esporta le cartelle. Tutto qui.",
     "video": {
       "label": "Video dimostrativo",
       "heading": "Guardalo all'opera",
@@ -137,7 +137,6 @@
       "tag": "Taglio",
       "study": "Studio",
       "scout": "Scouting",
-      "selectProject": "Seleziona progetto",
       "stats": "Statistiche",
       "settings": "Impostazioni",
       "markIn": "Segna inizio (Z)",
@@ -146,8 +145,7 @@
       "hint": "Premi {key} dove finisce l'azione.",
       "markOut": "Segna fine (M)",
       "clear": "Cancella marcatori (Esc)",
-      "captionWide": "Il riquadro del video, la barra di scorrimento e i comandi per segnare. Z segna l'inizio di una clip, M la fine.",
-      "captionNarrow": "Il video e i comandi per segnare. Z segna l'inizio di una clip, M la fine."
+      "captionWide": "Il riquadro del video, la barra di scorrimento e i comandi per segnare. Z segna l'inizio di una clip, M la fine."
     },
     "features": {
       "heading": "Cosa fa",

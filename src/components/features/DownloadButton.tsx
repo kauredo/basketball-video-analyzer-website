@@ -159,11 +159,11 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
 
     case "hero":
       return (
-        <div className={`flex flex-col items-start ${className}`}>
+        <div className={`flex flex-col items-start max-sm:[&>.download-btn]:self-stretch ${className}`}>
           {plan.phone ? (
             <>
-              <p className="mb-3 text-base leading-normal text-warm-900">{phoneSentence}</p>
               {phoneButton}
+              <p className="mt-3 text-base leading-normal text-warm-900">{phoneSentence}</p>
             </>
           ) : button}
           {alternateLink}

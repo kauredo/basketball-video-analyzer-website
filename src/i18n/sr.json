@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analizirajte snimke košarkaških utakmica na svom laptopu.",
-    "intro": "Ja sam košarkaški trener. Dosadilo mi je da premotavam snimke utakmica u VLC-u, pa sam napravio ovaj besplatni alat za video analizu. Označite akcije, organizujte klipove, izvezite fascikle. To je sve.",
+    "intro": "Ja sam košarkaški trener. Dosadilo mi je da premotavam snimke utakmica u VLC-u, pa sam napravio ovaj besplatni softver za video analizu košarke. Označite akcije, organizujte klipove, izvezite fascikle. To je sve.",
     "video": {
       "label": "Demo snimak",
       "heading": "Pogledajte kako radi",
@@ -137,17 +137,15 @@
       "tag": "Označi",
       "study": "Analiza",
       "scout": "Skaut",
-      "selectProject": "Izaberi projekat",
       "stats": "Statistika",
       "settings": "Podešavanja",
       "markIn": "Početna tačka (Z)",
       "markInAt": "Početna tačka:",
       "duration": "Trajanje:",
-      "hint": "Pritisnite {key} tamo gde se akcija završava.",
+      "hint": "{key} završava akciju.",
       "markOut": "Završna tačka (M)",
       "clear": "Obriši tačke (Esc)",
-      "captionWide": "Okno sa snimkom, traka za premotavanje i kontrole za označavanje. Z označava početak klipa, M kraj.",
-      "captionNarrow": "Snimak i kontrole za označavanje. Z označava početak klipa, M kraj."
+      "captionWide": "Okno sa snimkom, traka za premotavanje i kontrole za označavanje. Z označava početak klipa, M kraj."
     },
     "features": {
       "heading": "Šta radi",

@@ -96,7 +96,7 @@
     "windowsWarning": "Windows lahko prikaže opozorilo, ker namestitveni program ni digitalno podpisan. Kliknite »Več informacij« in nato »Vseeno zaženi«.",
     "alsoFor": "Tudi za",
     "phone": "Deluje na prenosniku ali namiznem računalniku, ne na telefonu.",
-    "phoneButton": "Prenesite ga za prenosnik",
+    "phoneButton": "Prenesite jo za prenosnik",
     "free": "Brezplačno in odprtokodno",
     "github": "Poglej na GitHubu",
     "fileTypes": {
@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analizirajte posnetke košarkarskih tekem na svojem prenosniku.",
-    "intro": "Sem košarkarski trener. Naveličal sem se previjanja posnetkov tekem v VLC, zato sem naredil to brezplačno orodje za video analizo. Označite akcije, uredite posnetke, izvozite mape. To je vse.",
+    "intro": "Sem košarkarski trener. Naveličal sem se previjanja posnetkov tekem v VLC, zato sem naredil to brezplačno programsko opremo za video analizo košarke. Označite akcije, uredite posnetke, izvozite mape. To je vse.",
     "video": {
       "label": "Predstavitveni video",
       "heading": "Poglejte, kako deluje",
@@ -137,17 +137,15 @@
       "tag": "Označi",
       "study": "Študij",
       "scout": "Skavt",
-      "selectProject": "Izberi projekt",
       "stats": "Statistika",
       "settings": "Nastavitve",
       "markIn": "Začetna oznaka (Z)",
       "markInAt": "Začetna oznaka:",
       "duration": "Trajanje:",
-      "hint": "Pritisnite {key}, kjer se akcija konča.",
+      "hint": "{key} konča akcijo.",
       "markOut": "Končna oznaka (M)",
       "clear": "Počisti oznake (Esc)",
-      "captionWide": "Okno z videom, drsnik in kontrolniki za označevanje. Z označi začetek posnetka, M konec.",
-      "captionNarrow": "Video in kontrolniki za označevanje. Z označi začetek posnetka, M konec."
+      "captionWide": "Okno z videom, drsnik in kontrolniki za označevanje. Z označi začetek posnetka, M konec."
     },
     "features": {
       "heading": "Kaj zna",

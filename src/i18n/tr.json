@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Basketbol maç videolarını kendi dizüstü bilgisayarınızda analiz edin.",
-    "intro": "Ben bir basketbol antrenörüyüm. Maç kayıtlarını VLC'de ileri geri sarmaktan bıktım ve bu ücretsiz video analiz programını yaptım. Oyunları işaretleyin, klipleri düzenleyin, klasörleri dışa aktarın. Hepsi bu.",
+    "intro": "Ben bir basketbol antrenörüyüm. Maç kayıtlarını VLC'de ileri geri sarmaktan bıktım ve bu ücretsiz basketbol video analiz yazılımını yaptım. Oyunları işaretleyin, klipleri düzenleyin, klasörleri dışa aktarın. Hepsi bu.",
     "video": {
       "label": "Tanıtım videosu",
       "heading": "Nasıl çalıştığını görün",
@@ -137,17 +137,15 @@
       "tag": "Etiket",
       "study": "İnceleme",
       "scout": "Keşif",
-      "selectProject": "Proje Seç",
       "stats": "İstatistik",
       "settings": "Ayarlar",
       "markIn": "Başlangıç İşaretle (Z)",
       "markInAt": "Başlangıç:",
       "duration": "Süre:",
-      "hint": "Oyunun bittiği yerde {key} tuşuna basın.",
+      "hint": "{key}: pozisyon sonu.",
       "markOut": "Bitiş İşaretle (M)",
       "clear": "İşaretleri Temizle (Esc)",
-      "captionWide": "Video bölmesi, ilerleme çubuğu ve işaretleme kontrolleri. Z klibin başlangıcını, M bitişini işaretler.",
-      "captionNarrow": "Video ve işaretleme kontrolleri. Z klibin başlangıcını, M bitişini işaretler."
+      "captionWide": "Video bölmesi, ilerleme çubuğu ve işaretleme kontrolleri. Z klibin başlangıcını, M bitişini işaretler."
     },
     "features": {
       "heading": "Ne yapar",

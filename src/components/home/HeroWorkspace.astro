@@ -13,14 +13,16 @@ const h = t(lang).home.hero;
 const [hintBefore, hintAfter] = split(h.hint, 'key');
 
 // Scrub bar positions as fractions of the game. The playhead covers 40 seconds
-// of game in a 40 second loop, so it moves at playback speed.
+// of game in a 40 second loop, so it moves at playback speed. The marked span is
+// widened: 18 seconds to scale would be a hairline.
 const ANIMATED_SECONDS = 40;
 const game = toSeconds(demoGame.duration);
 const markIn = toSeconds(demoGame.markIn);
 const at = markIn + demoGame.markedSeconds;
 const fraction = (seconds: number) => (seconds / game).toFixed(4);
 const markLength = formatLength(demoGame.markedSeconds);
-const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fraction(at + ANIMATED_SECONDS)}; --loop: ${ANIMATED_SECONDS}s`;
+const shownAt = markIn + game * 0.04;
+const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(shownAt)}; --end: ${fraction(shownAt + ANIMATED_SECONDS)}; --loop: ${ANIMATED_SECONDS}s`;
 ---
 
 <figure class="hero-fig" style={scrubVars}>
@@ -42,7 +44,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
         </span>
         <span class="grow"></span>
         <span class="tools">
-          <span class="tool"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6.5h6l2 2h10v10H3z"/></svg>{h.selectProject}</span>
+          <span class="icon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 6.5h6l2 2h10v10H3z"/></svg></span>
           <span class="sep"></span>
           <span class="icon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M15 5v14"/></svg></span>
           <span class="icon icon-on"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 14h18"/><path d="M3 14h18v5H3z" fill="currentColor" stroke="none" opacity=".55"/></svg></span>
@@ -59,7 +61,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
           alt=""
           class="vid-img"
           widths={[480, 800, 1200]}
-          sizes="(min-width: 768px) 747px, 100vw"
+          sizes="(min-width: 768px) 940px, 100vw"
           format="webp"
           loading="eager"
           fetchpriority="high"
@@ -76,6 +78,8 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
       </div>
 
       <div class="markrow">
+        <!-- Phone timeline: not to scale, an 18 second mark on the whole game would be a hairline. -->
+        <span class="mk-mini mono"><span class="mini-track"><span class="mini-mark"></span></span><span class="hot">{demoGame.markIn} – {formatLength(at)}</span></span>
         <span class="mk-in"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4H8v16h6"/></svg>{h.markIn}</span>
         <span class="mk-read mono"><span class="muted">{h.markInAt}</span> <span class="hot">{demoGame.markIn}</span><span class="muted gap">{h.duration}</span> <span class="hot">{markLength}</span></span>
         <span class="mk-hint">{hintBefore}<span class="kc">M</span>{hintAfter}</span>
@@ -84,10 +88,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
       </div>
     </div>
   </div>
-  <figcaption class="caption">
-    <span class="wide-only">{h.captionWide}</span>
-    <span class="narrow-only">{h.captionNarrow}</span>
-  </figcaption>
+  <figcaption class="caption wide-only">{h.captionWide}</figcaption>
 </figure>
 
 <style>
@@ -292,7 +293,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     background: var(--text);
   }
 
-  /* Phone: Mark In and Mark Out on one line, the readout and the hint under them. */
+  /* Phone: a short timeline with the mark on it, then Mark In and Mark Out. */
   .markrow {
     display: flex;
     flex-wrap: wrap;
@@ -301,30 +302,72 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     padding: 12px 12px 14px;
     border-top: 1px solid var(--rule);
   }
+  .mk-mini {
+    flex-basis: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+  }
+  .mini-track {
+    flex: 1;
+    height: 2px;
+    position: relative;
+    background: var(--rule-2);
+  }
+  /* The In bracket, the marked line and the playhead, as on the full scrub bar. */
+  .mini-mark {
+    position: absolute;
+    left: 42%;
+    width: 22%;
+    top: 0;
+    height: 2px;
+    background: var(--accent);
+  }
+  .mini-mark::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -6px;
+    width: 4px;
+    height: 10px;
+    border: 2px solid var(--accent);
+    border-right: 0;
+  }
+  .mini-mark::after {
+    content: "";
+    position: absolute;
+    right: -5px;
+    top: -4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--text);
+  }
   .mk-in,
   .mk-out {
+    flex: 1;
+    justify-content: center;
     height: 32px;
     display: flex;
     align-items: center;
     gap: 6px;
     white-space: nowrap;
   }
+  /* Plain labels on a phone, so the drawing does not ask to be tapped. */
   .mk-in {
     padding: 0 12px 0 9px;
-    border: 1px solid var(--accent);
     color: var(--accent);
     font-weight: 500;
   }
   .mk-out {
     margin-left: 8px;
-    padding: 0 13px 0 10px;
-    background: var(--accent);
-    color: var(--ground);
-    font-weight: 600;
+    padding: 0 12px 0 9px;
+    color: var(--accent);
+    font-weight: 500;
   }
   .mk-read {
-    order: 8;
-    width: 100%;
+    display: none;
     font-size: 12px;
   }
   .muted {
@@ -338,8 +381,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     margin-left: 10px;
   }
   .mk-hint {
-    order: 9;
-    width: 100%;
+    display: none;
     color: var(--text-2);
     font-size: 12px;
     line-height: 1.5;
@@ -368,7 +410,7 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
 
   .caption {
     margin: 0;
-    padding-top: 0.75rem;
+    padding-top: 0.5rem;
     font-size: 0.875rem;
     line-height: 1.5;
     color: theme("colors.warm.700");
@@ -389,18 +431,23 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     .wide-only {
       display: flex;
     }
-    .caption .wide-only {
-      display: inline;
+    .caption {
+      display: block;
+      padding-top: 0.75rem;
     }
-    .narrow-only {
+    .mk-mini {
       display: none;
     }
+    .mk-in,
+    .mk-out {
+      flex: none;
+    }
+    .mk-in {
+      border: 1px solid var(--accent);
+    }
+    /* Cropped while stacked, so the copy and the button are not pushed down. */
     .vid {
       aspect-ratio: auto;
-      height: 420px;
-    }
-    .vid :global(.vid-img) {
-      width: 747px;
       height: 420px;
     }
     .markrow {
@@ -411,19 +458,26 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
     }
     .mk-out {
       margin-left: 14px;
+      padding: 0 13px 0 10px;
+      border: 0;
+      background: var(--accent);
+      color: var(--ground);
+      font-weight: 600;
       order: 3;
     }
     .mk-read {
+      display: inline;
       order: 1;
-      width: auto;
       margin-left: 12px;
     }
+    /* The one item allowed to wrap, so longer languages stay inside the drawing. */
     .mk-hint {
+      display: block;
       order: 2;
-      width: auto;
+      min-width: 0;
       margin-left: 14px;
-      white-space: nowrap;
-      line-height: inherit;
+      white-space: normal;
+      line-height: 1.35;
     }
     .mk-clear {
       order: 4;
@@ -443,7 +497,11 @@ const scrubVars = `--in: ${fraction(markIn)}; --at: ${fraction(at)}; --end: ${fr
   /* From xl the copy sits beside it. */
   @media (min-width: 1280px) {
     .hero-fig {
-      --z: 0.8404;
+      --z: 0.75;
+    }
+    .vid {
+      aspect-ratio: 16 / 9;
+      height: auto;
     }
   }
 

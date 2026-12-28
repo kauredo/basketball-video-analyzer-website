@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analysez la vidéo de vos matchs de basket sur votre propre ordinateur.",
-    "intro": "Je suis entraîneur de basket. J'en avais assez de faire défiler les vidéos de match dans VLC, alors j'ai créé cet outil d'analyse vidéo gratuit. Marquez les actions, classez les clips, exportez les dossiers. C'est tout.",
+    "intro": "Je suis entraîneur de basket. J'en avais assez de faire défiler les vidéos de match dans VLC, alors j'ai créé ce logiciel gratuit d'analyse vidéo de basket. Marquez les actions, classez les clips, exportez les dossiers. C'est tout.",
     "video": {
       "label": "Vidéo de démonstration",
       "heading": "Voyez-le en action",
@@ -137,17 +137,15 @@
       "tag": "Découpe",
       "study": "Étude",
       "scout": "Scouting",
-      "selectProject": "Sélectionner un projet",
       "stats": "Stats",
       "settings": "Réglages",
       "markIn": "Point d'entrée (Z)",
       "markInAt": "Point d'entrée :",
       "duration": "Durée :",
-      "hint": "Appuyez sur {key} là où l'action se termine.",
+      "hint": "{key} termine l'action.",
       "markOut": "Point de sortie (M)",
       "clear": "Effacer les points (Échap)",
-      "captionWide": "Le panneau vidéo, la barre de lecture et les commandes de marquage. Z marque le début d'un clip, M marque la fin.",
-      "captionNarrow": "La vidéo et les commandes de marquage. Z marque le début d'un clip, M marque la fin."
+      "captionWide": "Le panneau vidéo, la barre de lecture et les commandes de marquage. Z marque le début d'un clip, M marque la fin."
     },
     "features": {
       "heading": "Ce qu'il fait",
