@@ -92,6 +92,8 @@
     "plain": "Preuzmi",
     "appleSilicon": "Apple Silicon (M1 ili noviji)",
     "intel": "Intel Mac? Preuzmite Intel verziju",
+    "rpm": "Fedora ili Red Hat? Preuzmite .rpm",
+    "windowsWarning": "Windows može prikazati upozorenje jer instalacija nije digitalno potpisana. Kliknite na „Više informacija“, pa na „Ipak pokreni“.",
     "alsoFor": "Takođe za",
     "phone": "Radi na laptopu ili stonom računaru, ne na telefonu.",
     "phoneButton": "Nabavite za laptop",
@@ -308,7 +310,7 @@
         },
         {
           "q": "Da li radi na Macu i Windowsu?",
-          "a": "Da, i na Linuxu. Windows 10 ili noviji dobija .exe instalaciju. Na macOS 11 ili novijem postoje dve slike diska: BasketballVideoAnalyzer.dmg za Apple Silicon (M1 ili noviji) i BasketballVideoAnalyzer-x64.dmg za Intel Mac računare. Linux dobija .deb ili .rpm paket, za x64 ili arm64."
+          "a": "Da, i na Linuxu. Windows 10 ili noviji dobija .exe instalaciju. Instalacija nije digitalno potpisana, pa Windows SmartScreen može prikazati upozorenje: kliknite na „Više informacija“, pa na „Ipak pokreni“. Na macOS 11 ili novijem postoje dve slike diska: BasketballVideoAnalyzer.dmg za Apple Silicon (M1 ili noviji) i BasketballVideoAnalyzer-x64.dmg za Intel Mac računare. Linux dobija .deb ili .rpm paket, za x64 ili arm64."
         },
         {
           "q": "Mogu li da izvezem u Sportscode, Hudl ili Excel?",

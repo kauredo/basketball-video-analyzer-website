@@ -92,6 +92,8 @@
     "plain": "Descargar",
     "appleSilicon": "Apple Silicon (M1 o posterior)",
     "intel": "¿Mac con Intel? Descarga la versión para Intel",
+    "rpm": "¿Fedora o Red Hat? Descarga el .rpm",
+    "windowsWarning": "Windows puede mostrar un aviso porque el instalador no tiene firma digital. Haz clic en «Más información» y después en «Ejecutar de todas formas».",
     "alsoFor": "También para",
     "phone": "Funciona en un portátil o un ordenador de sobremesa, no en un móvil.",
     "phoneButton": "Consíguela para tu portátil",
@@ -308,7 +310,7 @@
         },
         {
           "q": "¿Funciona en Mac y Windows?",
-          "a": "Sí, y en Linux. Windows 10 o posterior tiene un instalador .exe. En macOS 11 o posterior hay dos imágenes de disco: BasketballVideoAnalyzer.dmg para Apple Silicon (M1 o posterior) y BasketballVideoAnalyzer-x64.dmg para Mac con Intel. Linux tiene un paquete .deb o .rpm, para x64 o arm64."
+          "a": "Sí, y en Linux. Windows 10 o posterior tiene un instalador .exe. No tiene firma digital, así que Windows SmartScreen puede mostrar un aviso: haz clic en «Más información» y después en «Ejecutar de todas formas». En macOS 11 o posterior hay dos imágenes de disco: BasketballVideoAnalyzer.dmg para Apple Silicon (M1 o posterior) y BasketballVideoAnalyzer-x64.dmg para Mac con Intel. Linux tiene un paquete .deb o .rpm, para x64 o arm64."
         },
         {
           "q": "¿Puedo exportar a Sportscode, Hudl o Excel?",

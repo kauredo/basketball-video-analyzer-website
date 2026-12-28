@@ -92,6 +92,8 @@
     "plain": "Download",
     "appleSilicon": "Apple Silicon (M1 or newer)",
     "intel": "Intel Mac? Download the Intel build",
+    "rpm": "Fedora or Red Hat? Download the .rpm",
+    "windowsWarning": "Windows may warn you because the installer isn't code-signed. Click More info, then Run anyway.",
     "alsoFor": "Also for",
     "phone": "It runs on a laptop or desktop, not on a phone.",
     "phoneButton": "Get it for your laptop",
@@ -308,7 +310,7 @@
         },
         {
           "q": "Does it run on Mac and Windows?",
-          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64."
+          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. It isn't code-signed, so Windows SmartScreen may warn you: click More info, then Run anyway. On macOS 11 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. Linux gets a .deb or .rpm package, for x64 or arm64."
         },
         {
           "q": "Can I export to Sportscode, Hudl or Excel?",

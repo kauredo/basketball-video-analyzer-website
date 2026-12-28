@@ -105,14 +105,20 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
     </a>
   );
 
-  const intelLink = plan.intel && (
+  const alternateLink = plan.alternate && (
     <a
-      href={plan.intel.href}
-      onClick={() => track(plan.intel!, release.version)}
+      href={plan.alternate.href}
+      onClick={() => track(plan.alternate!, release.version)}
       className={`plat mt-2 text-sm ${onInk ? "text-warm-400" : "text-warm-700"}`}
     >
-      {plan.intel.label}
+      {plan.alternate.label}
     </a>
+  );
+
+  const note = plan.note && (
+    <span className={`block max-w-sm mt-2 text-sm leading-normal ${onInk ? "text-warm-400" : "text-warm-700"}`}>
+      {plan.note}
+    </span>
   );
 
   const others = (
@@ -146,7 +152,8 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
       return (
         <span className={`inline-flex flex-col items-start ${className}`}>
           {button}
-          {intelLink}
+          {alternateLink}
+          {note}
         </span>
       );
 
@@ -159,7 +166,8 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
               {phoneButton}
             </>
           ) : button}
-          {intelLink}
+          {alternateLink}
+          {note}
           <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm leading-normal text-warm-700">
             <span>{others}</span>
             <span>{s.free}</span>
@@ -197,6 +205,13 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
         <div className={`flex flex-col items-start ${className}`}>
           <div className="flex flex-wrap items-stretch gap-3">
             {button}
+            {/* Stays under the download button when GitHub wraps below it, and drops below both when they share a row. */}
+            {(alternateLink || note) && (
+              <div className="flex flex-col items-start w-full -mt-3 md:order-1">
+                {alternateLink}
+                {note}
+              </div>
+            )}
             <a
               href={GITHUB_URL}
               className="flex items-center justify-center px-[1.125rem] py-3 border border-ink-rule-2 text-warm-50 font-display font-medium text-base transition-colors duration-[120ms] hover:bg-ink-raised"
@@ -204,7 +219,6 @@ export function DownloadButton({ release, lang, strings: s, className = "", vari
               {s.github}
             </a>
           </div>
-          {intelLink}
           <p className="mt-4 font-mono text-[0.8125rem] text-warm-500">
             {others}
             {` · ${release.version}`}

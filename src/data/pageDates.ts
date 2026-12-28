@@ -6,7 +6,7 @@ type Dates = { published: string; modified: string };
 // page. The sitemap's lastmod, the article meta tags and the Article JSON-LD all
 // read this, so bump `modified` when a page's content changes.
 const english: Record<string, Dates> = {
-  '/': { published: '2025-09-20', modified: '2026-12-11' },
+  '/': { published: '2025-09-20', modified: '2026-12-27' },
   '/film-breakdown/': { published: '2026-06-01', modified: '2026-12-02' },
   '/for-coaches/': { published: '2026-06-01', modified: '2026-11-29' },
   '/scouting/': { published: '2026-06-01', modified: '2026-11-29' },
@@ -24,16 +24,16 @@ const english: Record<string, Dates> = {
 // catalog changes in substance; a page's modified date is the later of this
 // and the English page's.
 const translated: Record<Exclude<Lang, 'en'>, string> = {
-  pt: '2026-12-04',
-  es: '2026-12-04',
-  fr: '2026-12-04',
-  de: '2026-12-04',
-  it: '2026-12-04',
-  sl: '2026-12-04',
-  sr: '2026-12-04',
-  lt: '2026-12-04',
-  tr: '2026-12-04',
-  el: '2026-12-04',
+  pt: '2026-12-27',
+  es: '2026-12-27',
+  fr: '2026-12-27',
+  de: '2026-12-27',
+  it: '2026-12-27',
+  sl: '2026-12-27',
+  sr: '2026-12-27',
+  lt: '2026-12-27',
+  tr: '2026-12-27',
+  el: '2026-12-27',
 };
 
 const later = (a: string, b: string) => (a > b ? a : b);
