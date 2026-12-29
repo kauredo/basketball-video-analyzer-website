@@ -1,6 +1,5 @@
 // @ts-check
 import { defineConfig } from "astro/config";
-import tailwind from "@astrojs/tailwind";
 import preact from "@astrojs/preact";
 import sitemap from "@astrojs/sitemap";
 import { pageDates } from "./src/data/pageDates.ts";
@@ -15,9 +14,6 @@ export default defineConfig({
     "/pricing": "/",
   },
   integrations: [
-    tailwind({
-      configFile: "./tailwind.config.cjs",
-    }),
     // preact/compat renders DownloadButton.tsx (written against React's API)
     // and a page with the island loads 28 KB of JS where React's loaded 198 KB.
     preact({ compat: true }),
