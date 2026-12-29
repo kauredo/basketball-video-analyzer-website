@@ -1289,7 +1289,7 @@
       "description": "Was diese Website und die App Basketball Video Analyzer erfassen: Besuchszahlen ohne Cookies auf der Website, aus der App nichts, außer du sendest Feedback."
     },
     "h1": "Datenschutz",
-    "intro": "Diese Website setzt keine Cookies und speichert nichts in deinem Browser. Aktualisiert am 11. Dezember 2026.",
+    "intro": "Diese Website setzt keine Cookies und speichert nichts in deinem Browser. Aktualisiert am 29. Dezember 2026.",
     "site": {
       "heading": "Auf dieser Website",
       "body": "Zwei externe Tools zählen Besuche, und keins von beiden speichert etwas in deinem Browser.",
@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "In der App",
       "body": "Die App hat kein Konto und kein Tracking. Deine Videos, Clips und Projekte bleiben in Ordnern auf deinem Computer. Sie verbindet sich nur mit dem Internet, wenn sie nach einem Update sucht, wenn du ein YouTube- oder Vimeo-Video importierst und wenn du Feedback sendest.",
-      "feedback": "Feedback wird zu einem öffentlichen Issue im GitHub-Repository der App, mit deinem Titel und deiner Nachricht sowie App-Version und Betriebssystem. Schreib nichts hinein, was du nicht öffentlich posten würdest."
+      "feedback": "Feedback wird zu einem öffentlichen Issue im GitHub-Repository der App, mit deinem Titel und deiner Nachricht sowie App-Version und Betriebssystem. Ist ein Video geöffnet, enthält das Issue auch sein Format (Dateityp, Codecs und Bildgröße), nie seinen Namen. Wenn du eine Antwort möchtest, kannst du deine E-Mail-Adresse angeben. Sie steht nicht im Issue und geht per E-Mail über AhaSend an den Entwickler. Schreib nichts hinein, was du nicht öffentlich posten würdest."
     },
     "questions": {
       "heading": "Fragen",

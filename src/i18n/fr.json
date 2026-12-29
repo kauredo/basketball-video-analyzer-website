@@ -1289,7 +1289,7 @@
       "description": "Ce que collectent ce site et l'application Basketball Video Analyzer : des visites comptées sans cookies, et rien de l'application sans retour de votre part."
     },
     "h1": "Confidentialité",
-    "intro": "Ce site ne pose aucun cookie et ne stocke rien dans votre navigateur. Mis à jour le 11 décembre 2026.",
+    "intro": "Ce site ne pose aucun cookie et ne stocke rien dans votre navigateur. Mis à jour le 29 décembre 2026.",
     "site": {
       "heading": "Sur ce site",
       "body": "Deux outils externes comptent les visites, et aucun ne stocke quoi que ce soit dans votre navigateur.",
@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "Dans l'application",
       "body": "L'application n'a ni compte ni pistage. Vos vidéos, clips et projets restent dans des dossiers sur votre ordinateur. Elle ne se connecte à Internet que pour vérifier les mises à jour, quand vous importez une vidéo YouTube ou Vimeo, et quand vous envoyez un retour.",
-      "feedback": "Un retour devient une issue publique sur le dépôt GitHub de l'application, avec votre titre et votre message, plus la version de l'application et le système d'exploitation. N'y mettez rien que vous ne publieriez pas en public."
+      "feedback": "Un retour devient une issue publique sur le dépôt GitHub de l'application, avec votre titre et votre message, plus la version de l'application et le système d'exploitation. Si une vidéo est ouverte, l'issue indique aussi son format (type de fichier, codecs et taille d'image), jamais son nom. Vous pouvez ajouter votre e-mail si vous voulez une réponse. Il ne figure pas dans l'issue et parvient au développeur par e-mail, via AhaSend. N'y mettez rien que vous ne publieriez pas en public."
     },
     "questions": {
       "heading": "Questions",

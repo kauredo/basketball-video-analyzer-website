@@ -1289,7 +1289,7 @@
       "description": "Bu site ve Basketball Video Analyzer uygulaması ne toplar: sitede çerezsiz ziyaret sayımı, uygulamada geri bildirim göndermedikçe hiçbir şey."
     },
     "h1": "Gizlilik",
-    "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 11 Aralık 2026.",
+    "intro": "Bu site çerez kullanmaz ve tarayıcınızda hiçbir şey saklamaz. Güncelleme: 29 Aralık 2026.",
     "site": {
       "heading": "Bu web sitesinde",
       "body": "Ziyaretleri iki harici araç sayar ve hiçbiri tarayıcınızda bir şey saklamaz.",
@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "Uygulamada",
       "body": "Uygulamada hesap ve takip yok. Videolarınız, klipleriniz ve projeleriniz bilgisayarınızdaki klasörlerde kalır. İnternete yalnızca güncelleme kontrol ederken, bir YouTube veya Vimeo videosu içe aktardığınızda ve geri bildirim gönderdiğinizde bağlanır.",
-      "feedback": "Geri bildirim, uygulamanın GitHub deposunda başlığınız ve mesajınızla birlikte uygulama sürümünü ve işletim sistemini içeren herkese açık bir konuya dönüşür. İçine herkese açık paylaşmayacağınız hiçbir şey yazmayın."
+      "feedback": "Geri bildirim, uygulamanın GitHub deposunda başlığınız ve mesajınızla birlikte uygulama sürümünü ve işletim sistemini içeren herkese açık bir konuya dönüşür. Bir video açıksa konuya videonun biçimi de eklenir (dosya türü, kodekler ve görüntü boyutu), adı eklenmez. Yanıt istiyorsanız e-postanızı ekleyebilirsiniz. E-postanız konuda yer almaz, geliştiriciye AhaSend üzerinden e-postayla ulaşır. İçine herkese açık paylaşmayacağınız hiçbir şey yazmayın."
     },
     "questions": {
       "heading": "Sorular",

@@ -1289,7 +1289,7 @@
       "description": "Kaj zbirata ta stran in aplikacija Basketball Video Analyzer: štetje obiskov brez piškotkov, iz aplikacije pa nič, razen povratnih informacij."
     },
     "h1": "Zasebnost",
-    "intro": "Ta stran ne nastavlja piškotkov in v vašem brskalniku ne shranjuje ničesar. Posodobljeno 11. decembra 2026.",
+    "intro": "Ta stran ne nastavlja piškotkov in v vašem brskalniku ne shranjuje ničesar. Posodobljeno 29. decembra 2026.",
     "site": {
       "heading": "Na tej spletni strani",
       "body": "Obiske štejeta dve zunanji orodji in nobeno ne shranjuje ničesar v vašem brskalniku.",
@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "V aplikaciji",
       "body": "Aplikacija nima računa in vas ne sledi. Vaši videi, posnetki in projekti ostanejo v mapah na vašem računalniku. Z internetom se poveže samo, ko preverja posodobitve, ko uvozite video z YouTuba ali Vimea in ko pošljete povratno informacijo.",
-      "feedback": "Povratna informacija postane javni issue v repozitoriju aplikacije na GitHubu, z vašim naslovom in sporočilom ter različico aplikacije in operacijskim sistemom. Vanjo ne pišite ničesar, česar ne bi objavili javno."
+      "feedback": "Povratna informacija postane javni issue v repozitoriju aplikacije na GitHubu, z vašim naslovom in sporočilom ter različico aplikacije in operacijskim sistemom. Če je odprt videoposnetek, issue vsebuje tudi njegov format (vrsto datoteke, kodeke in velikost slike), nikoli pa imena. Če želite odgovor, lahko dodate svoj e-naslov. Ta ni v issueju, razvijalec ga dobi po e-pošti prek storitve AhaSend. Vanjo ne pišite ničesar, česar ne bi objavili javno."
     },
     "questions": {
       "heading": "Vprašanja",
