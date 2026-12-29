@@ -312,7 +312,7 @@
         },
         {
           "q": "Ar ji veikia Mac ir Windows?",
-          "a": "Taip, ir Linux. Windows 10 ar naujesnei yra .exe diegimo programa. Ji nėra skaitmeniškai pasirašyta, todėl „Windows SmartScreen“ gali parodyti įspėjimą: spustelėkite „Daugiau informacijos“, tada „Vis tiek vykdyti“. macOS 13 ar naujesnei yra du disko atvaizdai: BasketballVideoAnalyzer.dmg Apple Silicon (M1 ar naujesniems) ir BasketballVideoAnalyzer-x64.dmg Intel Mac kompiuteriams. macOS 11 ar 12 naudokite 1.20.1 versiją iš „GitHub“ leidimų puslapio. Linux gauna .deb arba .rpm paketą, x64 arba arm64."
+          "a": "Taip, ir Linux. Windows 10 ar naujesnei yra .exe diegimo programa. Ji nėra skaitmeniškai pasirašyta, todėl „Windows SmartScreen“ gali parodyti įspėjimą: spustelėkite „Daugiau informacijos“, tada „Vis tiek vykdyti“. macOS 13 ar naujesnei yra du disko atvaizdai: BasketballVideoAnalyzer.dmg Apple Silicon (M1 ar naujesniems) ir BasketballVideoAnalyzer-x64.dmg Intel Mac kompiuteriams. Jei kompiuteryje yra macOS 11 ar 12, naudokite 1.21.0 versiją iš „GitHub“ leidimų puslapio. Linux gauna .deb arba .rpm paketą, x64 arba arm64."
         },
         {
           "q": "Ar galiu eksportuoti į Sportscode, Hudl ar Excel?",

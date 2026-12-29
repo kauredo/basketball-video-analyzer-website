@@ -312,7 +312,7 @@
         },
         {
           "q": "Ali deluje na Macu in v sistemu Windows?",
-          "a": "Da, in tudi v Linuxu. Za Windows 10 ali novejši je namestitveni program .exe. Ni digitalno podpisan, zato lahko Windows SmartScreen prikaže opozorilo: kliknite »Več informacij« in nato »Vseeno zaženi«. Za macOS 13 ali novejši sta dve sliki diska: BasketballVideoAnalyzer.dmg za Apple Silicon (M1 ali novejši) in BasketballVideoAnalyzer-x64.dmg za Mace z Intelom. V macOS 11 ali 12 uporabite različico 1.20.1 s strani z izdajami na GitHubu. Za Linux je paket .deb ali .rpm, za x64 ali arm64."
+          "a": "Da, in tudi v Linuxu. Za Windows 10 ali novejši je namestitveni program .exe. Ni digitalno podpisan, zato lahko Windows SmartScreen prikaže opozorilo: kliknite »Več informacij« in nato »Vseeno zaženi«. Za macOS 13 ali novejši sta dve sliki diska: BasketballVideoAnalyzer.dmg za Apple Silicon (M1 ali novejši) in BasketballVideoAnalyzer-x64.dmg za Mace z Intelom. V macOS 11 ali 12 uporabite različico 1.21.0 s strani z izdajami na GitHubu. Za Linux je paket .deb ali .rpm, za x64 ali arm64."
         },
         {
           "q": "Ali lahko izvozim v Sportscode, Hudl ali Excel?",

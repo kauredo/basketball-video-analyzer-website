@@ -312,7 +312,7 @@
         },
         {
           "q": "Does it run on Mac and Windows?",
-          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. It isn't code-signed, so Windows SmartScreen may warn you: click More info, then Run anyway. On macOS 13 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. On macOS 11 or 12, use version 1.20.1 from the GitHub releases page. Linux gets a .deb or .rpm package, for x64 or arm64."
+          "a": "Yes, and on Linux. Windows 10 or later gets an .exe installer. It isn't code-signed, so Windows SmartScreen may warn you: click More info, then Run anyway. On macOS 13 or later there are two disk images: BasketballVideoAnalyzer.dmg for Apple Silicon (M1 or newer) and BasketballVideoAnalyzer-x64.dmg for Intel Macs. On macOS 11 or 12, use version 1.21.0 from the GitHub releases page. Linux gets a .deb or .rpm package, for x64 or arm64."
         },
         {
           "q": "Can I export to Sportscode, Hudl or Excel?",
