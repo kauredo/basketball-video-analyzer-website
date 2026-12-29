@@ -18,7 +18,7 @@ const english: Record<string, Dates> = {
   '/vs-hoopsalytics/': { published: '2026-11-16', modified: '2026-12-28' },
   '/vs-once/': { published: '2026-11-16', modified: '2026-12-11' },
   '/shot-chart/': { published: '2026-11-16', modified: '2026-11-29' },
-  '/privacy/': { published: '2026-11-16', modified: '2026-12-11' },
+  '/privacy/': { published: '2026-11-16', modified: '2026-12-29' },
 };
 
 // The day each language's pages went up. Bump a language's date when its

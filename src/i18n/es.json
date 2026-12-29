@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "En la app",
       "body": "La app no tiene cuentas ni rastreo. Tus vídeos, clips y proyectos se quedan en carpetas de tu ordenador. Solo se conecta a internet cuando busca una actualización, cuando importas un vídeo de YouTube o Vimeo y cuando envías comentarios.",
-      "feedback": "Los comentarios se convierten en una incidencia pública en el repositorio de GitHub de la app, con tu título y tu mensaje más la versión de la app y el sistema operativo. No pongas nada que no publicarías."
+      "feedback": "Los comentarios se convierten en una incidencia pública en el repositorio de GitHub de la app, con tu título y tu mensaje más la versión de la app y el sistema operativo. Si tienes un vídeo abierto, la incidencia incluye también su formato (tipo de archivo, códecs y tamaño de imagen), nunca su nombre. Puedes añadir tu correo si quieres una respuesta. No aparece en la incidencia y le llega al desarrollador por correo electrónico, a través de AhaSend. No pongas nada que no publicarías."
     },
     "questions": {
       "heading": "Preguntas",

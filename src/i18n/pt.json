@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "Na aplicação",
       "body": "A aplicação não tem conta nem rastreio. Os teus vídeos, clips e projetos ficam em pastas no teu computador. Só se liga à internet quando procura uma atualização, quando importas um vídeo do YouTube ou do Vimeo e quando envias feedback.",
-      "feedback": "O feedback passa a ser um issue público no repositório da aplicação no GitHub, com o teu título e a tua mensagem, a versão da aplicação e o sistema operativo. Não escrevas lá nada que não publicarias."
+      "feedback": "O feedback passa a ser um issue público no repositório da aplicação no GitHub, com o teu título e a tua mensagem, a versão da aplicação e o sistema operativo. Se tiveres um vídeo aberto, o issue leva também o formato dele (tipo de ficheiro, codecs e tamanho da imagem), nunca o nome. Podes juntar o teu email se quiseres uma resposta. O email não entra no issue e chega ao programador por correio eletrónico, através da AhaSend. Não escrevas lá nada que não publicarias."
     },
     "questions": {
       "heading": "Perguntas",

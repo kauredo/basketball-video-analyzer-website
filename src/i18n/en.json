@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "In the app",
       "body": "The app has no account and no tracking. Your videos, clips and projects stay in folders on your computer. It connects to the internet only when it checks for an update, when you import a YouTube or Vimeo video, and when you send feedback.",
-      "feedback": "Feedback becomes a public issue on the app's GitHub repository, with your title and message plus the app version and operating system. Do not put anything in it you would not post publicly."
+      "feedback": "Feedback becomes a public issue on the app's GitHub repository, with your title and message plus the app version and operating system. When a video is open, the issue also gets its format (file type, codecs and picture size), never its name. You can add your email if you want a reply. It stays out of the issue and goes to the developer by email, through AhaSend. Do not put anything in it you would not post publicly."
     },
     "questions": {
       "heading": "Questions",

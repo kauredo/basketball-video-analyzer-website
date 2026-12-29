@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "U aplikaciji",
       "body": "Aplikacija nema nalog i nema praćenja. Vaši snimci, klipovi i projekti ostaju u fasciklama na vašem računaru. Na internet se povezuje samo kada proverava ažuriranje, kada uvozite YouTube ili Vimeo snimak i kada šaljete povratnu informaciju.",
-      "feedback": "Povratna informacija postaje javni issue u GitHub repozitorijumu aplikacije, sa vašim naslovom i porukom, uz verziju aplikacije i operativni sistem. Ne stavljajte u nju ništa što ne biste javno objavili."
+      "feedback": "Povratna informacija postaje javni issue u GitHub repozitorijumu aplikacije, sa vašim naslovom i porukom, uz verziju aplikacije i operativni sistem. Ako je otvoren video, issue sadrži i njegov format (tip fajla, kodeke i veličinu slike), nikada ime. Možete dodati svoj imejl ako želite odgovor. On ne ulazi u issue, a programeru stiže imejlom, preko servisa AhaSend. Ne stavljajte u nju ništa što ne biste javno objavili."
     },
     "questions": {
       "heading": "Pitanja",

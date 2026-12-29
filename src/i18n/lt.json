@@ -1304,7 +1304,7 @@
     "app": {
       "heading": "Programoje",
       "body": "Programa neturi paskyros ir jokio sekimo. Jūsų vaizdo įrašai, klipai ir projektai lieka aplankuose jūsų kompiuteryje. Prie interneto ji jungiasi tik tikrindama atnaujinimus, kai importuojate YouTube ar Vimeo vaizdo įrašą ir kai siunčiate atsiliepimą.",
-      "feedback": "Atsiliepimas tampa viešu įrašu programos GitHub saugykloje su jūsų pavadinimu ir žinute bei programos versija ir operacine sistema. Nerašykite ten nieko, ko neskelbtumėte viešai."
+      "feedback": "Atsiliepimas tampa viešu įrašu programos GitHub saugykloje su jūsų pavadinimu ir žinute bei programos versija ir operacine sistema. Jei atidarytas vaizdo įrašas, įraše nurodomas ir jo formatas (failo tipas, kodekai ir vaizdo dydis), bet niekada pavadinimas. Jei norite atsakymo, galite pridėti savo el. paštą. Į viešą įrašą jis nepatenka, o kūrėją pasiekia el. laišku per „AhaSend“. Nerašykite ten nieko, ko neskelbtumėte viešai."
     },
     "questions": {
       "heading": "Klausimai",
