@@ -335,7 +335,7 @@
         },
         {
           "os": "Linux",
-          "need": "64 bitų, .deb (Ubuntu 18.04 ar naujesnė) arba .rpm"
+          "need": "64 bitų, .deb (Ubuntu 20.04 ar naujesnė) arba .rpm"
         },
         {
           "os": "Atmintis ir diskas",

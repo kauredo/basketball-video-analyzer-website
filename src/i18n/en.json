@@ -335,7 +335,7 @@
         },
         {
           "os": "Linux",
-          "need": "64-bit, .deb (Ubuntu 18.04 or later) or .rpm"
+          "need": "64-bit, .deb (Ubuntu 20.04 or later) or .rpm"
         },
         {
           "os": "Memory and disk",

@@ -335,7 +335,7 @@
         },
         {
           "os": "Linux",
-          "need": "64-bitni, .deb (Ubuntu 18.04 ali novejši) ali .rpm"
+          "need": "64-bitni, .deb (Ubuntu 20.04 ali novejši) ali .rpm"
         },
         {
           "os": "Pomnilnik in disk",
