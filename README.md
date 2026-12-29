@@ -2,7 +2,7 @@
 
 The marketing site for [Basketball Video Analyzer](https://github.com/kauredo/basketball-video-analyzer), a free desktop app for cutting and tagging basketball game film. Live at https://basketballvideoanalyzer.com.
 
-Astro 5, static output, Tailwind 3, deployed on Vercel. One React island: the download button.
+Astro 7, static output, Tailwind 3 through PostCSS, deployed on Vercel. One React island: the download button.
 
 ## Run it
 

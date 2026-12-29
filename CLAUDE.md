@@ -1,6 +1,6 @@
 # Basketball Video Analyzer website
 
-Astro 5 static site for the free desktop app. The app lives in `../app` (its own repo, with most plans in `app/plans/`); the feedback worker in `../worker`.
+Astro 7 static site for the free desktop app. The app lives in `../app` (its own repo, with most plans in `app/plans/`); the feedback worker in `../worker`.
 
 - `npm run build` is the only gate. Check `dist/` with grep for anything SEO-shaped (canonical, JSON-LD, sitemap). `src/utils/assets.test.ts`, `src/utils/platform.test.ts`, `src/data/pageDates.test.ts`, `src/data/guides.test.ts`, `src/i18n/catalogs.test.ts` and `src/utils/gtag.test.ts` run with `node --experimental-strip-types --test`; after a build, `node scripts/check-i18n.mjs` checks hreflang, canonicals, language-local links and that every FAQ sent as structured data is on the page. Bump a page's `modified` in `src/data/pageDates.ts` when its content changes.
 - Every URL ends in a slash (`trailingSlash: "always"`, plan 001). Internal links and JSON-LD URLs use the slash form.
