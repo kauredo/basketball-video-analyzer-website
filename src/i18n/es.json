@@ -43,6 +43,10 @@
       "label": "Cómo analizar el vídeo de un partido",
       "blurb": "Tres pasadas por un partido: cárgalo, marca las jugadas y exporta las carpetas."
     },
+    "automaticClips": {
+      "label": "Clips a partir del marcador",
+      "blurb": "La app lee el marcador de la retransmisión y propone un clip por canasta. Experimental."
+    },
     "forCoaches": {
       "label": "Análisis de vídeo para entrenadores",
       "blurb": "Una rutina semanal que cabe en una sola sesión."
@@ -394,6 +398,8 @@
       "heading": "Si la retransmisión muestra el marcador, deja que la app encuentre las canastas",
       "body": "Muchas retransmisiones de clubes llevan un marcador incrustado en una esquina del vídeo. El botón Leer el marcador, encima del vídeo, analiza ese marcador dos veces por segundo y lista cada canasta con su cuarto, el reloj de partido, el equipo y si es de 2PT o 3PT. Dibujas una vez un recuadro alrededor de cada marcador, y alrededor del reloj de partido y del reloj de posesión si aparecen. Luego escribes los números que muestran unas cuantas imágenes, y la app aprende los dígitos de ese marcador.",
       "body2": "Un vídeo de 25 minutos tarda uno o dos minutos en leerse. Aún está marcado como experimental, así que revisa los borradores que te generen dudas, desmarca las lecturas erróneas y corta el resto de una vez. Con reloj de posesión también etiqueta cada canasta como Transición, Ataque posicional, Final de posesión o Segunda oportunidad. No funciona con un marcador grabado por una cámara en movimiento, porque los recuadros tienen que quedarse quietos.",
+      "more": "La {link} explica qué necesita tu vídeo y qué trae cada clip.",
+      "moreLink": "página sobre clips a partir del marcador",
       "shot": {
         "alt": "La ventana Leer el marcador en el paso 4 de 4: SIMECQ 78, Lobos 70, el resultado de cada cuarto, los puntos por posesión y cinco parciales, y después una lista de 62 clips en borrador con cuándo, equipo, tiro y posesión, encima de los botones Cambiar los recuadros y Cortar clips (62).",
         "caption": "El paso de revisión, aquí con lecturas inventadas. Los tiros libres quedan fuera de los borradores salvo que marques la casilla, y los clips van a categorías de equipo, 3PT y posesión."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Prueba el método",
       "body": "Basketball Video Analyzer es gratis y de código abierto, para Windows, macOS y Linux. Tus vídeos se quedan en tu ordenador."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Clips de baloncesto automáticos a partir del marcador",
+      "fullTitle": "Clips de baloncesto automáticos a partir del marcador, gratis",
+      "description": "Un borrador de clip por cada canasta a partir del marcador incrustado en el vídeo del partido. Revisas y cortas. Gratis, experimental y en tu ordenador."
+    },
+    "schema": {
+      "breadcrumb": "Clips a partir del marcador"
+    },
+    "h1": "Clips de baloncesto automáticos a partir del marcador en pantalla",
+    "intro": "Hay software que corta las canastas de un vídeo de partido por ti si el resultado aparece en un marcador gráfico en pantalla. Basketball Video Analyzer, una aplicación de escritorio gratuita, lee ese gráfico y prepara un borrador de clip por cada canasta, que revisas antes de cortar.",
+    "experimental": "La función es experimental y solo encuentra canastas. No detecta rebotes, pérdidas ni jugadores.",
+    "needs": {
+      "heading": "Qué necesita tu vídeo",
+      "body": "El resultado tiene que estar incrustado en la imagen y quedarse en el mismo sitio, como en muchas retransmisiones. La app lo lee dos veces por segundo, en todos los vídeos de partido del proyecto.",
+      "body2": "Los recuadros que dibujas alrededor de los números se quedan donde los pones, así que un marcador de pabellón grabado por una cámara en movimiento no sirve."
+    },
+    "steps": {
+      "heading": "Del vídeo a los clips",
+      "list": [
+        "Añade el vídeo del partido a un proyecto y pulsa Leer el marcador, encima del vídeo.",
+        "Dibuja un recuadro alrededor de la puntuación de cada equipo. Añade recuadros para el reloj de partido y el de posesión si el gráfico los muestra.",
+        "Escribe lo que muestran unas cuantas imágenes. La app aprende los dígitos con tus respuestas y después lee el vídeo.",
+        "Repasa los borradores, mira los que te den dudas, desmarca los erróneos y pulsa Cortar clips."
+      ]
+    },
+    "shot": {
+      "alt": "El paso de revisión de Leer el marcador: el resultado final y 62 borradores de clips, cada uno con una casilla, el momento, el tiro y la posesión, y un botón para cortar los clips.",
+      "caption": "Parte del paso de revisión, sin la columna del equipo. Las lecturas son inventadas y la app está en inglés."
+    },
+    "drafts": {
+      "heading": "Qué trae cada clip",
+      "body": "Cada borrador lleva el equipo y el tipo de tiro: 2PT, 3PT o tiro libre. Con un recuadro en el reloj de partido tienes además el cuarto o la mitad y el tiempo que quedaba. Con un recuadro en el reloj de posesión, cada canasta queda etiquetada como Transición, Ataque posicional, Final de posesión o Segunda oportunidad.",
+      "body2": "Un clip empieza 9 segundos antes de que cambie el marcador en pantalla y termina 1,5 segundos después. Los tiros libres quedan fuera salvo que marques Incluir tiros libres. Los clips cortados van a una categoría por equipo, además de las de 3PT y de posesión."
+    },
+    "check": {
+      "heading": "Revisa los borradores",
+      "body": "Un dígito puede leerse mal, así que repasa la lista antes de cortar. Un vídeo de 25 minutos tarda uno o dos minutos en leerse. La lectura y el corte se hacen en tu ordenador.",
+      "byHand": "Los rebotes, las defensas y todo lo que no sea canasta lo sigues marcando a mano. La {link} explica cómo.",
+      "byHandLink": "guía para analizar el vídeo de un partido"
+    },
+    "faq": [
+      {
+        "q": "¿Hay software que corte jugadas de baloncesto automáticamente?",
+        "a": "Basketball Video Analyzer corta las canastas si el vídeo del partido lleva un marcador incrustado que no cambia de sitio. Lee el gráfico, lista cada canasta como borrador de clip y corta los que dejes marcados. La función es experimental y no encuentra rebotes, pérdidas ni jugadores."
+      },
+      {
+        "q": "¿Funciona con mi marcador?",
+        "a": "Funciona con un marcador gráfico que forme parte del vídeo y no se mueva. Dibujas los recuadros y escribes lo que muestran unas cuantas imágenes, para que la app aprenda los dígitos de ese gráfico. No funciona con un marcador de pabellón grabado por una cámara en movimiento."
+      },
+      {
+        "q": "¿Es gratis?",
+        "a": "Sí. Basketball Video Analyzer es gratis y de código abierto, y funciona en Windows, macOS y Linux. La lectura del marcador forma parte de la app y se hace en tu ordenador."
+      }
+    ],
+    "cta": {
+      "heading": "Pruébalo con un partido",
+      "body": "Elige un vídeo con el resultado en pantalla y mira cuánto aciertan los borradores. Gratis, en Windows, macOS y Linux."
     }
   },
   "forCoaches": {

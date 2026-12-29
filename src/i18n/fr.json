@@ -43,6 +43,10 @@
       "label": "Comment analyser la vidéo d'un match",
       "blurb": "Trois passages sur un match : le charger, marquer les actions, exporter les dossiers."
     },
+    "automaticClips": {
+      "label": "Clips d'après le score à l'écran",
+      "blurb": "L'application lit le score incrusté d'un direct et propose un clip par panier. Expérimental."
+    },
     "forCoaches": {
       "label": "L'analyse vidéo pour les entraîneurs",
       "blurb": "Un rythme hebdomadaire qui tient en une séance."
@@ -394,6 +398,8 @@
       "heading": "Si le direct affiche le score, laissez l'application trouver les paniers",
       "body": "Beaucoup de directs de clubs incrustent le score dans un coin de la vidéo. Le bouton Lire le tableau de score, au-dessus de la vidéo, analyse cet affichage deux fois par seconde et liste chaque panier avec son quart-temps, le chrono du match, l'équipe, et 2PT ou 3PT. Vous tracez une fois un cadre autour de chaque score, et autour du chrono du match et des 24 secondes si l'affichage les montre. Ensuite, vous saisissez les chiffres de quelques images, et l'application apprend les chiffres de cet affichage.",
       "body2": "Une vidéo de 25 minutes se lit en une à deux minutes. La fonction est encore marquée expérimentale : vérifiez les propositions dont vous doutez, décochez les erreurs de lecture, et coupez le reste en une fois. Avec les 24 secondes, elle classe aussi chaque panier en Transition, Attaque placée, Fin de possession ou Deuxième chance. Elle ne marche pas avec un tableau filmé par une caméra qui bouge, parce que les cadres doivent rester fixes.",
+      "more": "La {link} explique ce qu'il faut dans votre vidéo et ce que contient chaque clip.",
+      "moreLink": "page sur les clips d'après le score",
       "shot": {
         "alt": "La fenêtre Lire le tableau de score à l'étape 4 sur 4 : SIMECQ 78, Lobos 70, le score de chaque quart-temps, les points par possession et cinq séries, puis une liste de 62 clips proposés avec le moment, l'équipe, le tir et la possession, au-dessus des boutons Modifier les cadres et Couper les clips (62).",
         "caption": "L'étape de vérification, ici sur des lectures inventées. Les lancers francs restent hors des propositions sauf si vous cochez la case, et les clips arrivent dans des catégories par équipe, 3PT et possession."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Essayez la méthode",
       "body": "Basketball Video Analyzer est gratuit et open source, sous Windows, macOS et Linux. Vos vidéos restent sur votre ordinateur."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Clips de basket automatiques d'après le score à l'écran",
+      "fullTitle": "Clips basket automatiques d'après le score à l'écran, gratuit",
+      "description": "Une proposition de clip par panier, d'après le score incrusté dans la vidéo du match. Vous vérifiez et coupez. Gratuit, expérimental, sur votre ordinateur."
+    },
+    "schema": {
+      "breadcrumb": "Clips d'après le score à l'écran"
+    },
+    "h1": "Des clips de basket automatiques d'après le score à l'écran",
+    "intro": "Un logiciel peut découper les paniers d'une vidéo de match à votre place si le score est incrusté à l'écran. Basketball Video Analyzer, une application de bureau gratuite, lit cet affichage et propose un clip pour chaque panier, que vous vérifiez avant de couper.",
+    "experimental": "La fonction est expérimentale et ne trouve que les paniers. Elle ne repère ni les rebonds, ni les balles perdues, ni les joueurs.",
+    "needs": {
+      "heading": "Ce qu'il faut dans votre vidéo",
+      "body": "Le score doit être incrusté dans l'image et rester au même endroit, comme sur beaucoup de directs. L'application le lit deux fois par seconde, dans toutes les vidéos de match du projet.",
+      "body2": "Les cadres que vous tracez autour des chiffres restent là où vous les mettez : le tableau d'un gymnase filmé par une caméra qui bouge ne convient donc pas."
+    },
+    "steps": {
+      "heading": "De la vidéo aux clips",
+      "list": [
+        "Ajoutez la vidéo du match à un projet et cliquez sur Lire le tableau de score, au-dessus de la vidéo.",
+        "Tracez un cadre autour du score de chaque équipe. Ajoutez des cadres pour le chrono du match et le chrono des tirs si l'affichage les montre.",
+        "Saisissez ce que montrent quelques images. L'application apprend les chiffres d'après vos réponses, puis lit la vidéo.",
+        "Parcourez les propositions, regardez celles dont vous doutez, décochez les fausses et cliquez sur Couper les clips."
+      ]
+    },
+    "shot": {
+      "alt": "L'étape de vérification de Lire le tableau de score : le score final et 62 clips proposés, chacun avec une case à cocher, le moment, le tir et la possession, et un bouton pour couper les clips.",
+      "caption": "Une partie de l'étape de vérification, sans la colonne de l'équipe. Les lectures sont fictives et l'application est en anglais."
+    },
+    "drafts": {
+      "heading": "Ce que contient chaque clip",
+      "body": "Chaque proposition indique l'équipe et le tir : 2PT, 3PT ou lancer franc. Avec un cadre sur le chrono du match, vous avez aussi le quart-temps ou la mi-temps et le temps restant. Avec un cadre sur le chrono des tirs, chaque panier est classé en Transition, Attaque placée, Fin de possession ou Deuxième chance.",
+      "body2": "Un clip commence 9 secondes avant que le score change à l'écran et finit 1,5 seconde après. Les lancers francs sont écartés, sauf si vous cochez Inclure les lancers francs. Les clips coupés sont rangés dans une catégorie par équipe, avec des catégories pour les 3PT et les types de possession."
+    },
+    "check": {
+      "heading": "Vérifiez les propositions",
+      "body": "Un chiffre peut être mal lu : parcourez la liste avant de couper. Une vidéo de 25 minutes se lit en une à deux minutes. La lecture et le découpage se font sur votre ordinateur.",
+      "byHand": "Les rebonds, les stops et tout ce qui n'est pas un panier, vous les marquez toujours à la main. Le {link} explique comment.",
+      "byHandLink": "guide d'analyse vidéo d'un match"
+    },
+    "faq": [
+      {
+        "q": "Un logiciel peut-il découper des actions de basket automatiquement ?",
+        "a": "Basketball Video Analyzer découpe les paniers si la vidéo du match comporte un score incrusté qui reste au même endroit. Il lit l'affichage, liste chaque panier comme proposition de clip et coupe celles que vous gardez. La fonction est expérimentale et ne trouve ni les rebonds, ni les balles perdues, ni les joueurs."
+      },
+      {
+        "q": "Est-ce que cela marche avec mon tableau de score ?",
+        "a": "Cela marche avec un affichage du score qui fait partie de la vidéo et ne bouge pas. Vous tracez les cadres et saisissez ce que montrent quelques images, pour que l'application apprenne les chiffres de cet affichage. Cela ne marche pas avec le tableau d'un gymnase filmé par une caméra qui bouge."
+      },
+      {
+        "q": "Est-ce gratuit ?",
+        "a": "Oui. Basketball Video Analyzer est gratuit et open source, et tourne sous Windows, macOS et Linux. La lecture du score fait partie de l'application et se fait sur votre ordinateur."
+      }
+    ],
+    "cta": {
+      "heading": "Essayez sur un match",
+      "body": "Prenez une vidéo avec le score à l'écran et voyez ce que les propositions réussissent. Gratuit, sous Windows, macOS et Linux."
     }
   },
   "forCoaches": {

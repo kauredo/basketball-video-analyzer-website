@@ -43,6 +43,10 @@
       "label": "Como analisar o vídeo de um jogo",
       "blurb": "Três passagens por um jogo: carregá-lo, marcar as jogadas, exportar as pastas."
     },
+    "automaticClips": {
+      "label": "Clips a partir do marcador",
+      "blurb": "A aplicação lê o marcador da transmissão e propõe um clip por cada cesto. Experimental."
+    },
     "forCoaches": {
       "label": "Sessões de vídeo para treinadores",
       "blurb": "Uma rotina semanal que se faz de uma assentada."
@@ -394,6 +398,8 @@
       "heading": "Se a transmissão mostra o resultado, deixa a aplicação encontrar os cestos",
       "body": "Muitas transmissões de clubes têm o marcador gravado num canto do vídeo. O botão Ler o marcador, por cima do vídeo, lê esse grafismo duas vezes por segundo e lista todos os cestos com o período, o relógio de jogo, a equipa e se foi 2PT ou 3PT. Desenhas uma vez uma caixa à volta de cada resultado, e à volta do relógio de jogo e do relógio de lançamento, se o grafismo os tiver. Depois escreves os números que algumas imagens mostram, e a aplicação aprende os algarismos desse grafismo.",
       "body2": "Um vídeo de 25 minutos demora um ou dois minutos a ler. A função ainda está marcada como experimental, por isso confirma as propostas de que duvidas, desmarca as leituras erradas e corta o resto de uma vez. Com relógio de lançamento, também etiqueta cada cesto como Transição, Ataque organizado, Fim do relógio ou Segunda oportunidade. Não funciona com um marcador filmado por uma câmara em movimento, porque as caixas têm de ficar no mesmo sítio.",
+      "more": "A {link} explica o que o vídeo precisa de ter e o que vem em cada clip.",
+      "moreLink": "página sobre clips a partir do marcador",
       "shot": {
         "alt": "A janela Ler o marcador no passo 4 de 4: SIMECQ 78, Lobos 70, o resultado de cada período, os pontos por posse e cinco parciais, e depois uma lista de 62 clips propostos com quando, equipa, lançamento e posse, por cima dos botões Mudar as caixas e Cortar clips (62).",
         "caption": "O passo de revisão, aqui com leituras inventadas. Os lances livres ficam fora das propostas, a não ser que marques a caixa, e os clips vão para categorias de equipa, de 3PT e de posse."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Experimenta o processo",
       "body": "O Basketball Video Analyzer é grátis e de código aberto, para Windows, macOS e Linux. O teu vídeo fica no teu computador."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Clips de basquetebol automáticos a partir do marcador",
+      "fullTitle": "Clips de basquetebol automáticos a partir do marcador, grátis",
+      "description": "Uma proposta de clip por cada cesto, a partir do marcador gravado no vídeo do jogo. Confirmas e cortas. Grátis, experimental e no teu computador."
+    },
+    "schema": {
+      "breadcrumb": "Clips a partir do marcador"
+    },
+    "h1": "Clips de basquetebol automáticos a partir do marcador no ecrã",
+    "intro": "Há software que corta os cestos de um vídeo de jogo por ti, se o resultado aparecer num marcador gráfico no ecrã. O Basketball Video Analyzer, uma aplicação de computador grátis, lê esse grafismo e propõe um clip por cada cesto, que confirmas antes de cortar.",
+    "experimental": "A função é experimental e só encontra cestos. Não identifica ressaltos, perdas de bola nem jogadores.",
+    "needs": {
+      "heading": "O que o vídeo precisa de ter",
+      "body": "O resultado tem de estar gravado na imagem e ficar no mesmo sítio, como em muitas transmissões. A aplicação lê-o duas vezes por segundo, em todos os vídeos de jogo do projeto.",
+      "body2": "As caixas que desenhas à volta dos números ficam onde as puseres, por isso o marcador do pavilhão filmado por uma câmara em movimento não serve."
+    },
+    "steps": {
+      "heading": "Do vídeo aos clips",
+      "list": [
+        "Junta o vídeo do jogo a um projeto e carrega em Ler o marcador, por cima do vídeo.",
+        "Desenha uma caixa à volta do resultado de cada equipa. Junta caixas para o relógio de jogo e o relógio de lançamento, se o grafismo os mostrar.",
+        "Escreve o que algumas imagens mostram. A aplicação aprende os algarismos com as tuas respostas e depois lê o vídeo.",
+        "Percorre as propostas, vê as que te deixam dúvidas, desmarca as erradas e carrega em Cortar clips."
+      ]
+    },
+    "shot": {
+      "alt": "O passo de revisão de Ler o marcador: o resultado final e 62 propostas de clips, cada uma com uma caixa de seleção, o momento, o lançamento e a posse, e um botão para cortar os clips.",
+      "caption": "Parte do passo de revisão, sem a coluna da equipa. As leituras são inventadas e a aplicação está em inglês."
+    },
+    "drafts": {
+      "heading": "O que vem em cada clip",
+      "body": "Cada proposta tem a equipa e o tipo de lançamento: 2PT, 3PT ou lance livre. Com uma caixa no relógio de jogo, tens também o período ou a parte e o tempo que faltava. Com uma caixa no relógio de lançamento, cada cesto fica etiquetado como Transição, Ataque organizado, Fim do relógio ou Segunda oportunidade.",
+      "body2": "Um clip começa 9 segundos antes de o resultado mudar no ecrã e acaba 1,5 segundos depois. Os lances livres ficam de fora, a não ser que marques Incluir lances livres. Os clips cortados ficam numa categoria por equipa, além das categorias de 3PT e de posse de bola."
+    },
+    "check": {
+      "heading": "Confirma as propostas",
+      "body": "Um algarismo pode ser mal lido, por isso vê a lista antes de cortar. Um vídeo de 25 minutos demora um ou dois minutos a ler. A leitura e o corte são feitos no teu computador.",
+      "byHand": "Ressaltos, defesas e tudo o que não seja cesto continuas a marcar à mão. O {link} explica como.",
+      "byHandLink": "guia para analisar o vídeo do jogo"
+    },
+    "faq": [
+      {
+        "q": "Há software que corte os lances de basquetebol automaticamente?",
+        "a": "O Basketball Video Analyzer corta os cestos se o vídeo do jogo tiver um marcador gravado na imagem, sempre no mesmo sítio. Lê o grafismo, lista cada cesto como proposta de clip e corta as que mantiveres. A função é experimental e não encontra ressaltos, perdas de bola nem jogadores."
+      },
+      {
+        "q": "Funciona com o meu marcador?",
+        "a": "Funciona com um marcador gráfico que faça parte do vídeo e não se mexa. Desenhas as caixas e escreves o que algumas imagens mostram, para a aplicação aprender os algarismos desse grafismo. Não funciona com o marcador do pavilhão filmado por uma câmara em movimento."
+      },
+      {
+        "q": "É grátis?",
+        "a": "Sim. O Basketball Video Analyzer é grátis e de código aberto, e funciona em Windows, macOS e Linux. A leitura do marcador faz parte da aplicação e é feita no teu computador."
+      }
+    ],
+    "cta": {
+      "heading": "Experimenta num jogo",
+      "body": "Escolhe um vídeo com o resultado no ecrã e vê o que as propostas acertam. Grátis, em Windows, macOS e Linux."
     }
   },
   "forCoaches": {

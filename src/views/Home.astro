@@ -133,7 +133,7 @@ const compareLinks = [
       <h2 class="font-display font-bold text-[1.75rem] leading-tight mb-6">{h.guides.heading}</h2>
       <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 border-t border-warm-900">
         {howToGuides.map((g) => (
-          <li class="border-b border-warm-300">
+          <li class="border-b border-warm-300 md:[&:last-child:nth-child(odd)]:col-span-2">
             <a href={g.href} class="group block py-4 pr-2 transition-colors duration-[120ms] hover:bg-warm-200">
               <span class="block font-display font-medium text-[1.0625rem] text-warm-900 group-hover:underline underline-offset-[3px]">{g.label}</span>
               <span class="block mt-1 text-sm leading-normal text-warm-700">{g.blurb}</span>
