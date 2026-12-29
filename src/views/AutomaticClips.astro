@@ -1,0 +1,140 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { DownloadButton } from '@/components/features/DownloadButton';
+import RelatedGuides from '@/components/ui/RelatedGuides.astro';
+import ProductShot from '@/components/ui/ProductShot.astro';
+import PageFaq from '@/components/ui/PageFaq.astro';
+import scoreboardImg from '@/assets/screenshots/scoreboard-drafts.png';
+import { getCachedLatestRelease } from '@/utils/cache';
+import { fallbackReleaseData } from '@/utils/fallback';
+import { jsonLd } from '@/utils/jsonLd';
+import { t, split } from '@/i18n';
+import { htmlLang, path, type Lang } from '@/i18n/routes';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const p = t(lang).automaticClips;
+const [handBefore, handAfter] = split(p.check.byHand, 'link');
+
+const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
+
+// Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
+const faq = p.faq;
+
+const url = new URL(path('automaticClips', lang), Astro.site).href;
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "url": url,
+      "mainEntity": faq.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a },
+      })),
+      "inLanguage": htmlLang[lang]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": t(lang).meta.home,
+          "item": new URL(path('home', lang), Astro.site).href
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": p.schema.breadcrumb,
+          "item": url
+        }
+      ]
+    }
+  ]
+};
+---
+
+<BaseLayout
+  lang={lang}
+  route="automaticClips"
+  title={p.meta.title}
+  fullTitle={p.meta.fullTitle}
+  description={p.meta.description}
+  type="article"
+>
+  <article class="py-20 sm:py-28">
+    <div class="max-w-[76rem] mx-auto px-4 sm:px-10">
+      <div class="max-w-xl">
+      <h1 class="font-display text-balance text-4xl sm:text-5xl font-bold text-warm-900 leading-[1.1] mb-6">
+        {p.h1}
+      </h1>
+      <p class="text-lg sm:text-xl text-warm-700 mb-5">
+        {p.intro}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-12">
+        {p.experimental}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.needs.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.needs.body}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.needs.body2}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.steps.heading}
+      </h2>
+      <ol class="list-decimal pl-5 space-y-2 mb-5 text-warm-700 leading-relaxed">
+        {p.steps.list.map((step) => <li>{step}</li>)}
+      </ol>
+
+      <ProductShot
+        src={scoreboardImg}
+        alt={p.shot.alt}
+        caption={p.shot.caption}
+        narrow
+      />
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.drafts.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.drafts.body}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.drafts.body2}
+      </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.check.heading}
+      </h2>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {p.check.body}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {handBefore}<a class="underline underline-offset-2" href={path('filmBreakdown', lang)}>{p.check.byHandLink}</a>{handAfter}
+      </p>
+
+      <PageFaq lang={lang} faq={p.faq} />
+
+      <div class="mt-12 pt-8 border-t border-warm-300">
+        <h2 class="font-display text-2xl font-bold text-warm-900 mb-4">{p.cta.heading}</h2>
+        <p class="text-warm-700 mb-6 max-w-lg">
+          {p.cta.body}
+        </p>
+        <DownloadButton release={release} lang={lang} strings={t(lang).download} client:idle />
+      </div>
+      </div>
+    </div>
+  </article>
+
+  <RelatedGuides lang={lang} containerClass="max-w-[76rem]" current="automaticClips" />
+
+  <script type="application/ld+json" set:html={jsonLd(schema)} />
+</BaseLayout>

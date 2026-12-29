@@ -17,6 +17,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const p = t(lang).filmBreakdown;
 const [statsBefore, statsAfter] = split(p.pass3.stats, 'link');
+const [moreBefore, moreAfter] = split(p.scoreboard.more, 'link');
 
 const release = (await getCachedLatestRelease()) ?? fallbackReleaseData;
 
@@ -138,6 +139,9 @@ const schema = {
       </p>
       <p class="text-warm-700 leading-relaxed mb-5">
         {p.scoreboard.body2}
+      </p>
+      <p class="text-warm-700 leading-relaxed mb-5">
+        {moreBefore}<a class="underline underline-offset-2" href={path('automaticClips', lang)}>{p.scoreboard.moreLink}</a>{moreAfter}
       </p>
 
       <ProductShot

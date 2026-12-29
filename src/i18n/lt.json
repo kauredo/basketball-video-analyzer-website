@@ -43,6 +43,10 @@
       "label": "Kaip analizuoti rungtynių vaizdo įrašą",
       "blurb": "Trys peržiūros: įkelkite rungtynes, pažymėkite epizodus, eksportuokite aplankus."
     },
+    "automaticClips": {
+      "label": "Klipai iš rezultato ekrane",
+      "blurb": "Programa nuskaito transliacijos rezultato grafiką ir siūlo klipą kiekvienam krepšiui. Eksperimentinė."
+    },
     "forCoaches": {
       "label": "Vaizdo analizė treneriams",
       "blurb": "Savaitės ritmas, kuris telpa į vieną prisėdimą."
@@ -394,6 +398,8 @@
       "heading": "Jei transliacija rodo rezultatą, leiskite programai rasti krepšius",
       "body": "Daug klubų transliacijų įkomponuoja rezultato grafiką vaizdo kampe. Mygtukas „Nuskaityti rezultatą“ virš vaizdo du kartus per sekundę peržiūri tą grafiką ir išvardija kiekvieną krepšį su kėliniu, rungtynių laiku, komanda ir 2PT ar 3PT. Vieną kartą nubrėžiate rėmelį aplink kiekvieną rezultatą, taip pat aplink rungtynių laiką ir atakos laiką, jei grafika juos rodo. Tada įrašote kelių kadrų skaičius, ir programa išmoksta tos grafikos skaitmenis.",
       "body2": "25 minučių vaizdo įrašas nuskaitomas per minutę ar dvi. Funkcija vis dar eksperimentinė, todėl patikrinkite abejotinus juodraščius, nuimkite varneles nuo klaidingai nuskaitytų ir likusius iškirpkite vienu kartu. Jei yra atakos laikas, programa kiekvieną krepšį dar pažymi kaip Greitas puolimas, Pozicinė ataka, Atakos pabaiga arba Antra proga. Ji neveiks su švieslente, kurią filmuoja judanti kamera, nes rėmeliai turi likti vietoje.",
+      "more": "Ko reikia įrašui ir kas yra kiekviename klipe, aprašo {link}.",
+      "moreLink": "puslapis apie klipus iš rezultato",
       "shot": {
         "alt": "Langas „Nuskaityti rezultatą“, 4 žingsnis iš 4: SIMECQ 78, Lobos 70, rezultatas kiekviename kėlinyje, taškai per ataką ir penkios taškų serijos, tada 62 klipų juodraščių sąrašas su laiku, komanda, metimu ir ataka, virš mygtukų Keisti rėmelius ir Iškirpti klipus (62).",
         "caption": "Peržiūros žingsnis, čia su išgalvotais duomenimis. Baudos į juodraščius nepatenka, nebent pažymite langelį, o klipai sudedami į komandos, 3PT ir atakos kategorijas."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Išbandykite šią eigą",
       "body": "Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Jūsų įrašai lieka jūsų kompiuteryje."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Automatiniai krepšinio klipai iš rezultato ekrane",
+      "fullTitle": "Automatiniai krepšinio klipai iš rezultato ekrane, nemokamai",
+      "description": "Klipo juodraštis kiekvienam krepšiui iš įrašo rezultato grafikos. Patikrinate ir iškerpate. Nemokama, eksperimentinė, veikia jūsų kompiuteryje."
+    },
+    "schema": {
+      "breadcrumb": "Klipai iš rezultato ekrane"
+    },
+    "h1": "Automatiniai krepšinio klipai iš rezultato ekrane",
+    "intro": "Programa gali už jus iškirpti krepšius iš rungtynių įrašo, jei rezultatas ekrane rodomas grafika. Basketball Video Analyzer, nemokama kompiuterio programa, nuskaito tą grafiką ir kiekvienam krepšiui pasiūlo klipą, kurį prieš iškirpdami patikrinate.",
+    "experimental": "Ši funkcija eksperimentinė ir randa tik krepšius. Atkovotų kamuolių, klaidų ir žaidėjų ji neatpažįsta.",
+    "needs": {
+      "heading": "Ko reikia vaizdo įrašui",
+      "body": "Rezultatas turi būti įkomponuotas į vaizdą ir likti toje pačioje vietoje, kaip daugelyje transliacijų. Programa jį nuskaito du kartus per sekundę visuose projekto rungtynių įrašuose.",
+      "body2": "Aplink skaičius nubrėžti rėmeliai lieka ten, kur juos nubrėžėte, todėl salės švieslentė, kurią filmuoja judanti kamera, netiks."
+    },
+    "steps": {
+      "heading": "Nuo įrašo iki klipų",
+      "list": [
+        "Pridėkite rungtynių įrašą prie projekto ir virš vaizdo paspauskite „Nuskaityti rezultatą“.",
+        "Nubrėžkite rėmelį aplink kiekvienos komandos taškus. Jei grafika rodo rungtynių ir atakos laiką, pridėkite rėmelius ir jiems.",
+        "Įrašykite, ką rodo keli kadrai. Programa iš jūsų atsakymų išmoksta skaitmenis ir tada nuskaito įrašą.",
+        "Peržiūrėkite juodraščius, pažiūrėkite abejotinus, nuimkite varneles nuo klaidingų ir paspauskite „Iškirpti klipus“."
+      ]
+    },
+    "shot": {
+      "alt": "Funkcijos „Nuskaityti rezultatą“ peržiūros žingsnis: galutinis rezultatas ir 62 siūlomi klipai, kiekvienas su žymimuoju langeliu, laiku, metimu ir ataka, bei klipų iškirpimo mygtukas.",
+      "caption": "Dalis peržiūros žingsnio be komandos stulpelio. Rodmenys išgalvoti, programa anglų kalba."
+    },
+    "drafts": {
+      "heading": "Kas yra kiekviename klipe",
+      "body": "Kiekviename juodraštyje nurodyta komanda ir metimo tipas: 2PT, 3PT arba bauda. Nubrėžę rėmelį ant rungtynių laiko, gausite ir kėlinį ar puslaikį bei likusį laiką. Nubrėžus rėmelį ant atakos laiko, kiekvienas krepšis pažymimas kaip Greitas puolimas, Pozicinė ataka, Atakos pabaiga arba Antra proga.",
+      "body2": "Klipas prasideda 9 sekundės prieš pasikeičiant rezultatui ekrane ir baigiasi po 1,5 sekundės. Baudos neįtraukiamos, nebent pažymite „Įtraukti baudas“. Iškirpti klipai sudedami į kiekvienos komandos kategoriją, taip pat į 3PT ir atakos tipo kategorijas."
+    },
+    "check": {
+      "heading": "Patikrinkite juodraščius",
+      "body": "Skaitmuo gali būti nuskaitytas klaidingai, todėl prieš iškirpdami peržiūrėkite sąrašą. 25 minučių įrašas nuskaitomas per minutę ar dvi. Nuskaitymas ir kirpimas vyksta jūsų kompiuteryje.",
+      "byHand": "Atkovotus kamuolius, gynybą ir visa kita, kas nėra krepšys, vis tiek žymite patys. Kaip tai daryti, aprašo {link}.",
+      "byHandLink": "rungtynių įrašo analizės vadovas"
+    },
+    "faq": [
+      {
+        "q": "Ar programa gali automatiškai iškirpti krepšinio epizodus?",
+        "a": "Basketball Video Analyzer iškerpa krepšius, jei rungtynių įraše yra įkomponuota rezultato grafika, kuri nekeičia vietos. Programa nuskaito grafiką, kiekvieną krepšį išvardija kaip klipo juodraštį ir iškerpa tuos, kuriuos paliekate. Funkcija eksperimentinė ir neranda atkovotų kamuolių, klaidų ar žaidėjų."
+      },
+      {
+        "q": "Ar tai veiks su mano švieslente?",
+        "a": "Veikia su rezultato grafika, kuri yra vaizdo dalis ir nejuda. Nubrėžiate rėmelius ir įrašote, ką rodo keli kadrai, kad programa išmoktų tos grafikos skaitmenis. Su salės švieslente, kurią filmuoja judanti kamera, neveikia."
+      },
+      {
+        "q": "Ar tai nemokama?",
+        "a": "Taip. Basketball Video Analyzer yra nemokama ir atvirojo kodo, veikia Windows, macOS ir Linux. Rezultato nuskaitymas yra programos dalis ir vyksta jūsų kompiuteryje."
+      }
+    ],
+    "cta": {
+      "heading": "Išbandykite su vienomis rungtynėmis",
+      "body": "Paimkite įrašą su rezultatu ekrane ir pažiūrėkite, kiek juodraščiai pataiko. Nemokamai, Windows, macOS ir Linux."
     }
   },
   "forCoaches": {

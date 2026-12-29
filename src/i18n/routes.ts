@@ -50,6 +50,7 @@ export const routes = {
   vsHoopsalytics: { path: "/vs-hoopsalytics/", indexed: true },
   vsOnce: { path: "/vs-once/", indexed: true },
   shotChart: { path: "/shot-chart/", indexed: true },
+  automaticClips: { path: "/automatic-clips/", indexed: true },
   privacy: { path: "/privacy/", indexed: true },
   notFound: { path: "/404/", indexed: false },
 } as const;

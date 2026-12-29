@@ -43,6 +43,10 @@
       "label": "How to break down game film",
       "blurb": "Three passes through a game: load it, mark the plays, export the folders."
     },
+    "automaticClips": {
+      "label": "Clips from the on-screen score",
+      "blurb": "The app reads a stream's score graphic and drafts a clip for each basket. Experimental."
+    },
     "forCoaches": {
       "label": "Film review for coaches",
       "blurb": "A weekly rhythm that fits in one sitting."
@@ -394,6 +398,8 @@
       "heading": "If the stream shows the score, let the app find the baskets",
       "body": "A lot of club streams burn a score graphic into the corner of the video. The Read the scoreboard button, above the video, scans that graphic twice a second and lists every basket with its quarter, game clock, team, and 2PT or 3PT. You draw a box around each score once, and around the game clock and shot clock if the graphic has them. Then you type the numbers a few frames show, and the app learns that graphic's digits.",
       "body2": "A 25-minute video takes a minute or two to read. It is still marked experimental, so check the drafts you're unsure of, untick any misreads, and cut the rest in one go. With a shot clock it also tags each basket Transition, Half court, Late clock or Second chance. It won't work on a scoreboard filmed by a moving camera, because the boxes have to stay put.",
+      "more": "The {link} covers what your video needs and what each clip comes with.",
+      "moreLink": "page on clips from the on-screen score",
       "shot": {
         "alt": "The Read the scoreboard window at step 4 of 4: SIMECQ 78, Lobos 70, the score in each quarter, points per possession and five scoring runs, then a list of 62 draft clips with when, team, shot and possession, above the buttons Change the boxes and Cut clips (62).",
         "caption": "The review step, here on made-up readings. Free throws stay out of the drafts unless you tick the box, and the clips land in team, 3PT and possession categories."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Try the workflow",
       "body": "Basketball Video Analyzer is free and open source, on Windows, macOS, and Linux. Your film stays on your computer."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Automatic Basketball Clips From the On-Screen Score",
+      "fullTitle": "Automatic Basketball Clips From the On-Screen Score, Free",
+      "description": "Draft a clip for every basket from the score graphic on your game video, check the list and cut. Free, experimental, and it runs on your computer."
+    },
+    "schema": {
+      "breadcrumb": "Clips from the on-screen score"
+    },
+    "h1": "Automatic basketball clips from the score on screen",
+    "intro": "Software can turn the baskets in a game video into clips for you if the score is shown as a graphic on screen. Basketball Video Analyzer, a free desktop app, reads that graphic and drafts a clip for every basket, which you check before cutting.",
+    "experimental": "The feature is experimental and only finds baskets. It does not pick out rebounds, turnovers or players.",
+    "needs": {
+      "heading": "What your video needs",
+      "body": "The score has to be burned into the picture and stay in one place, as it does on many streams. The app reads it twice a second, in every game video in the project.",
+      "body2": "The boxes you draw around the numbers stay where you put them, so a gym scoreboard filmed by a moving camera will not work."
+    },
+    "steps": {
+      "heading": "From video to clips",
+      "list": [
+        "Add the game video to a project and press Read the scoreboard, above the video.",
+        "Draw a box around each team's score. Add boxes for the game clock and the shot clock if the graphic shows them.",
+        "Type what a few frames show. The app learns the digits from your answers, then reads the video.",
+        "Go through the drafts, watch any you doubt, untick the wrong ones and press Cut clips."
+      ]
+    },
+    "shot": {
+      "alt": "The review step of Read the scoreboard: the final score and 62 draft clips, each with a tick box, when it happened, the shot and the possession, and a Cut clips button.",
+      "caption": "Part of the review step, with the team column left out. The readings are made up."
+    },
+    "drafts": {
+      "heading": "What each clip comes with",
+      "body": "Every draft has the team and the shot: 2PT, 3PT or free throw. With a box on the game clock you also get the quarter or half and the time left. With a box on the shot clock, each basket is tagged Transition, Half court, Late clock or Second chance.",
+      "body2": "A clip starts 9 seconds before the score changes on screen and ends 1.5 seconds after. Free throws are left out unless you tick Include free throws. The cut clips are filed under a category for each team, with 3PT and possession categories."
+    },
+    "check": {
+      "heading": "Check the drafts",
+      "body": "A digit can be misread, so look over the list before you cut. A 25-minute video takes a minute or two to read. The reading and the cutting happen on your computer.",
+      "byHand": "Rebounds, stops and anything else that is not a basket you still mark yourself. The {link} covers that.",
+      "byHandLink": "film breakdown guide"
+    },
+    "faq": [
+      {
+        "q": "Can software cut basketball highlights automatically?",
+        "a": "Basketball Video Analyzer can cut the baskets if your game video has a score graphic burned into it that stays in one place. It reads the graphic, lists every basket as a draft clip and cuts the ones you keep. The feature is experimental and does not find rebounds, turnovers or players."
+      },
+      {
+        "q": "Does it work with my scoreboard?",
+        "a": "It works with a score graphic that is part of the video and does not move. You draw the boxes and type what a few frames show, so the app learns that graphic's digits. It does not work with a gym scoreboard filmed by a moving camera."
+      },
+      {
+        "q": "Is it free?",
+        "a": "Yes. Basketball Video Analyzer is free and open source, and runs on Windows, macOS and Linux. Reading the scoreboard is part of the app and happens on your computer."
+      }
+    ],
+    "cta": {
+      "heading": "Try it on one game",
+      "body": "Pick a video with the score on screen and see what the drafts get right. Free, on Windows, macOS and Linux."
     }
   },
   "forCoaches": {

@@ -17,6 +17,7 @@ export const GUIDE_GROUPS = ['guide', 'roundup', 'compare'] as const;
 // footer, the homepage and the RelatedGuides cross-links so the list can't drift.
 export const guides: Guide[] = [
   { route: 'filmBreakdown', group: 'guide' },
+  { route: 'automaticClips', group: 'guide' },
   { route: 'forCoaches', group: 'guide' },
   { route: 'scouting', group: 'guide' },
   { route: 'freeAlternative', group: 'compare', short: 'Hudl' },

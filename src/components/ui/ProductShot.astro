@@ -16,20 +16,22 @@ interface Props {
   alt: string;
   /** Something the image and the paragraph above it do not already say. */
   caption: string;
+  /** For a tall crop of one panel: 28rem wide at most, so its text stays legible on a phone. */
+  narrow?: boolean;
 }
 
-const { src, alt, caption } = Astro.props;
+const { src, alt, caption, narrow = false } = Astro.props;
 ---
 
 {/* The page gutter is 1rem, then 2.5rem from sm, so the width leaves both. */}
-<figure class="my-10 w-[min(100vw-2rem,44rem)] sm:w-[min(100vw-5rem,44rem)]">
+<figure class:list={["my-10", narrow ? "w-[min(100vw-2rem,28rem)]" : "w-[min(100vw-2rem,44rem)] sm:w-[min(100vw-5rem,44rem)]"]}>
   <div class="overflow-hidden border border-warm-400">
     <Image
       src={src}
       alt={alt}
-      widths={[704, 1408]}
+      widths={narrow ? [448, 770] : [704, 1408]}
       {/* 784px is where min(100vw-5rem, 44rem) stops growing. */}
-      sizes="(min-width: 784px) 704px, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 2rem)"
+      sizes={narrow ? "(min-width: 480px) 448px, calc(100vw - 2rem)" : "(min-width: 784px) 704px, (min-width: 640px) calc(100vw - 5rem), calc(100vw - 2rem)"}
       format="webp"
       quality={80}
     />

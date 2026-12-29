@@ -43,6 +43,10 @@
       "label": "Maç videosu nasıl analiz edilir",
       "blurb": "Bir maçta üç geçiş: yükleyin, oyunları işaretleyin, klasörleri dışa aktarın."
     },
+    "automaticClips": {
+      "label": "Ekrandaki skordan klipler",
+      "blurb": "Uygulama yayındaki skor grafiğini okur ve her basket için bir klip önerir. Deneysel."
+    },
     "forCoaches": {
       "label": "Antrenörler için video analizi",
       "blurb": "Tek oturuşta biten haftalık bir düzen."
@@ -394,6 +398,8 @@
       "heading": "Yayında skor görünüyorsa basketları uygulama bulsun",
       "body": "Birçok kulüp yayını videonun köşesine bir skor grafiği basar. Videonun üstündeki Skor tabelasını oku düğmesi bu grafiği saniyede iki kez tarar ve her basketi periyodu, maç saati, takımı ve 2 veya 3 sayılık olmasıyla listeler. Her skorun etrafına bir kez kutu çizersiniz; grafikte varsa maç saatinin ve hücum saatinin etrafına da. Sonra birkaç karede görünen sayıları yazarsınız ve uygulama o grafiğin rakamlarını öğrenir.",
       "body2": "25 dakikalık bir videoyu okumak bir iki dakika sürer. Hâlâ deneysel olarak işaretli, bu yüzden emin olmadığınız taslakları kontrol edin, yanlış okunanların işaretini kaldırın ve geri kalanını tek seferde kesin. Hücum saati varsa her basketi Geçiş hücumu, Set hücumu, Hücum sonu veya İkinci şans olarak da etiketler. Hareket eden bir kameranın çektiği skor tabelasında çalışmaz, çünkü kutuların yerinde durması gerekir.",
+      "more": "Videonuzda ne olması gerektiği ve her klipte neler olduğu {link} sayfasında anlatılıyor.",
+      "moreLink": "ekrandaki skordan klipler",
       "shot": {
         "alt": "4 adımın 4.'sünde Skor tabelasını oku penceresi: SIMECQ 78, Lobos 70, her periyodun skoru, hücum başına sayı ve beş seri; sonra zaman, takım, şut ve hücum bilgisiyle 62 taslak klibin listesi, en altta Kutuları değiştir ve Klipleri kes (62) düğmeleri.",
         "caption": "Uydurma okumalarla gözden geçirme adımı. Kutuyu işaretlemezseniz serbest atışlar taslaklara girmez; klipler takım, 3 sayı ve hücum kategorilerine düşer."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Bu akışı deneyin",
       "body": "Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Videolarınız bilgisayarınızda kalır."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Ekrandaki skordan otomatik basketbol klipleri",
+      "fullTitle": "Ekrandaki skordan otomatik basketbol klipleri, ücretsiz",
+      "description": "Maç videosundaki skor grafiğinden her basket için bir klip taslağı. Kontrol edip kesersiniz. Ücretsiz, deneysel ve bilgisayarınızda çalışır."
+    },
+    "schema": {
+      "breadcrumb": "Ekrandaki skordan klipler"
+    },
+    "h1": "Ekrandaki skordan otomatik basketbol klipleri",
+    "intro": "Skor ekranda bir grafik olarak görünüyorsa, bir yazılım maç videosundaki basketleri sizin yerinize kesebilir. Ücretsiz bir masaüstü uygulaması olan Basketball Video Analyzer bu grafiği okur ve her basket için, kesmeden önce kontrol ettiğiniz bir klip taslağı hazırlar.",
+    "experimental": "Bu özellik deneyseldir ve yalnızca basketleri bulur. Ribaundları, top kayıplarını ve oyuncuları ayırt etmez.",
+    "needs": {
+      "heading": "Videonuzda ne olmalı",
+      "body": "Skor görüntünün içine gömülü olmalı ve birçok yayında olduğu gibi aynı yerde kalmalıdır. Uygulama onu projedeki her maç videosunda saniyede iki kez okur.",
+      "body2": "Sayıların etrafına çizdiğiniz kutular koyduğunuz yerde kalır, bu yüzden hareket eden bir kameranın çektiği salon skor tabelası işe yaramaz."
+    },
+    "steps": {
+      "heading": "Videodan kliplere",
+      "list": [
+        "Maç videosunu bir projeye ekleyin ve videonun üstündeki Skor tabelasını oku düğmesine basın.",
+        "Her takımın skorunun etrafına bir kutu çizin. Grafikte maç saati ve hücum saati görünüyorsa onlar için de kutu ekleyin.",
+        "Birkaç karede görüneni yazın. Uygulama rakamları yanıtlarınızdan öğrenir, sonra videoyu okur.",
+        "Taslakları gözden geçirin, şüpheli olanları izleyin, yanlışların işaretini kaldırın ve Klipleri kes düğmesine basın."
+      ]
+    },
+    "shot": {
+      "alt": "Skor tabelasını oku özelliğinin kontrol adımı: maç sonucu ve her biri onay kutusu, zaman, şut ve hücum bilgisi taşıyan 62 klip taslağı ile klipleri kesme düğmesi.",
+      "caption": "Kontrol adımının takım sütunu çıkarılmış bir bölümü. Okumalar uydurmadır ve uygulama İngilizcedir."
+    },
+    "drafts": {
+      "heading": "Her klipte neler var",
+      "body": "Her taslakta takım ve atış türü yazar: 2PT, 3PT veya serbest atış. Maç saatine kutu çizerseniz periyot veya devre ile kalan süre de gelir. Hücum saatine kutu çizerseniz her basket Geçiş hücumu, Set hücumu, Hücum sonu veya İkinci şans olarak etiketlenir.",
+      "body2": "Bir klip, ekrandaki skor değişmeden 9 saniye önce başlar ve 1,5 saniye sonra biter. Serbest atışları dahil et seçeneğini işaretlemezseniz serbest atışlar listeye girmez. Kesilen klipler her takım için bir kategoriye, ayrıca 3PT ve hücum türü kategorilerine konur."
+    },
+    "check": {
+      "heading": "Taslakları kontrol edin",
+      "body": "Bir rakam yanlış okunabilir, bu yüzden kesmeden önce listeye bakın. 25 dakikalık bir videoyu okumak bir iki dakika sürer. Okuma ve kesme bilgisayarınızda yapılır.",
+      "byHand": "Ribaundları, savunmaları ve basket olmayan her şeyi yine kendiniz işaretlersiniz. Nasıl yapılacağı {link} sayfasında anlatılıyor.",
+      "byHandLink": "maç videosu analizi rehberi"
+    },
+    "faq": [
+      {
+        "q": "Bir yazılım basketbol pozisyonlarını otomatik olarak kesebilir mi?",
+        "a": "Maç videonuzda yeri değişmeyen gömülü bir skor grafiği varsa Basketball Video Analyzer basketleri keser. Grafiği okur, her basketi klip taslağı olarak listeler ve sizin tuttuklarınızı keser. Özellik deneyseldir; ribaundları, top kayıplarını ve oyuncuları bulmaz."
+      },
+      {
+        "q": "Benim skor tabelamla çalışır mı?",
+        "a": "Videonun parçası olan ve yerinden oynamayan bir skor grafiğiyle çalışır. Kutuları çizip birkaç karede görüneni yazarsınız, uygulama da o grafiğin rakamlarını öğrenir. Hareket eden bir kameranın çektiği salon skor tabelasıyla çalışmaz."
+      },
+      {
+        "q": "Ücretsiz mi?",
+        "a": "Evet. Basketball Video Analyzer ücretsiz ve açık kaynaktır; Windows, macOS ve Linux'ta çalışır. Skor okuma uygulamanın bir parçasıdır ve bilgisayarınızda yapılır."
+      }
+    ],
+    "cta": {
+      "heading": "Bir maçta deneyin",
+      "body": "Skorun ekranda göründüğü bir video seçin ve taslakların neleri doğru bulduğuna bakın. Windows, macOS ve Linux'ta ücretsiz."
     }
   },
   "forCoaches": {

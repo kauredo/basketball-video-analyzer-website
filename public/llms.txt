@@ -31,6 +31,7 @@ The interface ships in 11 languages: English, Portuguese, Spanish, French, Itali
 ## Guides
 
 - [How to break down game film](https://basketballvideoanalyzer.com/film-breakdown/): How to analyze basketball game film in three passes: load it, mark the plays, export the folders. Answers how to tag plays and cut clips on a computer, and how to analyze film for free.
+- [Automatic clips from the on-screen score](https://basketballvideoanalyzer.com/automatic-clips/): If a game video has a score graphic burned into it, the app drafts a clip for every basket. Experimental, baskets only. Answers whether software can cut basketball highlights automatically.
 - [Film review for coaches](https://basketballvideoanalyzer.com/for-coaches/): A weekly rhythm that fits in one sitting.
 - [Scouting opponents from film](https://basketballvideoanalyzer.com/scouting/): Read a team's tendencies off their own tape, across more than one game.
 - [A free alternative to Hudl](https://basketballvideoanalyzer.com/free-alternative/): What Hudl does that this doesn't, and what this does.

@@ -43,6 +43,10 @@
       "label": "Kako analizirati snimak utakmice",
       "blurb": "Tri prolaza kroz utakmicu: učitajte je, označite akcije, izvezite fascikle."
     },
+    "automaticClips": {
+      "label": "Klipovi iz rezultata na ekranu",
+      "blurb": "Aplikacija čita grafiku rezultata iz prenosa i predlaže klip za svaki koš. Eksperimentalno."
+    },
     "forCoaches": {
       "label": "Analiza snimaka za trenere",
       "blurb": "Nedeljni ritam koji staje u jedno sedenje."
@@ -394,6 +398,8 @@
       "heading": "Ako prenos prikazuje rezultat, neka aplikacija pronađe koševe",
       "body": "Mnogi klupski prenosi utiskuju grafiku rezultata u ugao snimka. Dugme Pročitaj rezultat, iznad snimka, skenira tu grafiku dva puta u sekundi i navodi svaki koš sa četvrtinom, satom utakmice, ekipom i 2PT ili 3PT. Jednom nacrtate okvir oko svakog rezultata, i oko sata utakmice i sata za napad ako ih grafika ima. Zatim upišete brojeve koje prikazuje nekoliko kadrova, i aplikacija nauči cifre te grafike.",
       "body2": "Snimak od 25 minuta se čita minut-dva. Još je označeno kao eksperimentalno, pa proverite predloge u koje niste sigurni, isključite pogrešno pročitane i isecite ostale odjednom. Sa satom za napad označava i svaki koš kao Tranzicija, Postavljeni napad, Kraj napada ili Druga prilika. Neće raditi na semaforu koji snima kamera u pokretu, jer okviri moraju da stoje na mestu.",
+      "more": "Šta snimak mora da ima i šta dobija svaki klip, objašnjava {link}.",
+      "moreLink": "stranica o klipovima iz rezultata",
       "shot": {
         "alt": "Prozor Pročitaj rezultat u koraku 4 od 4: SIMECQ 78, Lobos 70, rezultat po četvrtinama, poeni po napadu i pet serija, zatim lista od 62 predložena klipa sa vremenom, ekipom, šutem i napadom, iznad dugmadi Promeni okvire i Iseci klipove (62).",
         "caption": "Korak pregleda, ovde na izmišljenim očitavanjima. Slobodna bacanja ostaju van predloga ako ne označite polje, a klipovi završavaju u kategorijama za ekipu, 3PT i napad."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Probajte ovaj postupak",
       "body": "Basketball Video Analyzer je besplatan i otvorenog koda, na Windowsu, macOS-u i Linuxu. Vaši snimci ostaju na vašem računaru."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Automatski košarkaški klipovi iz rezultata na ekranu",
+      "fullTitle": "Automatski košarkaški klipovi iz rezultata, besplatno",
+      "description": "Predlog klipa za svaki koš, pročitan iz grafike rezultata na snimku utakmice. Proverite i isecite. Besplatno, eksperimentalno, na vašem računaru."
+    },
+    "schema": {
+      "breadcrumb": "Klipovi iz rezultata na ekranu"
+    },
+    "h1": "Automatski košarkaški klipovi iz rezultata na ekranu",
+    "intro": "Softver može umesto vas da iseče koševe iz snimka utakmice ako je rezultat prikazan kao grafika na ekranu. Basketball Video Analyzer, besplatna desktop aplikacija, čita tu grafiku i predlaže klip za svaki koš, koji proverite pre sečenja.",
+    "experimental": "Funkcija je eksperimentalna i nalazi samo koševe. Ne prepoznaje skokove, izgubljene lopte ni igrače.",
+    "needs": {
+      "heading": "Šta vaš snimak mora da ima",
+      "body": "Rezultat mora biti utisnut u sliku i ostati na istom mestu, kao na mnogim prenosima. Aplikacija ga čita dva puta u sekundi, na svim snimcima utakmica u projektu.",
+      "body2": "Okviri koje nacrtate oko brojeva ostaju tamo gde ste ih postavili, pa semafor u hali koji snima kamera u pokretu neće raditi."
+    },
+    "steps": {
+      "heading": "Od snimka do klipova",
+      "list": [
+        "Dodajte snimak utakmice u projekat i pritisnite Pročitaj rezultat, iznad snimka.",
+        "Nacrtajte okvir oko poena svake ekipe. Dodajte okvire za sat utakmice i sat za napad ako ih grafika prikazuje.",
+        "Upišite ono što prikazuje nekoliko kadrova. Aplikacija uči cifre iz vaših odgovora, a zatim čita snimak.",
+        "Prođite kroz predloge, pogledajte sumnjive, isključite pogrešne i pritisnite Iseci klipove."
+      ]
+    },
+    "shot": {
+      "alt": "Korak pregleda u funkciji Pročitaj rezultat: konačan rezultat i 62 predložena klipa, svaki sa poljem za potvrdu, vremenom, šutem i napadom, i dugme za sečenje.",
+      "caption": "Deo koraka pregleda bez kolone sa ekipom. Očitavanja su izmišljena, a aplikacija je na engleskom."
+    },
+    "drafts": {
+      "heading": "Šta dobija svaki klip",
+      "body": "Svaki predlog ima ekipu i vrstu šuta: 2PT, 3PT ili slobodno bacanje. Sa okvirom na satu utakmice dobijate i četvrtinu ili poluvreme i preostalo vreme. Sa okvirom na satu za napad, svaki koš je označen kao Tranzicija, Postavljeni napad, Kraj napada ili Druga prilika.",
+      "body2": "Klip počinje 9 sekundi pre promene rezultata na ekranu i završava se 1,5 sekundi posle nje. Slobodna bacanja su izostavljena, osim ako uključite opciju Uključi slobodna bacanja. Isečeni klipovi idu u kategoriju za svaku ekipu, kao i u kategorije za 3PT i vrstu napada."
+    },
+    "check": {
+      "heading": "Proverite predloge",
+      "body": "Cifra može biti pogrešno pročitana, pa pregledajte spisak pre sečenja. Snimak od 25 minuta se čita minut-dva. Čitanje i sečenje se obavljaju na vašem računaru.",
+      "byHand": "Skokove, odbrane i sve što nije koš i dalje označavate sami. Kako, objašnjava {link}.",
+      "byHandLink": "vodič za analizu snimka utakmice"
+    },
+    "faq": [
+      {
+        "q": "Može li softver automatski da iseče košarkaške akcije?",
+        "a": "Basketball Video Analyzer seče koševe ako snimak utakmice ima utisnutu grafiku rezultata koja ostaje na istom mestu. Čita grafiku, navodi svaki koš kao predlog klipa i seče one koje zadržite. Funkcija je eksperimentalna i ne nalazi skokove, izgubljene lopte ni igrače."
+      },
+      {
+        "q": "Da li radi sa mojim semaforom?",
+        "a": "Radi sa grafikom rezultata koja je deo snimka i ne pomera se. Nacrtate okvire i upišete ono što prikazuje nekoliko kadrova, da aplikacija nauči cifre te grafike. Ne radi sa semaforom u hali koji snima kamera u pokretu."
+      },
+      {
+        "q": "Da li je besplatno?",
+        "a": "Da. Basketball Video Analyzer je besplatan i otvorenog koda, i radi na Windowsu, macOS-u i Linuxu. Čitanje rezultata je deo aplikacije i obavlja se na vašem računaru."
+      }
+    ],
+    "cta": {
+      "heading": "Probajte na jednoj utakmici",
+      "body": "Izaberite snimak sa rezultatom na ekranu i pogledajte koliko predlozi pogađaju. Besplatno za Windows, macOS i Linux."
     }
   },
   "forCoaches": {

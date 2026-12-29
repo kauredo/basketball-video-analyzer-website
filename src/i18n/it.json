@@ -43,6 +43,10 @@
       "label": "Come analizzare il video di una partita",
       "blurb": "Tre passaggi su una partita: caricala, segna le azioni, esporta le cartelle."
     },
+    "automaticClips": {
+      "label": "Clip dal punteggio a schermo",
+      "blurb": "L'app legge la grafica del punteggio di una diretta e propone una clip per canestro. Sperimentale."
+    },
     "forCoaches": {
       "label": "Analisi video per allenatori",
       "blurb": "Un ritmo settimanale che si fa in una sola seduta."
@@ -394,6 +398,8 @@
       "heading": "Se la diretta mostra il punteggio, lascia che l'app trovi i canestri",
       "body": "Molte dirette dei club mettono una grafica del punteggio nell'angolo del video. Il pulsante Leggi il punteggio, sopra il video, analizza quella grafica due volte al secondo ed elenca ogni canestro con quarto, cronometro di gara, squadra e 2PT o 3PT. Disegni una volta un riquadro intorno a ogni punteggio, e intorno al cronometro di gara e al cronometro dei 24 se la grafica li mostra. Poi scrivi i numeri che compaiono in qualche fotogramma, e l'app impara le cifre di quella grafica.",
       "body2": "Un video di 25 minuti si legge in un minuto o due. La funzione è ancora sperimentale, quindi controlla le clip proposte di cui non sei sicuro, togli la spunta a quelle lette male e taglia le altre in un colpo solo. Con il cronometro dei 24 classifica anche ogni canestro come Transizione, Attacco schierato, Fine dei 24 o Seconda opportunità. Non funziona con un tabellone ripreso da una telecamera che si muove, perché i riquadri devono restare fermi.",
+      "more": "La {link} spiega cosa serve nel video e cosa c'è in ogni clip.",
+      "moreLink": "pagina sulle clip dal punteggio",
       "shot": {
         "alt": "La finestra Leggi il punteggio al passo 4 di 4: SIMECQ 78, Lobos 70, il punteggio di ogni quarto, i punti per possesso e cinque parziali, poi un elenco di 62 clip proposte con quando, squadra, tiro e possesso, sopra i pulsanti Cambia i riquadri e Taglia le clip (62).",
         "caption": "Il passo di revisione, qui con letture inventate. I tiri liberi restano fuori dalle clip proposte a meno che non spunti la casella, e le clip finiscono in categorie per squadra, 3PT e possesso."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Prova il metodo",
       "body": "Basketball Video Analyzer è gratuito e open source, su Windows, macOS e Linux. I tuoi video restano sul tuo computer."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Clip di basket automatiche dal punteggio a schermo",
+      "fullTitle": "Clip di basket automatiche dal punteggio a schermo, gratis",
+      "description": "Una clip proposta per ogni canestro, letta dalla grafica del punteggio nel video. Controlli e tagli. Gratis, sperimentale, sul tuo computer."
+    },
+    "schema": {
+      "breadcrumb": "Clip dal punteggio a schermo"
+    },
+    "h1": "Clip di basket automatiche dal punteggio a schermo",
+    "intro": "Un software può ritagliare per te i canestri dal video di una partita, se il punteggio compare in una grafica a schermo. Basketball Video Analyzer, un'app desktop gratuita, legge quella grafica e propone una clip per ogni canestro, da controllare prima di tagliare.",
+    "experimental": "La funzione è sperimentale e trova solo i canestri. Non individua rimbalzi, palle perse né giocatori.",
+    "needs": {
+      "heading": "Cosa serve nel video",
+      "body": "Il punteggio deve essere impresso nell'immagine e restare nello stesso punto, come in molte dirette. L'app lo legge due volte al secondo, in tutti i video di gara del progetto.",
+      "body2": "I riquadri che disegni intorno ai numeri restano dove li metti, quindi il tabellone del palazzetto ripreso da una telecamera in movimento non va bene."
+    },
+    "steps": {
+      "heading": "Dal video alle clip",
+      "list": [
+        "Aggiungi il video della partita a un progetto e premi Leggi il punteggio, sopra il video.",
+        "Disegna un riquadro intorno al punteggio di ogni squadra. Aggiungi i riquadri per il cronometro di gara e quello dei 24 se la grafica li mostra.",
+        "Scrivi quello che si vede in qualche fotogramma. L'app impara le cifre dalle tue risposte, poi legge il video.",
+        "Scorri le proposte, guarda quelle dubbie, togli la spunta a quelle sbagliate e premi Taglia le clip."
+      ]
+    },
+    "shot": {
+      "alt": "Il passo di revisione di Leggi il punteggio: il risultato finale e 62 clip proposte, ognuna con una casella, il momento, il tiro e il possesso, e un pulsante per tagliare le clip.",
+      "caption": "Una parte del passo di revisione, senza la colonna della squadra. Le letture sono inventate e l'app è in inglese."
+    },
+    "drafts": {
+      "heading": "Cosa c'è in ogni clip",
+      "body": "Ogni proposta indica la squadra e il tipo di tiro: 2PT, 3PT o tiro libero. Con un riquadro sul cronometro di gara hai anche il quarto o il tempo e i minuti rimasti. Con un riquadro sul cronometro dei 24, ogni canestro viene classificato come Transizione, Attacco schierato, Fine dei 24 o Seconda opportunità.",
+      "body2": "Una clip inizia 9 secondi prima che il punteggio cambi a schermo e finisce 1,5 secondi dopo. I tiri liberi restano fuori, a meno che non spunti Includi i tiri liberi. Le clip tagliate finiscono in una categoria per squadra, più quelle per i 3PT e il tipo di possesso."
+    },
+    "check": {
+      "heading": "Controlla le proposte",
+      "body": "Una cifra può essere letta male, quindi scorri l'elenco prima di tagliare. Un video di 25 minuti si legge in un minuto o due. Lettura e taglio avvengono sul tuo computer.",
+      "byHand": "Rimbalzi, difese e tutto ciò che non è un canestro li segni ancora a mano. La {link} spiega come.",
+      "byHandLink": "guida per analizzare il video di una partita"
+    },
+    "faq": [
+      {
+        "q": "Esiste un software che taglia le azioni di basket in automatico?",
+        "a": "Basketball Video Analyzer taglia i canestri se il video della partita ha una grafica del punteggio impressa, sempre nello stesso punto. Legge la grafica, elenca ogni canestro come clip proposta e taglia quelle che tieni. La funzione è sperimentale e non trova rimbalzi, palle perse né giocatori."
+      },
+      {
+        "q": "Funziona con il mio tabellone?",
+        "a": "Funziona con una grafica del punteggio che fa parte del video e non si muove. Disegni i riquadri e scrivi quello che si vede in qualche fotogramma, così l'app impara le cifre di quella grafica. Non funziona con il tabellone del palazzetto ripreso da una telecamera in movimento."
+      },
+      {
+        "q": "È gratuito?",
+        "a": "Sì. Basketball Video Analyzer è gratuito e open source, e gira su Windows, macOS e Linux. La lettura del punteggio fa parte dell'app e avviene sul tuo computer."
+      }
+    ],
+    "cta": {
+      "heading": "Provalo su una partita",
+      "body": "Scegli un video con il punteggio a schermo e guarda cosa azzeccano le proposte. Gratis, su Windows, macOS e Linux."
     }
   },
   "forCoaches": {

@@ -8,6 +8,7 @@ type Dates = { published: string; modified: string };
 const english: Record<string, Dates> = {
   '/': { published: '2025-09-20', modified: '2026-12-28' },
   '/film-breakdown/': { published: '2026-06-01', modified: '2026-12-28' },
+  '/automatic-clips/': { published: '2026-12-28', modified: '2026-12-28' },
   '/for-coaches/': { published: '2026-06-01', modified: '2026-11-29' },
   '/scouting/': { published: '2026-06-01', modified: '2026-11-29' },
   '/free-alternative/': { published: '2026-06-01', modified: '2026-11-29' },

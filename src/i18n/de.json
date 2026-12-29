@@ -43,6 +43,10 @@
       "label": "Spielvideos analysieren",
       "blurb": "Drei Durchgänge durch ein Spiel: laden, Spielzüge markieren, Ordner exportieren."
     },
+    "automaticClips": {
+      "label": "Clips aus dem eingeblendeten Spielstand",
+      "blurb": "Die App liest die Spielstand-Grafik eines Streams und schlägt pro Korb einen Clip vor. Experimentell."
+    },
     "forCoaches": {
       "label": "Videoanalyse für Trainer",
       "blurb": "Ein Wochenrhythmus, der in eine Sitzung passt."
@@ -394,6 +398,8 @@
       "heading": "Wenn der Stream den Spielstand zeigt, findet die App die Körbe",
       "body": "Viele Vereinsstreams blenden eine Spielstand-Grafik in die Ecke des Videos ein. Der Button „Spielstand lesen“ über dem Video tastet diese Grafik zweimal pro Sekunde ab und listet jeden Korb mit Viertel, Spielzeit, Team und 2PT oder 3PT. Du ziehst einmal einen Rahmen um jeden Punktestand, und um Spieluhr und Wurfuhr, falls die Grafik sie hat. Dann tippst du die Zahlen ein, die ein paar Bilder zeigen, und die App lernt die Ziffern dieser Grafik.",
       "body2": "Ein 25-Minuten-Video ist in ein, zwei Minuten gelesen. Die Funktion ist noch als experimentell markiert, also prüf die Vorschläge, bei denen du unsicher bist, nimm Fehllesungen raus und schneide den Rest in einem Rutsch. Mit Wurfuhr taggt sie jeden Korb außerdem als Transition, Set-Angriff, Ende der Wurfuhr oder Zweite Chance. Bei einer Anzeigetafel, die mit einer bewegten Kamera gefilmt wurde, klappt es nicht, weil die Rahmen an ihrem Platz bleiben müssen.",
+      "more": "Was dein Video braucht und was jeder Clip mitbringt, steht auf der {link}.",
+      "moreLink": "Seite über Clips aus dem Spielstand",
       "shot": {
         "alt": "Das Fenster „Spielstand lesen“ bei Schritt 4 von 4: SIMECQ 78, Lobos 70, der Stand in jedem Viertel, Punkte pro Ballbesitz und fünf Läufe, dann eine Liste von 62 Clip-Vorschlägen mit Zeitpunkt, Team, Wurf und Ballbesitz, über den Buttons Rahmen ändern und Clips schneiden (62).",
         "caption": "Der Prüfschritt, hier mit erfundenen Werten. Freiwürfe bleiben aus den Vorschlägen draußen, wenn du das Kästchen nicht anhakst, und die Clips landen in Kategorien für Team, 3PT und Ballbesitz."
@@ -428,6 +434,66 @@
     "cta": {
       "heading": "Probier den Ablauf aus",
       "body": "Basketball Video Analyzer ist kostenlos und Open Source, für Windows, macOS und Linux. Deine Videos bleiben auf deinem Computer."
+    }
+  },
+  "automaticClips": {
+    "meta": {
+      "title": "Automatische Basketball-Clips aus dem eingeblendeten Spielstand",
+      "fullTitle": "Automatische Basketball-Clips aus dem Spielstand, kostenlos",
+      "description": "Ein Clip-Vorschlag pro Korb, gelesen aus der Spielstand-Grafik im Video. Du prüfst und schneidest. Kostenlos, experimentell, auf deinem Rechner."
+    },
+    "schema": {
+      "breadcrumb": "Clips aus dem eingeblendeten Spielstand"
+    },
+    "h1": "Automatische Basketball-Clips aus dem eingeblendeten Spielstand",
+    "intro": "Software kann die Körbe für dich aus einem Spielvideo schneiden, wenn der Spielstand als Grafik eingeblendet ist. Basketball Video Analyzer, eine kostenlose Desktop-App, liest diese Grafik und schlägt für jeden Korb einen Clip vor, den du vor dem Schneiden prüfst.",
+    "experimental": "Die Funktion ist experimentell und findet nur Körbe. Rebounds, Ballverluste oder Spieler erkennt sie nicht.",
+    "needs": {
+      "heading": "Was dein Video braucht",
+      "body": "Der Spielstand muss ins Bild eingeblendet sein und an derselben Stelle bleiben, wie bei vielen Streams. Die App liest ihn zweimal pro Sekunde, in jedem Spielvideo des Projekts.",
+      "body2": "Die Rahmen um die Zahlen bleiben dort, wo du sie ziehst. Eine Anzeigetafel in der Halle, mit bewegter Kamera gefilmt, funktioniert deshalb nicht."
+    },
+    "steps": {
+      "heading": "Vom Video zu den Clips",
+      "list": [
+        "Füge das Spielvideo einem Projekt hinzu und klick über dem Video auf Spielstand lesen.",
+        "Zieh einen Rahmen um den Punktestand jedes Teams. Ergänze Rahmen für Spieluhr und Wurfuhr, falls die Grafik sie zeigt.",
+        "Tipp ein, was ein paar Bilder zeigen. Die App lernt die Ziffern aus deinen Antworten und liest dann das Video.",
+        "Geh die Vorschläge durch, sieh dir die unsicheren an, entferne bei falschen den Haken und klick auf Clips schneiden."
+      ]
+    },
+    "shot": {
+      "alt": "Der Prüfschritt von Spielstand lesen: der Endstand und 62 vorgeschlagene Clips, jeder mit Kästchen, Zeitpunkt, Wurf und Ballbesitz, und ein Knopf zum Schneiden.",
+      "caption": "Ein Ausschnitt des Prüfschritts ohne die Team-Spalte. Die Messwerte sind erfunden, die App ist auf Englisch."
+    },
+    "drafts": {
+      "heading": "Was jeder Clip mitbringt",
+      "body": "Jeder Vorschlag nennt das Team und den Wurf: 2PT, 3PT oder Freiwurf. Mit einem Rahmen auf der Spieluhr bekommst du auch das Viertel oder die Halbzeit und die Restzeit. Mit einem Rahmen auf der Wurfuhr wird jeder Korb als Transition, Set-Angriff, Ende der Wurfuhr oder Zweite Chance getaggt.",
+      "body2": "Ein Clip beginnt 9 Sekunden bevor sich der Spielstand im Bild ändert und endet 1,5 Sekunden danach. Freiwürfe bleiben draußen, außer du setzt den Haken bei Freiwürfe einbeziehen. Die geschnittenen Clips landen in einer Kategorie je Team, dazu in Kategorien für 3PT und die Art des Angriffs."
+    },
+    "check": {
+      "heading": "Prüf die Vorschläge",
+      "body": "Eine Ziffer kann falsch gelesen werden, also sieh die Liste vor dem Schneiden durch. Ein 25-Minuten-Video ist in ein, zwei Minuten gelesen. Lesen und Schneiden passieren auf deinem Rechner.",
+      "byHand": "Rebounds, Stops und alles andere, was kein Korb ist, markierst du weiter selbst. Wie das geht, steht in der {link}.",
+      "byHandLink": "Anleitung zur Spielanalyse"
+    },
+    "faq": [
+      {
+        "q": "Kann Software Basketball-Highlights automatisch schneiden?",
+        "a": "Basketball Video Analyzer schneidet die Körbe, wenn im Spielvideo eine Spielstand-Grafik eingeblendet ist, die an derselben Stelle bleibt. Die App liest die Grafik, listet jeden Korb als Clip-Vorschlag und schneidet die, die du behältst. Die Funktion ist experimentell und findet keine Rebounds, Ballverluste oder Spieler."
+      },
+      {
+        "q": "Funktioniert es mit meiner Anzeige?",
+        "a": "Es funktioniert mit einer Spielstand-Grafik, die Teil des Videos ist und sich nicht bewegt. Du ziehst die Rahmen und tippst ein, was ein paar Bilder zeigen, damit die App die Ziffern dieser Grafik lernt. Mit einer Anzeigetafel in der Halle, die mit bewegter Kamera gefilmt wurde, funktioniert es nicht."
+      },
+      {
+        "q": "Ist es kostenlos?",
+        "a": "Ja. Basketball Video Analyzer ist kostenlos und Open Source und läuft unter Windows, macOS und Linux. Das Lesen des Spielstands gehört zur App und passiert auf deinem Rechner."
+      }
+    ],
+    "cta": {
+      "heading": "Probier es an einem Spiel",
+      "body": "Nimm ein Video mit eingeblendetem Spielstand und sieh, was die Vorschläge richtig haben. Kostenlos für Windows, macOS und Linux."
     }
   },
   "forCoaches": {
