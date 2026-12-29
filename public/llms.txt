@@ -68,7 +68,7 @@ This site has the same pages in 11 languages. English is at the root, and every 
 ## Technical Details
 
 - Built with Electron, React, and TypeScript; video processing uses FFmpeg
-- Cross-platform: Windows (.exe), macOS 11 or later (a signed and notarized .dmg each for Apple Silicon and Intel), Linux (.deb and .rpm, for x64 and arm64)
+- Cross-platform: Windows (.exe), macOS 13 or later (a signed and notarized .dmg each for Apple Silicon and Intel), Linux (.deb and .rpm, for x64 and arm64)
 - Free and open source under AGPL-3.0
 - No subscriptions, no accounts, no data collection; clips and projects stay on your own machine
 - Created by kauredo (https://github.com/kauredo)
