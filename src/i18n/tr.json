@@ -335,7 +335,7 @@
         },
         {
           "os": "Linux",
-          "need": "64 bit, .deb (Ubuntu 18.04 veya sonrası) ya da .rpm"
+          "need": "64 bit, .deb (Ubuntu 20.04 veya sonrası) ya da .rpm"
         },
         {
           "os": "Bellek ve disk",

@@ -6,7 +6,7 @@ type Dates = { published: string; modified: string };
 // page. The sitemap's lastmod, the article meta tags and the Article JSON-LD all
 // read this, so bump `modified` when a page's content changes.
 const english: Record<string, Dates> = {
-  '/': { published: '2025-09-20', modified: '2026-12-28' },
+  '/': { published: '2025-09-20', modified: '2026-12-29' },
   '/film-breakdown/': { published: '2026-06-01', modified: '2026-12-28' },
   '/automatic-clips/': { published: '2026-12-28', modified: '2026-12-28' },
   '/for-coaches/': { published: '2026-06-01', modified: '2026-11-29' },
