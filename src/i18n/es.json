@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "Cómo analizar el vídeo de un partido rápido",
-      "fullTitle": "Cómo analizar vídeo de baloncesto rápido | Basketball Video Analyzer",
+      "fullTitle": "Cómo analizar y desglosar un partido de baloncesto en vídeo",
       "description": "Un método sencillo para cortar, etiquetar y exportar clips de baloncesto del vídeo de un partido, con todos los atajos de teclado. Gratis y de código abierto."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "Si además quieres los números del mismo partido, las estadísticas son otro trabajo. {link}, del mismo desarrollador, las registra en directo desde el banquillo en un móvil o una tableta.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "¿Cómo etiqueto jugadas y corto clips del vídeo de un partido de baloncesto en mi ordenador?",
+        "a": "Crea un proyecto en Basketball Video Analyzer, abre el archivo del partido y pulsa Espacio para reproducir. Pulsa Z donde empieza la jugada y M donde acaba, elige sus categorías y jugadores y guarda el clip. Cuando termines, exporta y tendrás una carpeta por categoría. La app es gratis en Windows, macOS y Linux."
+      },
+      {
+        "q": "¿Cómo puedo analizar un partido de baloncesto en vídeo gratis?",
+        "a": "Etiqueta las jugadas en Basketball Video Analyzer y abre Estadísticas. Cuenta los clips por categoría, cuarto y jugador, y dibuja una carta de tiro con los tiros cuyo punto marcaste. Puedes guardarlo todo como un informe de scouting en PDF. La app es gratis y de código abierto, y funciona sin conexión con archivos de vídeo de tu ordenador."
+      }
+    ],
     "cta": {
       "heading": "Prueba el método",
       "body": "Basketball Video Analyzer es gratis y de código abierto, para Windows, macOS y Linux. Tus vídeos se quedan en tu ordenador."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer frente a Hoopsalytics",
-      "fullTitle": "Hoopsalytics: precio, funciones y una alternativa gratis",
-      "description": "Hoopsalytics da sus precios por email y sus analistas pueden etiquetar tus partidos. Basketball Video Analyzer es gratis y el vídeo se queda en tu ordenador."
+      "fullTitle": "Alternativas a Hoopsalytics y precios para un club pequeño",
+      "description": "Alternativas a Hoopsalytics para un club pequeño, lo que cuesta cada una y una app gratis que deja el vídeo en tu ordenador."
     },
     "schema": {
       "breadcrumb": "frente a Hoopsalytics"
@@ -1072,6 +1082,14 @@
       "heading": "Cuál te encaja",
       "body": "Si quieres estadísticas completas sin pasarte las tardes etiquetando, y tus jugadores y sus familias tienen que poder verlo desde cualquier sitio, pide presupuesto a Hoopsalytics. Si prefieres etiquetar tú las jugadas que te interesan, guardar el vídeo en tu propio equipo y no pagar nada, esta herramienta hace eso."
     },
+    "others": {
+      "heading": "Otras alternativas a Hoopsalytics para un club pequeño",
+      "sportstories": "En {name}, el propio equipo del servicio etiqueta cada jugada del vídeo que subes y te devuelve estadísticas, cartas de tiro y clips de las mejores acciones. En baloncesto cuesta $10 por partido para equipos AAU y de club, $12 para colegios, institutos y sub-18 FIBA, y $15 para equipos universitarios, profesionales y sénior, más $5 al mes por equipo.",
+      "sportsvisio": "{name} usa IA para convertir el vídeo del partido que subes en estadísticas y clips de las mejores acciones. Los precios publicados son para el mercado de EE. UU.: el plan Base cuesta $149 al mes con 5 partidos incluidos, y Coach $750 por temporada con 20. Los partidos de más se pagan uno a uno. También tiene una prueba gratuita.",
+      "longomatch": "{name} es un programa de etiquetado para Windows y macOS en el que codificas tú el partido. El plan Basic, gratis, permite un proyecto con 50 eventos, y el plan Coach cuesta 5 € al mes o 50 € al año.",
+      "basketballStats": "{name}, del mismo desarrollador que esta app, registra estadísticas en directo en un móvil o una tableta y no corta archivos de vídeo. El plan Starter es gratis, con estadísticas completas en tus cinco partidos más recientes, y Coach cuesta $59.99 al año a su precio de lanzamiento.",
+      "checked": "Cada nombre enlaza a la página del propio fabricante de la que salen los datos, comprobados el 28 de diciembre de 2026."
+    },
     "faq": [
       {
         "q": "¿Cuánto cuesta Hoopsalytics?",
@@ -1084,6 +1102,10 @@
       {
         "q": "¿Quién etiqueta los partidos?",
         "a": "Hoopsalytics ofrece que sus analistas anoten tus partidos, o puedes etiquetarlos tú. En Basketball Video Analyzer etiquetas tú las jugadas con atajos de teclado."
+      },
+      {
+        "q": "¿Qué alternativas a Hoopsalytics hay para un club pequeño?",
+        "a": "En SportStories, el equipo del servicio etiqueta tu vídeo desde $10 por partido más $5 al mes por equipo, SportsVisio lo hace con IA desde $149 al mes en EE. UU., y LongoMatch es un programa en el que etiquetas tú, con un plan gratis limitado. Basketball Stats App, del desarrollador de esta app, registra estadísticas en directo durante el partido. Basketball Video Analyzer es gratis en Windows, macOS y Linux, y el vídeo lo etiquetas tú (precios comprobados el 28 de diciembre de 2026)."
       }
     ],
     "cta": {

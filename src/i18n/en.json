@@ -348,7 +348,7 @@
   "filmBreakdown": {
     "meta": {
       "title": "How to Break Down Game Film Fast",
-      "fullTitle": "How to Break Down Basketball Game Film Fast | Basketball Video Analyzer",
+      "fullTitle": "How to Analyze and Break Down Basketball Game Film",
       "description": "A simple workflow for cutting, tagging, and exporting basketball clips from game tape, with the full keyboard-shortcut list. Free and open source."
     },
     "schema": {
@@ -415,6 +415,16 @@
       "stats": "If you also want the numbers from the same game, the stats are a separate job. {link}, from the same developer, records them live from the bench on a phone or tablet.",
       "statsLink": "Basketball Stats App"
     },
+    "faq": [
+      {
+        "q": "How do I tag plays and cut clips from basketball game video on my computer?",
+        "a": "Make a project in Basketball Video Analyzer, open the game file and press Space to play. Press Z where a play starts and M where it ends, pick its categories and players, and save the clip. When you are done, export and you get a folder for each category. The app is free on Windows, macOS and Linux."
+      },
+      {
+        "q": "How can I analyze basketball game film for free?",
+        "a": "Tag the plays in Basketball Video Analyzer, then open Stats. It counts your clips by category, quarter and player, and draws a shot chart from the shots whose spot you marked. You can save all of it as a PDF scouting report. The app is free and open source, and it works offline with video files on your computer."
+      }
+    ],
     "cta": {
       "heading": "Try the workflow",
       "body": "Basketball Video Analyzer is free and open source, on Windows, macOS, and Linux. Your film stays on your computer."
@@ -991,8 +1001,8 @@
   "vsHoopsalytics": {
     "meta": {
       "title": "Basketball Video Analyzer vs Hoopsalytics",
-      "fullTitle": "Hoopsalytics Pricing, Features and a Free Alternative",
-      "description": "Hoopsalytics quotes prices by email and can have its analysts tag your games. Basketball Video Analyzer is free, and the film stays on your computer."
+      "fullTitle": "Hoopsalytics Alternatives and Pricing for a Small Club",
+      "description": "Hoopsalytics alternatives for a small club, what each one costs, and a free app that keeps your game film on your computer."
     },
     "schema": {
       "breadcrumb": "vs Hoopsalytics"
@@ -1072,6 +1082,14 @@
       "heading": "Which one fits you",
       "body": "If you want full stats without spending your evenings tagging, and your players and their families should watch from anywhere, ask Hoopsalytics for a quote. If you would rather tag the plays you care about yourself, keep the film on your own machine and pay nothing, this tool does that."
     },
+    "others": {
+      "heading": "Other Hoopsalytics alternatives for a small club",
+      "sportstories": "{name} has its own team tag every play in the film you upload and gives you back box scores, shot charts and highlight clips. Basketball costs $10 a game for AAU and club teams, $12 for middle school, high school and under-18 FIBA teams, and $15 for college, pro and adult teams, plus $5 a month per team.",
+      "sportsvisio": "{name} uses AI to turn the game video you upload into a box score and highlight clips. Its published prices are for the US market: Base is $149 a month with 5 games included, and Coach is $750 a season with 20. Games beyond that are paid one by one. It also has a free trial.",
+      "longomatch": "{name} is a tagging program for Windows and macOS in which you code the game yourself. The free Basic plan allows one project with 50 events, and the Coach plan is €5 a month or €50 a year.",
+      "basketballStats": "{name}, from the same developer as this app, records stats live on a phone or tablet and does not cut video files. The Starter plan is free, with full stats for your five newest games, and Coach is $59.99 a year at its launch price.",
+      "checked": "Each name links to the maker's page the details come from, checked 28 December 2026."
+    },
     "faq": [
       {
         "q": "How much does Hoopsalytics cost?",
@@ -1084,6 +1102,10 @@
       {
         "q": "Who tags the games?",
         "a": "Hoopsalytics offers to have its analysts score your games, or you can tag them yourself. In Basketball Video Analyzer you tag the plays yourself with keyboard shortcuts."
+      },
+      {
+        "q": "What are the alternatives to Hoopsalytics for a small club?",
+        "a": "SportStories has its team tag your film from $10 a game plus $5 a month per team, SportsVisio does it with AI from $149 a month in the US, and LongoMatch is a program you tag in yourself, with a limited free plan. Basketball Stats App, from this app's developer, records stats live during the game. Basketball Video Analyzer is free on Windows, macOS and Linux, and you tag the film yourself (prices checked 28 December 2026)."
       }
     ],
     "cta": {

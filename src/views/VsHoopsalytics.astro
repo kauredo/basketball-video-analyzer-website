@@ -24,6 +24,14 @@ const [src0, srcRest1] = split(p.sources.text, 'home');
 const [src1, srcRest2] = split(srcRest1, 'pricing');
 const [src2, src3] = split(srcRest2, 'faq');
 
+// Each name links to the maker's page its figures come from.
+const others = [
+  { key: 'sportstories', name: 'SportStories', href: 'https://sportstories.ai/home' },
+  { key: 'sportsvisio', name: 'SportsVisio', href: 'https://www.sportsvisio.com/pricing' },
+  { key: 'longomatch', name: 'LongoMatch', href: 'https://longomatch.com/en/pricing/' },
+  { key: 'basketballStats', name: 'Basketball Stats App', href: 'https://www.basketballstatsapp.com/pricing?utm_source=basketballvideoanalyzer&utm_medium=website&utm_campaign=vs-hoopsalytics' },
+] as const;
+
 // Shown on the page and sent as FAQPage JSON-LD, so the two cannot drift.
 const faq = p.faq;
 
@@ -133,6 +141,19 @@ const schema = {
       <p class="text-warm-700 leading-relaxed mb-5">
         {p.fit.body}
       </p>
+
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-warm-900 mt-12 mb-4">
+        {p.others.heading}
+      </h2>
+      {others.map(({ key, name, href }) => {
+        const [before, after] = split(p.others[key], 'name');
+        return (
+          <p class="text-warm-700 leading-relaxed mb-5">
+            {before}<a class="underline underline-offset-2 decoration-warm-400 hover:decoration-warm-900" href={href} rel="noopener">{name}</a>{after}
+          </p>
+        );
+      })}
+      <p class="text-sm text-warm-700 mb-8">{p.others.checked}</p>
 
       <PageFaq lang={lang} faq={p.faq} />
 
