@@ -6,6 +6,8 @@ Astro 7, static output, Tailwind 3 through PostCSS, deployed on Vercel. One Reac
 
 ## Run it
 
+Needs Node 24.
+
 ```sh
 npm install
 npm run dev       # http://localhost:4321
