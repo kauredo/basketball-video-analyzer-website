@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Break down basketball game film on your own laptop.",
-    "intro": "I'm a basketball coach. I got tired of scrubbing through game tapes in VLC, so I built this free video analysis tool. Mark plays, organize clips, export folders. That's it.",
+    "intro": "I'm a basketball coach. I got tired of scrubbing through game tapes in VLC, so I built this free basketball video analysis software. Mark plays, organize clips, export folders. That's it.",
     "video": {
       "label": "Demo video",
       "heading": "See it in action",
@@ -137,7 +137,6 @@
       "tag": "Tag",
       "study": "Study",
       "scout": "Scout",
-      "selectProject": "Select Project",
       "stats": "Stats",
       "settings": "Settings",
       "markIn": "Mark In (Z)",
@@ -146,8 +145,7 @@
       "hint": "Press {key} where the play ends.",
       "markOut": "Mark Out (M)",
       "clear": "Clear Marks (Esc)",
-      "captionWide": "The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end.",
-      "captionNarrow": "The video and the marking controls. Z marks the start of a clip, M marks the end."
+      "captionWide": "The video pane, the scrub bar, and the marking controls. Z marks the start of a clip, M marks the end."
     },
     "features": {
       "heading": "What it does",

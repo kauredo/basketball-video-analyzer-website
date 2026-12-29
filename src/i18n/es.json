@@ -96,7 +96,7 @@
     "windowsWarning": "Windows puede mostrar un aviso porque el instalador no tiene firma digital. Haz clic en «Más información» y después en «Ejecutar de todas formas».",
     "alsoFor": "También para",
     "phone": "Funciona en un portátil o un ordenador de sobremesa, no en un móvil.",
-    "phoneButton": "Consíguela para tu portátil",
+    "phoneButton": "Consíguelo para tu portátil",
     "free": "Gratis y de código abierto",
     "github": "Ver en GitHub",
     "fileTypes": {
@@ -124,10 +124,10 @@
       ]
     },
     "h1": "Analiza el vídeo de tus partidos de baloncesto en tu propio portátil.",
-    "intro": "Soy entrenador de baloncesto. Me cansé de buscar jugadas en los vídeos de los partidos con VLC, así que hice esta herramienta gratuita de análisis de vídeo. Marca jugadas, organiza clips, exporta carpetas. Nada más.",
+    "intro": "Soy entrenador de baloncesto. Me cansé de buscar jugadas en los vídeos de los partidos con VLC, así que hice este software gratuito de análisis de vídeo de baloncesto. Marca jugadas, organiza clips, exporta carpetas. Nada más.",
     "video": {
       "label": "Vídeo de demostración",
-      "heading": "Mírala en acción",
+      "heading": "Míralo en acción",
       "body": "Mira un recorrido rápido por todo el proceso, desde importar el vídeo del partido hasta exportar los clips organizados.",
       "title": "Demostración de Basketball Video Analyzer"
     },
@@ -137,7 +137,6 @@
       "tag": "Marcar",
       "study": "Estudio",
       "scout": "Scouting",
-      "selectProject": "Seleccionar proyecto",
       "stats": "Estadísticas",
       "settings": "Ajustes",
       "markIn": "Marcar inicio (Z)",
@@ -146,8 +145,7 @@
       "hint": "Pulsa {key} donde termina la jugada.",
       "markOut": "Marcar fin (M)",
       "clear": "Borrar marcas (Esc)",
-      "captionWide": "El panel de vídeo, la barra de reproducción y los controles de marcado. Z marca el inicio de un clip y M el final.",
-      "captionNarrow": "El vídeo y los controles de marcado. Z marca el inicio de un clip y M el final."
+      "captionWide": "El panel de vídeo, la barra de reproducción y los controles de marcado. Z marca el inicio de un clip y M el final."
     },
     "features": {
       "heading": "Qué hace",

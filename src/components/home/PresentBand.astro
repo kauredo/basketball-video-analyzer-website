@@ -64,7 +64,7 @@ const segments = clips.map((_, i) => (i < current ? 'played' : i === current ? '
               <span class="w-[2.375rem] h-[2.375rem] border border-ink-rule-2 flex items-center justify-center text-primary-400"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-[1.0625rem] h-[1.0625rem]" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg></span>
               <span class="w-[2.375rem] h-[2.375rem] border border-ink-rule-2 flex items-center justify-center"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4"><path d="M18 5v14" stroke="currentColor" stroke-width="2"/><path d="M5 5.5v13L15 12z" fill="currentColor"/></svg></span>
             </span>
-            <span class="flex items-center gap-2 text-xs leading-none text-warm-400 whitespace-nowrap">
+            <span class="flex items-center gap-2 text-xs leading-snug md:leading-none text-warm-400 md:whitespace-nowrap">
               {p.auto}
               <span class="relative block flex-none w-8 h-[1.125rem] bg-warm-50"><span class="absolute right-0.5 top-0.5 w-3.5 h-3.5 bg-black"></span></span>
               <span class="text-warm-50 font-semibold">{p.on}</span>

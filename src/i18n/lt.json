@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analizuokite krepšinio rungtynių vaizdo įrašus savo kompiuteryje.",
-    "intro": "Esu krepšinio treneris. Pavargau sukinėti rungtynių įrašus VLC programoje, todėl sukūriau šį nemokamą vaizdo analizės įrankį. Pažymėkite epizodus, sutvarkykite klipus, eksportuokite aplankus. Tiek.",
+    "intro": "Esu krepšinio treneris. Pavargau sukinėti rungtynių įrašus VLC programoje, todėl sukūriau šią nemokamą krepšinio vaizdo analizės programą. Pažymėkite epizodus, sutvarkykite klipus, eksportuokite aplankus. Tiek.",
     "video": {
       "label": "Demonstracinis vaizdo įrašas",
       "heading": "Pažiūrėkite, kaip veikia",
@@ -137,17 +137,15 @@
       "tag": "Žymėti",
       "study": "Analizė",
       "scout": "Žvalgyba",
-      "selectProject": "Pasirinkti projektą",
       "stats": "Statistika",
       "settings": "Nustatymai",
       "markIn": "Žymėti pradžią (Z)",
       "markInAt": "Pradžia:",
       "duration": "Trukmė:",
-      "hint": "Paspauskite {key} ten, kur epizodas baigiasi.",
+      "hint": "{key} užbaigia epizodą.",
       "markOut": "Žymėti pabaigą (M)",
       "clear": "Išvalyti žymas (Esc)",
-      "captionWide": "Vaizdo langas, laiko juosta ir žymėjimo valdikliai. Z pažymi klipo pradžią, M pabaigą.",
-      "captionNarrow": "Vaizdas ir žymėjimo valdikliai. Z pažymi klipo pradžią, M pabaigą."
+      "captionWide": "Vaizdo langas, laiko juosta ir žymėjimo valdikliai. Z pažymi klipo pradžią, M pabaigą."
     },
     "features": {
       "heading": "Ką ji daro",

@@ -124,7 +124,7 @@
       ]
     },
     "h1": "Analisa o vídeo dos jogos de basquetebol no teu portátil.",
-    "intro": "Sou treinador de basquetebol. Cansei-me de andar para trás e para a frente nos vídeos dos jogos no VLC e fiz esta ferramenta grátis de análise de vídeo. Marca jogadas, organiza clips, exporta pastas. Mais nada.",
+    "intro": "Sou treinador de basquetebol. Cansei-me de andar para trás e para a frente nos vídeos dos jogos no VLC e fiz este software grátis de análise de vídeo de basquetebol. Marca jogadas, organiza clips, exporta pastas. Mais nada.",
     "video": {
       "label": "Vídeo de demonstração",
       "heading": "Vê como funciona",
@@ -137,17 +137,15 @@
       "tag": "Marcar",
       "study": "Estudo",
       "scout": "Scouting",
-      "selectProject": "Selecionar Projeto",
       "stats": "Estatísticas",
       "settings": "Definições",
       "markIn": "Marcar Início (Z)",
-      "markInAt": "Marcar Início:",
+      "markInAt": "Início:",
       "duration": "Duração:",
       "hint": "Prime {key} onde a jogada termina.",
       "markOut": "Marcar Fim (M)",
       "clear": "Limpar Marcas (Esc)",
-      "captionWide": "O vídeo, a barra de progresso e os controlos para marcar. O Z marca o início de um clip, o M marca o fim.",
-      "captionNarrow": "O vídeo e os controlos para marcar. O Z marca o início de um clip, o M marca o fim."
+      "captionWide": "O vídeo, a barra de progresso e os controlos para marcar. O Z marca o início de um clip, o M marca o fim."
     },
     "features": {
       "heading": "O que faz",
