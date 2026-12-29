@@ -94,6 +94,11 @@ export function getIntelMacDownload(platformAssets: PlatformAsset[]): PlatformAs
   );
 }
 
+// GitHub lists the .rpm before the .deb, and most Linux visitors need the .deb.
+function fileTypeRank({ fileType }: PlatformAsset): number {
+  return fileType === "zip" ? 2 : fileType === "rpm" ? 1 : 0;
+}
+
 export function getRecommendedDownload(
   platformAssets: PlatformAsset[],
   userPlatform: Platform
@@ -114,7 +119,7 @@ export function getRecommendedDownload(
     userPlatform === "macos" && installers.length > 0
       ? installers
       : platformAssetsForUser
-  ).sort((a, b) => Number(a.fileType === "zip") - Number(b.fileType === "zip"));
+  ).sort((a, b) => fileTypeRank(a) - fileTypeRank(b));
 
   if (platformOptions.length === 0) {
     return null;
@@ -127,7 +132,8 @@ export function getRecommendedDownload(
     return archMatch;
   }
 
-  return platformOptions[0];
+  // A Linux package for another chip will not install, so send them to the releases page.
+  return userPlatform === "linux" && userArch !== "unknown" ? null : platformOptions[0];
 }
 
 export type Desktop = "windows" | "macos" | "linux";
@@ -142,6 +148,8 @@ export interface DownloadStrings {
   plain: string;
   appleSilicon: string;
   intel: string;
+  rpm: string;
+  windowsWarning: string;
   alsoFor: string;
 }
 
@@ -157,8 +165,10 @@ export interface DownloadPlan {
   phone: boolean;
   /** The big button. A phone gets none: there is no installer it can run. */
   button: (DownloadLink & { lines: string[] }) | null;
-  /** The Intel DMG, offered under the button on a Mac when the release has one. */
-  intel: DownloadLink | null;
+  /** A second file for the same platform, under the button: the Intel DMG on a Mac, the .rpm beside a .deb on Linux. */
+  alternate: DownloadLink | null;
+  /** The SmartScreen warning, when the button is the Windows installer. */
+  note: string | null;
   /** "Also for" when the button has a file, then the platform links. */
   othersPrefix: string;
   others: DownloadLink[];
@@ -177,7 +187,8 @@ export function getDownloadPlan(
     return {
       phone: true,
       button: null,
-      intel: null,
+      alternate: null,
+      note: null,
       othersPrefix: "",
       others: DESKTOPS.map(p => ({
         href: RELEASES_URL,
@@ -197,6 +208,15 @@ export function getDownloadPlan(
       ? [listFormat.format(DESKTOPS.map(getPlatformDisplayName)), release.version]
       : [release.version];
   const intelMac = platform === "macos" ? getIntelMacDownload(release.platforms) : null;
+  const rpm =
+    recommended?.fileType === "deb"
+      ? release.platforms.find(a => a.fileType === "rpm" && a.architecture === recommended.architecture)
+      : undefined;
+  const alternate: DownloadLink | null = intelMac
+    ? { href: intelMac.url, label: s.intel, platform: "macos-x64", fileType: intelMac.fileType }
+    : rpm
+      ? { href: rpm.url, label: s.rpm, platform: "linux", fileType: rpm.fileType }
+      : null;
 
   return {
     phone: false,
@@ -207,12 +227,8 @@ export function getDownloadPlan(
       fileType: recommended?.fileType ?? "release-page",
       lines,
     },
-    intel: intelMac && {
-      href: intelMac.url,
-      label: s.intel,
-      platform: "macos-x64",
-      fileType: intelMac.fileType,
-    },
+    alternate,
+    note: platform === "windows" && recommended ? s.windowsWarning : null,
     othersPrefix: recommended ? `${s.alsoFor} ` : "",
     others: (recommended ? otherPlatforms(platform) : DESKTOPS).map(p => {
       const asset = getRecommendedDownload(release.platforms, p);

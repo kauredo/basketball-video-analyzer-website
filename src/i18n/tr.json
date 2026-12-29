@@ -92,6 +92,8 @@
     "plain": "İndir",
     "appleSilicon": "Apple Silicon (M1 veya daha yeni)",
     "intel": "Intel Mac mi? Intel sürümünü indirin",
+    "rpm": "Fedora ya da Red Hat mi? .rpm paketini indirin",
+    "windowsWarning": "Yükleyici dijital olarak imzalı olmadığı için Windows uyarı gösterebilir. “Ek bilgi” bağlantısına, ardından “Yine de çalıştır” düğmesine tıklayın.",
     "alsoFor": "Diğer sistemler",
     "phone": "Telefonda değil, dizüstü veya masaüstü bilgisayarda çalışır.",
     "phoneButton": "Dizüstü bilgisayarınız için alın",
@@ -308,7 +310,7 @@
         },
         {
           "q": "Mac ve Windows'ta çalışır mı?",
-          "a": "Evet, Linux'ta da. Windows 10 ve sonrası için bir .exe yükleyici var. macOS 11 ve sonrasında iki disk görüntüsü var: Apple Silicon (M1 veya daha yeni) için BasketballVideoAnalyzer.dmg ve Intel Mac'ler için BasketballVideoAnalyzer-x64.dmg. Linux için x64 veya arm64 üzerinde .deb ya da .rpm paketi var."
+          "a": "Evet, Linux'ta da. Windows 10 ve sonrası için bir .exe yükleyici var. Yükleyici dijital olarak imzalı değil, bu yüzden Windows SmartScreen uyarı gösterebilir: “Ek bilgi” bağlantısına, ardından “Yine de çalıştır” düğmesine tıklayın. macOS 11 ve sonrasında iki disk görüntüsü var: Apple Silicon (M1 veya daha yeni) için BasketballVideoAnalyzer.dmg ve Intel Mac'ler için BasketballVideoAnalyzer-x64.dmg. Linux için x64 veya arm64 üzerinde .deb ya da .rpm paketi var."
         },
         {
           "q": "Sportscode, Hudl veya Excel'e aktarabilir miyim?",

@@ -206,7 +206,7 @@ test("a phone is never offered an installer URL", () => {
     const plan = getDownloadPlan(variant, "mobile", everything, en);
     assert.equal(plan.phone, true);
     assert.equal(plan.button, null);
-    assert.equal(plan.intel, null);
+    assert.equal(plan.alternate, null);
     assert.deepEqual(plan.others.map((l) => l.label), ["Windows", "macOS", "Linux"]);
     for (const link of plan.others) {
       assert.equal(link.href, RELEASES_URL);
@@ -220,14 +220,14 @@ test("a Mac gets the Apple Silicon DMG and the Intel link when an Intel DMG ship
   assert.equal(plan.button?.href, DL + "BasketballVideoAnalyzer.dmg");
   assert.equal(plan.button?.label, "Download for Mac");
   assert.deepEqual(plan.button?.lines, ["Apple Silicon (M1 or newer)", "1.17.0 · 208 MB"]);
-  assert.equal(plan.intel?.href, DL + "BasketballVideoAnalyzer-x64.dmg");
-  assert.equal(plan.intel?.platform, "macos-x64");
+  assert.equal(plan.alternate?.href, DL + "BasketballVideoAnalyzer-x64.dmg");
+  assert.equal(plan.alternate?.platform, "macos-x64");
   assert.equal(plan.othersPrefix, "Also for ");
   assert.deepEqual(plan.others.map((l) => l.platform), ["windows", "linux"]);
 });
 
 test("a Mac gets no Intel link when no Intel DMG ships", () => {
-  assert.equal(getDownloadPlan("hero", "macos", noIntel, en).intel, null);
+  assert.equal(getDownloadPlan("hero", "macos", noIntel, en).alternate, null);
 });
 
 test("Windows gets the installer and links to the other two", () => {
@@ -235,7 +235,7 @@ test("Windows gets the installer and links to the other two", () => {
   assert.equal(plan.button?.href, DL + "BasketballVideoAnalyzer-1.17.0.Setup.exe");
   assert.equal(plan.button?.label, "Download for Windows");
   assert.deepEqual(plan.button?.lines, ["1.17.0 · 208 MB"]);
-  assert.equal(plan.intel, null);
+  assert.equal(plan.alternate, null);
   assert.deepEqual(plan.others.map((l) => l.platform), ["macos", "linux"]);
 });
 
@@ -262,4 +262,104 @@ test("a desktop the release has no file for keeps its own platform in analytics"
   assert.equal(plan.button?.platform, "linux");
   assert.equal(plan.button?.fileType, "release-page");
   assert.equal(plan.others.find((l) => l.platform === "linux")?.href, RELEASES_URL);
+});
+
+// Every asset of the 1.19.1 release, in the order GitHub returns them: the .rpm
+// files come before the .deb files.
+const real = fullRelease([
+  "basketball-video-analyzer-1.19.1-1.arm64.rpm",
+  "basketball-video-analyzer-1.19.1-1.x86_64.rpm",
+  "basketball-video-analyzer_1.19.1_amd64.deb",
+  "basketball-video-analyzer_1.19.1_arm64.deb",
+  "BasketballVideoAnalyzer-1.19.1-full.nupkg",
+  "BasketballVideoAnalyzer-1.19.1.Setup.exe",
+  "BasketballVideoAnalyzer-darwin-arm64-1.19.1.zip",
+  "BasketballVideoAnalyzer-darwin-x64-1.19.1.zip",
+  "BasketballVideoAnalyzer-x64.dmg",
+  "BasketballVideoAnalyzer.dmg",
+  "ffmpeg-source-darwin-arm64.tar.gz",
+  "ffmpeg-source-darwin-x64.tar.gz",
+  "ffmpeg-source-linux-arm64.tar.gz",
+  "ffmpeg-source-linux-x64.tar.gz",
+  "ffmpeg-source-win32-x64.tar.gz",
+  "RELEASES",
+]);
+const DMG = "BasketballVideoAnalyzer.dmg";
+const INTEL_DMG = "BasketballVideoAnalyzer-x64.dmg";
+
+// [visitor, user agent, platform, button file, link under the button, Windows note]
+const VISITORS = [
+  // Every Mac browser says "Intel", so both chips get the same offer.
+  ["an Apple Silicon Mac", MAC_UA, "macos", DMG, INTEL_DMG, null],
+  ["an Intel Mac", MAC_UA, "macos", DMG, INTEL_DMG, null],
+  ["Windows x64", "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "windows", "BasketballVideoAnalyzer-1.19.1.Setup.exe", null, en.windowsWarning],
+  ["Linux x64", "Mozilla/5.0 (X11; Linux x86_64)", "linux", "basketball-video-analyzer_1.19.1_amd64.deb", "basketball-video-analyzer-1.19.1-1.x86_64.rpm", null],
+  ["Linux arm64", "Mozilla/5.0 (X11; Linux aarch64)", "linux", "basketball-video-analyzer_1.19.1_arm64.deb", "basketball-video-analyzer-1.19.1-1.arm64.rpm", null],
+  ["an unknown platform", "SomethingElse/1.0", "unknown", null, null, null],
+] as const;
+
+for (const [visitor, ua, platform, file, alternate, note] of VISITORS) {
+  test(`${visitor} is offered the right files from the real release`, () => {
+    withUserAgent(ua, () => {
+      for (const variant of VARIANTS) {
+        const plan = getDownloadPlan(variant, platform, real, en);
+        assert.equal(plan.button?.href, file ? DL + file : RELEASES_URL);
+        assert.equal(plan.alternate?.href ?? null, alternate && DL + alternate);
+        assert.equal(plan.note, note);
+      }
+    });
+  });
+}
+
+test("the Linux alternative is labelled and counted as the .rpm", () => {
+  const { alternate } = getDownloadPlan("hero", "linux", real, en);
+  assert.deepEqual(
+    [alternate?.label, alternate?.platform, alternate?.fileType],
+    [en.rpm, "linux", "rpm"],
+  );
+});
+
+test("the Linux link on another platform is the .deb too", () => {
+  const plan = getDownloadPlan("hero", "windows", real, en);
+  assert.equal(plan.others.find((l) => l.platform === "linux")?.fileType, "deb");
+});
+
+test("a release with only an .rpm puts it on the button, with no second link", () => {
+  const plan = getDownloadPlan("hero", "linux", fullRelease(["bva-1.19.1-1.x86_64.rpm"]), en);
+  assert.equal(plan.button?.fileType, "rpm");
+  assert.equal(plan.alternate, null);
+});
+
+test("an .rpm for another architecture is not offered beside the .deb", () => {
+  const plan = getDownloadPlan("hero", "linux", fullRelease(["bva-1.19.1-1.arm64.rpm", "bva_1.19.1_amd64.deb"]), en);
+  assert.equal(plan.button?.fileType, "deb");
+  assert.equal(plan.alternate, null);
+});
+
+test("no Windows note without an installer, or on a phone", () => {
+  const noExe = fullRelease(["BasketballVideoAnalyzer.dmg"]);
+  assert.equal(getDownloadPlan("hero", "windows", noExe, en).note, null);
+  assert.equal(getDownloadPlan("hero", "mobile", real, en).note, null);
+});
+
+test("the links to the other platforms point at the real release's files", () => {
+  withUserAgent("SomethingElse/1.0", () => {
+    const { others } = getDownloadPlan("hero", "unknown", real, en);
+    assert.deepEqual(others.map((l) => l.href), [
+      DL + "BasketballVideoAnalyzer-1.19.1.Setup.exe",
+      DL + DMG,
+      DL + "basketball-video-analyzer_1.19.1_amd64.deb",
+    ]);
+  });
+});
+
+test("Linux is never handed a package built for the other architecture", () => {
+  for (const [ua, other] of [["Linux x86_64", "arm64"], ["Linux aarch64", "amd64"]]) {
+    withUserAgent(`Mozilla/5.0 (X11; ${ua})`, () => {
+      const release = fullRelease([`bva-1.19.1-1.${other}.rpm`, `bva_1.19.1_${other}.deb`]);
+      const plan = getDownloadPlan("hero", "linux", release, en);
+      assert.equal(plan.button?.href, RELEASES_URL);
+      assert.equal(plan.alternate, null);
+    });
+  }
 });

@@ -92,6 +92,8 @@
     "plain": "Λήψη",
     "appleSilicon": "Apple Silicon (M1 ή νεότερο)",
     "intel": "Mac με Intel; Κατεβάστε την έκδοση για Intel",
+    "rpm": "Fedora ή Red Hat; Κατεβάστε το .rpm",
+    "windowsWarning": "Τα Windows μπορεί να εμφανίσουν προειδοποίηση, επειδή το πρόγραμμα εγκατάστασης δεν έχει ψηφιακή υπογραφή. Πατήστε «Περισσότερες πληροφορίες» και μετά «Εκτέλεση οπωσδήποτε».",
     "alsoFor": "Επίσης για",
     "phone": "Τρέχει σε φορητό ή επιτραπέζιο υπολογιστή, όχι σε κινητό.",
     "phoneButton": "Κατεβάστε το για τον υπολογιστή σας",
@@ -308,7 +310,7 @@
         },
         {
           "q": "Τρέχει σε Mac και Windows;",
-          "a": "Ναι, και σε Linux. Τα Windows 10 ή νεότερα παίρνουν πρόγραμμα εγκατάστασης .exe. Σε macOS 11 ή νεότερο υπάρχουν δύο είδωλα δίσκου: BasketballVideoAnalyzer.dmg για Apple Silicon (M1 ή νεότερο) και BasketballVideoAnalyzer-x64.dmg για Mac με Intel. Το Linux παίρνει πακέτο .deb ή .rpm, για x64 ή arm64."
+          "a": "Ναι, και σε Linux. Τα Windows 10 ή νεότερα παίρνουν πρόγραμμα εγκατάστασης .exe. Δεν έχει ψηφιακή υπογραφή, οπότε το Windows SmartScreen μπορεί να εμφανίσει προειδοποίηση: πατήστε «Περισσότερες πληροφορίες» και μετά «Εκτέλεση οπωσδήποτε». Σε macOS 11 ή νεότερο υπάρχουν δύο είδωλα δίσκου: BasketballVideoAnalyzer.dmg για Apple Silicon (M1 ή νεότερο) και BasketballVideoAnalyzer-x64.dmg για Mac με Intel. Το Linux παίρνει πακέτο .deb ή .rpm, για x64 ή arm64."
         },
         {
           "q": "Μπορώ να εξαγάγω σε Sportscode, Hudl ή Excel;",
